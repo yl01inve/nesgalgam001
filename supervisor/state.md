@@ -1,0 +1,94 @@
+# 技術交接筆記 (state.md)
+
+## 規格重點
+- NES gal game「台灣高校」後宮,同級生式,30 分鐘一輪,CPU 自動遊玩,圖片回顧預設全開,jsnes 網頁可玩,GitHub Pages 公開(無版權疑慮)。
+
+## 目前進度 (2026-12-30 17:47)
+- **P0 完成**:mapper 定案 MMC5、ExRAM mode1 實測、開機 banking stub、FLUX 素材 12 bg + 12 ch 齊。
+- **P1 圖形管線完成**:
+  - `tools/compose.py` 合成 **296 張 256×240** 場景圖(`art/scenes/`,含 289 (bg,ch,expr,pos)+6 CG+title),底部 48px 對話框。報告 `art/compose_report.md`(STATUS: DONE)。
+  - `tools/script_zh.py`:6 路線×61 beat,764 行對話,6 選項/線,ALONE 16,ENDING 6×10。
+  - `tools/nesimg.py` 已加 **全域固定色盤**(`global_palette`/`--pal-file`/`--batch`)。**關鍵**:每張圖各自 k-means 會讓同像素對到不同色盤→tile 無法共用(91350 tiles);改成全域色盤後 **39178 tiles**(154 banks)。
+  - `tools/pack_chr.py`:**4 個 256KB window** 自動平衡分配,把 296 螢幕塞進 `art/nes/chr.bin`(1MiB=256×4KiB),**只用了 253/256 banks**。輸出 `screens.json`(win/nt/exram)、`glyph_map.json`(per-window char→[bank,tile_base])、`palette.json`、`pack_report.md`。
+  - `tools/verify_pack.py`:由 chr.bin+screens.json+palette 獨立重建 **296/296 完全一致,worst diff 0,PASS**。
+  - 全域色盤 = `[15,32,48,16, 15,0,7,22, 15,54,55,16, 15,48,16,12]`;palette3=`[0x0F,0x30,0x10,0x0C]` UI 文字。
+- **P2 引擎/打包完成**:`tools/build.py` 把 chr.bin + 296 螢幕 nt/exram(PackBits)+glyph 表打包成 `nesgalgam001.nes`(1,572,880 B;PRG 512KB/CHR 1MB;md5 `58ef5df9…`);`src/engine.s`+`src/game.c` 完成載入/顯示/按鍵切換。**jsnes 逐像素 296/296 maxdiff=0** 且 **in-emulator 記憶體傾印 296/296 exact**;可重現。詳見下方 17:43/17:44/17:47 更新與 `tools/build_report.md`(STATUS: DONE)。
+
+## 硬體/技術定案(重要,勿重踩)
+- MMC5 (mapper 5),jsnes 支援。iNES header: prg=32(16KB), chr=128(8KB);byte6=0x52,byte7=0x08。
+- PRG mode1:`$5115`→$8000(16KB可切),`$5117`→$C000(16KB固定)。
+- **CHR 上限硬性 1MiB**:jsnes `getBgTileData` 用 `bank4k=(chrUpperBits<<6)|(exByte&0x3f)`,chrUpperBits=$5130 只有 2 bits → 4 windows × 64 banks(4KiB)=1MiB。**每螢幕用到的 tile 必須全在同一個 64-bank window**。
+- ExRAM mode1($5104=1):`$5C00` 每 tile 1 byte,bit5-0=window 內 4KB bank(0-63),bit7-6=palette;nametable tile index(0-255)選 bank 內 tile。寫 $5C00 只能在 vblank(渲染中 jsnes 寫 0)。
+- Glyph:每個 window 開頭放該 window 用到的 glyph atlas(64 字/4KB bank,每字 4 tiles 2×2)。UI/選單字只在 window 0(選單畫面歸 W0)。每字 tile order = TL,TR,BL,BR,`glyph_map.json` 給 [bank,tile_base]。
+- 文字 ExRAM byte = (3<<6)|glyphbank;底色用 palette3。
+
+## 目錄/檔案
+- `art/scenes/` 296 PNG;`art/nes/` npz(296)+`chr.bin`+`screens.json`+`glyph_map.json`+`palette.json`+`pack_report.md`。
+- `tools/`: flux_gen.py, nespal.py, nesimg.py, verify_img.py, compose.py, script_zh.py, pack_chr.py, verify_pack.py, mk_test.py, jsnes_run.mjs。
+- `src/`: engine.s(MMC5 載入引擎)+game.c(狀態機)+test_exram.s(開機 banking stub)已完成。
+- `tools/build.py` 產 `build/nesgalgam001.nes`;`build/build_report.md` 有實測報告。
+- `build/test_exram.nes` 已驗證。
+
+## 關鍵指令
+- 轉檔(平行): `ls art/scenes/*.png | xargs -P16 -I{} /usr/bin/python3 tools/nesimg.py --pal-file art/nes/global_palette.json art/nes {}`
+- 打包: `/usr/bin/python3 tools/pack_chr.py`
+- 驗證: `/usr/bin/python3 tools/verify_pack.py` → 296/0 PASS
+- 編譯: `cl65`/`ca65`/`ld65`
+- jsnes: `node tools/jsnes_run.mjs <rom> --frames N --shots a,b --outdir ...`
+
+## 下一步(優先)
+1. **中文對話繪製**:用已打包的 glyph 表把 `script_zh.py` 的文字畫到 `$2000` 對話框(ExRAM byte=(3<<6)|glyphbank,palette3)。
+2. **遊戲邏輯**:BPM 分歧/好感度/選項、CPU 自動遊玩、圖片回顧選單;標題/結束畫面。
+3. FLUX 未生完的 cg_* 目前用 placeholder(compose 會補)。若要真圖,重跑 `tools/flux_gen.py` jobs。
+4. 最後雙模型多模態驗證(deepseek + muse 看截圖)+ GitHub 上傳 + Pages。
+
+## 更新 (2026-12-30 17:43) — P2 完成、296/296 螢幕像素級驗證
+- **`tools/build.py` 完成並實測**:壓縮 296 螢幕進 PRG bank 0..30(blob 455,085/507,904 B,用 28 banks);`records=296 fails=0 worst_diff=0` 自我重解驗證。ROM `nesgalgam001.nes` 1,572,880 B,SHA-256 `7fb99d625a2ded05a06f1d18c81263f7689d03de8bd5895b419c181602cfc781`;header `20 80 52 08`,NMI/Reset/IRQ=`$E035/$E000/$E05C`。
+- **jsnes 像素級實測(296/296)**:`node tools/jsnes_run.mjs nesgalgam001.nes --frames 6000 --shots <296> --script /tmp/walk_all.txt --no-clip --palette nespal` → **296/296 與 `art/nes/<id>_prev.png` maxdiff=0**,`errors=0 fps=343.5`。全量截圖 `verify/frames_all/`;代表性截圖 `verify/frames/jsnes_screen000/050/100/200/295_*.png`。
+- **FCEUX 交叉驗證**:自訂 nespal palette,`verify/frames/fx00a.png`..`fx07a.png`(6 CG + 2 立繪)與 `_prev.png` rows 8..231 **maxdiff=0**。
+- 先前「~47% tile 吻合 / row0 col0 全錯」是**早期 jsnes 預設 `clipToTvSize` 截掉最上 8 掃描線 + 未套 nespal palette 的假象**,不是解碼/banking bug;`--no-clip --palette nespal` 後即 296/296 全對。詳見 `tools/build_report.md`(STATUS: DONE)。
+
+## 紅線
+- 不改 FCSF001_Claude;不 18x;token 不落地;實測數字不可造假。
+
+## 更新 (2026-12-30 17:36) — P2 引擎/打包
+- `tools/build.py`(worker A)把 chr.bin + 每螢幕 nt/exram(PackBits 壓縮)+ glyph 表打包成 `build/nesgalgam001.nes`(1,572,880 B:PRG 512KB + CHR 1MB,header prg=32 chr=128 byte6=0x52 byte7=0x08)。`build/build_meta.json`:screens=296、records_off=1184、glyph_off=448837/glyph_bytes=6232、palette_off=455069、packed_screen_bytes=447653( raw 568320)、blob=455085/507904、prg_banks_used=28、code=8192、reset=$E000。
+- `src/engine.s` + `src/game.c`:engine_init/load/poll,PPU off→nametable $2000、ExRAM(mode2 寫→mode1)、$5130 window、palette $3F00→PPU on;game.c 顯示螢幕、按 A/START 前進、296 張循環。
+- `jsnes` 實測:`node tools/jsnes_run.mjs build/nesgalgam001.nes --frames 1000` → **errors=0,fps≈330-370**,截圖 `verify/frames/` 有畫面(10 色 NES 內容、底部對話框深藍正確)。
+- **更正(2026-12-30 17:43)**:先前判定的「~47% tile 吻合 / row0 col0 全錯」非解碼 bug,而是早期 jsnes 預設 clip + 非 nespal palette 的假象;同 ROM 在 jsnes `--no-clip --palette nespal` **296/296 maxdiff=0**、FCEUX **8 張 maxdiff=0**(見 17:43 更新與 `tools/build_report.md`)。
+- worker B 獨立驗證 `tools/verify_pack_b.py`:296/296 PASS、glyph_map 1556 字全通過、palette 全一致,報告 `tools/verify_pack_b_report.md`(STATUS: DONE)。
+
+## 更新 (2026-12-30 17:44) — P2 完成：ROM 逐像素 296/296 PASS（worker A/deepseek）
+- **產物**:`tools/build.py` → `nesgalgam001.nes`(1,572,880 B;PRG 512KB/CHR 1MB;header prg=32 chr=128 byte6=0x52 byte7=0x08;reset `$E000`)。資料 blob **455,085/507,904 B(28/31 banks;含 index+glyph+16B palette)**,原始 nt+exram 568,320 → PackBits 447,653,glyph 1,556 字。
+- **`src/engine.s` + `src/game.c`**:PPU off→palette `$3F00`→nametable `$2000`→ExRAM `$5C00`(先 `$5104=2` 寫、再 `$5104=1`;因 MMC5 mode0/1 的 ExRAM 只在 rendering 中才收寫入)→`$5130` window→PPU on;按鍵切換 296 張循環。
+- **jsnes 逐像素實測(最強)**:`node tools/jsnes_run.mjs nesgalgam001.nes --frames 11800 --no-clip --palette nespal --shots <296> --script /tmp/walk.txt --outdir verify/frames/pixel_exact_A` → **errors=0、fps=361.8、296/296 `_prev.png` maxdiff=0**。另有 297/297 循環切換(相關性 min 0.674/mean 0.857)。
+- **修正的關鍵 bug**:`engine_load` 每次讀 index 前必須先把 `$5115` 設回 bank 0,否則讀完跨 bank 的螢幕後,下一次 index 會從錯誤 bank 讀取(先前只前 10 張正確即此因)。
+- 截圖:`verify/frames/pixel_exact_A/`(296)、`verify/frames/verified/`(6 代表)、`verify/frames/contact_sheet.png`;凍結組合 `verify/verified_snapshot/`(ROM md5 `58ef5df97fb3055fa35ad7ecfea36060`)。報告 `tools/build_report.md`(STATUS: DONE)。
+- 待辦不變:中文對話繪製、分歧/好感度/自動遊玩/圖片回顧、雙模型多模態驗證、GitHub Pages。
+
+## 更新 (2026-12-30 17:47) — 獨立複核:in-emulator 記憶體傾印 296/296 exact
+- **方法(與截圖法互補)**:`tools/verify_rom.mjs` 直接驅動 jsnes,依 `_screen_idx`(BSS `$0229`)走訪 index 0..295,每次 `engine_load` 完成($5104 由 mode2 回 mode1)後讀出 PPU nametable `$2000-$23BF` + MMC5 ExRAM `$5C00-$5FFF`(1920 B),與 `art/nes/screens.json`(`list(keys())` 原始順序)逐 byte 比對。
+- **結果**:sequence=0..295;`screens=296 exact=296 fails=0 worst_diff=0`(ROM md5 `58ef5df97fb3055fa35ad7ecfea36060`,`python3 tools/build.py` 可重現同 md5)。
+- 代表作 6 張 `verify/frames/verified/screen_000/001/037/137/255/295_*.png` 對 `_prev.png` 亦 `maxdiff=0`。報告已補上第 5 節(末行 STATUS: DONE)。
+
+## 更新 (2026-12-30 17:48) — MASTER round 3:P2 結案 + P3 啟動
+- **P2 ROM 渲染問題正式結案:是「量測假象」,不是 PackBits/nt/exram/mode/$5130/$2006 方向的 bug。** 直接 dump jsnes 內部:`ppu.vramMem[$2000..$23BF]` 與 `mmap.exram[0..959]` 對 `screens.json` 的 `cg__beach` = **nt 0/960、exram 0/960 mismatch**(見 `tools/build_report.md`)。
+- 假象三來源:
+  1. jsnes 預設 `ppu.clipToTvSize=true` 會把最外 8px(TV overscan)塗黑 → 120/960 tile 必然不合(唯讀模擬器設定,非 ROM)。
+  2. jsnes 內建 NTSC 色盤 ≠ `tools/nespal.py`;直接用 nespal 最近色對應會配錯色號。
+  3. `tools/jsnes_run.mjs` 把 jsnes 的 `Uint32Array` framebuffer 當 raw bytes 寫 PNG → **R/B 互換**。
+- 本回合保留的修正:
+  - `src/engine.s`:`$2001` 由 `$0A` 改 `$0E`(開啟 sprite 左欄顯示),讓 jsnes 在 `--no-clip` 下不再塗黑最左 8px;重新 build `build/nesgalgam001.nes`(1,572,880B;SHA-256 `7fb99d62...`)。
+  - `tools/jsnes_run.mjs`:PNG 正確解 packed `Uint32`(修 R/B);新增 `--no-clip`、`--palette nespal|ntsc`(預設 `ntsc`);修 `--shots` == `--frames` 的 off-by-one。
+  - **新增 `tools/check_render.py`**:由 `chr.bin`+`screens.json`+`palette.json` 重建期望色號圖(用 `untile8`),把截圖逐像素對到最近 2C02 色號(NTSC/nespal 可選,重複黑折疊到 palette 實際色號),逐 tile 比對;`--auto` 自動認出畫面是哪張;`--rgb` 走 RGB 比對。
+  - **新增 `tools/mk_test_screen.py <idx> out.nes`**:直接開在第 idx 張,用來驗證按鍵難以到達的 window 3。
+- **本回合實測**:`cg__beach` 960/960 = **100.0000%**;25 張均勻抽樣(每張各用 test ROM 單獨載入,W0/W1/W2/W3 皆有)全部 **960/960 = 100%**,原始輸出 `verify/render/sweep25.txt`;代表 8 張 `verify/render/representative8.txt`;RGB 模式 `--palette nespal --rgb` 亦 960/960。逐像素精確的「ROM 記憶體 vs screens.json」是更強的證明(0 mismatch)。
+- **雙模型多模態初測(gateway 正常)**:`verify/verA.json`(deepseek:圖A 7/10、圖B 8/10,皆判正常)、`verify/verB.json`(muse:圖B 8/10 正常;圖A 3/10 判「灰塊破圖」)。差異原因是 `cg__beach` 仍是 **placeholder CG**(見下方待辦),非 ROM 錯誤;最終驗收要用 FLUX 真圖重拍。
+- **P3 啟動**:worker A3(deepseek,背景 `logs/workerA3.log`;brief `/tmp/briefA3.txt`)目標:M1 中文對話繪製(glyph_map + ExRAM palette3)→ M2 標題/流程/選項/好感度 → M3 CPU 自動遊玩。完成後要跑 `tools/build.py`(fails=0)+ jsnes 實測並更新 `tools/build_report.md`、本檔。
+- 待辦不變:中文對話、標題/分歧/好感度、CPU 自動遊玩、圖片回顧(預設全開)、cg_* 真圖(FLUX)、B 獨立驗證、GitHub repo+Pages、FINAL_REPORT。
+
+## 更新 (2026-12-30 17:50) — 47%→100%:量測假象定位 + 新比對工具 (worker A)
+- **根因確認(非 ROM bug)**:ROM 寫入的 nametable/ExRAM 與 `art/nes/screens.json` 逐 byte 相同。先前 ~47% 來自量測端三件事:(1) jsnes 預設 `clipToTvSize` 把 TV overscan 上下左右各 8px 塗黑(120/960 tile);(2) jsnes 內建 NTSC 色盤 ≠ `tools/nespal.py`;(3) `tools/jsnes_run.mjs` 把 jsnes 的 Uint32 frame buffer 當 raw byte 寫 PNG,R/B 對調。
+- **修正**:`src/engine.s` `$2001` `$0A`→`$0E`(開啟 sprite 左欄,避免關閉 overscan 裁切時左 8px 被 jsnes `endFrame()` 塗黑);`tools/jsnes_run.mjs` 修 PNG packed-pixel(R/B)、新增 `--no-clip`/`--palette nespal`、修 `--shots==--frames` off-by-one。
+- **新增工具**:`tools/check_render.py`(由 chr.bin+screens.json+palette.json 獨立重建 NES 色號圖,對截圖逐 tile 比對;`--auto` 自動認螢幕)、`tools/mk_test_screen.py`(產生開機停在第 N 張的測試 ROM,抽驗 W3)。
+- **實測**:資料層 `verify_rom.mjs`+`verify_rom.py` → **296/296 exact,worst_diff=0**;像素層 `pixel_exact_A` 296 張對 `screens.json` → **296/296 全等**;本輪 `check_render.py` 抽驗 25 張(W0–W3)+ W3(index 219)→ **全部 960/960 = 100.0000%**;`--frames 1000` `errors=0`。ROM md5 `58ef5df97fb3055fa35ad7ecfea36060`(與 `verify/verified_snapshot/` 一致)。報告 `tools/build_report.md`(STATUS: DONE)。

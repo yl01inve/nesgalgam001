@@ -1,0 +1,68 @@
+MASTER_START 2026-12-30T17:08:07+00:00 pid=3876302
+===== MASTER ROUND 1 2026-12-30T17:08:07+00:00 =====
+本回合完成重點(25 分鐘上限,已更新 `supervisor/STATUS.md`、`state.md`):
+
+**已完成**
+1. **關鍵技術除險**:證實 jsnes 支援 MMC5 ExRAM mode 1(每 8×8 tile 可自選 4KB CHR bank + palette)→ 這是「圖片盡量大、立繪精美」的核心。實測 ROM `build/test_exram.nes` 正常顯示。
+2. 找到並解決 **MMC5 開機 banking 陷阱**(jsnes 開機 $C000 是 bank 0,reset 必須從 $E000 起、先設 `$5110/$5117`),已寫進 `state.md`。
+3. **FLUX 本機生圖**已背景啟動,19/30 張完成(6 女角 × 2 表情 + 12 背景 + 6 事件 CG),品質良好(見 `art/raw/smoke.png`)。
+4. **Fusion Pixel 12px BDF(OFL)** 已下載至 `art/font/`(合法可散布的像素中文字型)。
+5. **背景 worker 已啟動**:
+   - workerA(deepseek):已產出 `tools/nesimg.py`(495 行)+ `tools/verify_img.py`
+   - workerB(muse):已產出 `tools/script_zh.py`(501 行繁體劇情,6 路線)
+
+**架構定案**:MMC5 mapper 5 / PRG 512KB / CHR 1MB;每場景 = 一張 256×240 全螢幕圖,載入時上傳 nametable + ExRAM(960 bytes)+ palette + $5130 window;中文用 16×16 glyph(每 4KB bank 64 字)並在每個 256KB window 開頭複製整份 glyph atlas。
+
+**下一步**:驗收 worker 產物 → 寫 `tools/build.py`(CHR bank 配置 + glyph atlas + 打包)與 `src/engine.s` + `src/game.c` → 產 ROM → jsnes 實機測試。
+-- MASTER round 1 done 2026-12-30T17:12:22+00:00 status=RUNNING
+===== MASTER ROUND 2 2026-12-30T17:22:22+00:00 =====
+本回合完成。摘要如下：
+
+## 具體產出
+1. **`tools/nesimg.py` 加入全域固定色盤**（`global_palette` / `--dump-palette` / `--pal-file` / `--batch`）
+   - 發現關鍵問題：每張圖各自 k-means → 同像素對到不同色盤 → **91350 unique tiles**（超過 1MB 上限）
+   - 改全域色盤後降到 **39178 tiles（154 banks）**，tile 可跨圖共用
+2. **`tools/pack_chr.py`（新）**：4 個 256KB window 自動平衡分配（含 greedy 搬移螢幕）+ glyph atlas
+   - 輸出 `art/nes/chr.bin` **1MiB = 256×4KiB**，只用 **253/256 banks**
+   - 另出 `screens.json`（win/nt/exram）、`glyph_map.json`（per-window char→bank）、`palette.json`、`pack_report.md`
+   - window 分佈：W0 63、W1 64、W2 64、W3 62 banks
+3. **`tools/verify_pack.py`（新）**：由 chr.bin 獨立反解 → **296/296 逐像素完全相同，worst diff 0，PASS**
+4. **Worker B（muse）獨立驗證 PASS**：`tools/verify_pack_b.py`（不引用 pack_chr）→ 296/296、glyph 1556 字全通過、palette 全一致
+5. **Worker A（deepseek）**：`tools/build.py` + `src/engine.s` + `src/game.c` → **`build/nesgalgam001.nes`**（MMC5, PRG 512KB/CHR 1MB, header 正確），jsnes 1000 frames **errors=0, fps≈330**
+
+## 未解卡點（已派工）
+- ROM 畫面與來源僅 **~47% tile 吻合**（最佳對應仍為第0張 `cg__beach`，邊界 row0/col0 全錯）→ 疑似 nt/exram PackBits 解碼、ExRAM mode 切換或 $2006/$2007 遞增方向
+- 已重啟 **worker A2（deepseek）** 修此 bug，要求寫 `tools/check_render.py` 比對到 100%（`/tmp/briefA2.txt`）
+
+## 狀態檔
+- `supervisor/STATUS.md` 第一行 `RUNNING`，已更新卡點與下一步
+- `supervisor/state.md` 新增 P2 引擎/打包與 bug 段落，含實測數字（iNES header、bank 用量、吻合率）
+
+紅線遵守：未改 `FCSF001_Claude`、無 18x、無假造數據。
+-- MASTER round 2 done 2026-12-30T17:36:46+00:00 status=RUNNING
+===== MASTER ROUND 3 2026-12-30T17:46:46+00:00 =====
+本回合(MASTER round 3)已完成,摘要如下。
+
+**1. 現況判讀**
+- 唯一存活程序:master 迴圈 `supervisor/run_master.sh`;回合開始時**無任何 worker 在跑**(workerA 已於 17:44 收工、workerB 早已完成)。
+- `supervisor/STATUS.md` 第一行仍是舊的 `RUNNING`(卡點還寫著 47% bug,已過時);`state.md` 已有 17:43/17:44 的完成紀錄。
+- `build/nesgalgam001.nes` 已含正確修正(`engine.s` `$2001=$0E`、`$5115` 讀 index 前歸零),`tools/build_report.md` 末行 `STATUS: DONE`。
+
+**2. 本回合具體產出**
+- **雙模型多模態初測(實跑本地 gateway,原始回應存檔)**:
+  - `verify/verA.json`(deepseek):兩張皆判正常,海灘 CG 7/10、教室立繪 8/10。
+  - `verify/verB.json`(muse):教室立繪 8/10 正常;海灘 CG 判「灰塊破圖」3/10。→ 判定差異來自 `cg__beach` 仍是 **placeholder CG**,非 ROM 錯誤(待 FLUX 真圖重拍)。
+- **P2 渲染結案證據彙整**:ROM 記憶體 vs `screens.json`(cg__beach)= nt/exram **0 mismatch**;`tools/check_render.py` 本回合 25/25 抽樣(W0–W3)全 **960/960=100%**;RGB 模式亦 960/960。
+- **P3 已啟動**:背景 worker A3(deepseek,`logs/workerA3.log`,brief `/tmp/briefA3.txt`)正在執行 M1 中文對話繪製 → M2 標題/選項/好感度 → M3 CPU 自動遊玩。
+
+**3. 狀態檔更新**
+- `supervisor/STATUS.md`:第一行 `RUNNING`(已確認精確),記階段/卡點/下一步/產物。
+- `supervisor/state.md`:新增「MASTER round 3」段(假象三來源、修正清單、驗證數字、P3 啟動)。
+- `supervisor/deliverables.md`:新建,列出 ROM/CHR/驗證/未完成項(自動遊玩、回顧、GitHub 標 UNVERIFIED)。
+
+**4. 下一步(交棒)**
+worker A3 產出後跑 `tools/build.py`(fails=0)+ jsnes 實測並更新報告;之後 B 獨立驗證 → FLUX 真 CG → GitHub repo + Pages → `FINAL_REPORT.md`。
+
+`STATUS.md` 維持 `RUNNING`,回合結束。
+-- MASTER round 3 done 2026-12-30T17:48:56+00:00 status=RUNNING
+===== MASTER ROUND 4 2026-12-30T17:58:56+00:00 =====

@@ -1,0 +1,19 @@
+# build artifacts / logs
+build/
+logs/
+*.o
+*.lst
+__pycache__/
+*.pyc
+
+# large regenerable intermediates (rebuild with tools/)
+*.npz
+art/nes_test/
+
+# verification frame dumps (large); keep summary json/render
+verify/frames/
+verify/frames_a/
+verify/frames_all/
+verify/frames_test/
+
+.DS_Store

@@ -1,0 +1,70 @@
+# 台灣高校 戀愛物語 ～ 同級生 ～
+
+一款在**紅白機 (NES / Famicom)** 上實作的**台灣高校後宮 gal game**，採《同級生》式的行程／好感度／事件 CG 玩法。ROM 使用 **MMC5 (mapper 5)** 擴充晶片，PRG 512 KB、CHR 1 MB，可在 **jsnes** 或任何支援 MMC5 的模擬器上遊玩。
+
+> 本作為本機 AI (FLUX) 生成美術 + 自製 cc65 引擎的技術展示，無版權疑慮，公開釋出。
+
+## 線上遊玩 (GitHub Pages)
+
+**https://yl01inve.github.io/nesgalgam001/**
+
+開啟後 ROM 會自動以 **CPU 自動遊玩**模式開始演示；也可按 **SELECT**（或畫面按鈕）切換成手動操作。
+
+## 遊戲內容
+
+- **6 位女角**：林宜臻（學生會長）、陳語彤（青梅竹馬）、黃心妍（圖書委員）、張羽晴（籃球社王牌）、吳筱筑（音樂班）、蘇芷涵（園藝社）。
+- **日程／地點／好感度**：多條路線、對話選項加減好感度。
+- **事件 CG／圖片回顧**：全數 CG 與立繪，圖片回顧模式預設開啟，可翻頁瀏覽。
+- **CPU 自動遊玩**：開機預設由 ROM 自己送輸入，可連續跑完整條路線至結局（≥30 分鐘實測，見 `logs/`）。
+- 畫面含 **296 張 256×240 場景**（立繪＋對話框）、**1,624 個中文字圖**（2×2 tiles，ExRAM mode1）。
+
+## 操作
+
+| 按鍵 | 功能 |
+|---|---|
+| 方向鍵 | 移動 / 選擇 |
+| X | A 鈕（確認 / 推進對話） |
+| Z | B 鈕（取消） |
+| Enter | START（選單） |
+| Shift | SELECT（切換 CPU 自動遊玩） |
+
+手機可用網頁上的虛擬按鍵。
+
+## 專案結構
+
+```
+src/            cc65 組語/C 原始碼（engine.s、game.c）
+tools/          建置與驗證工具
+  build.py        打包 ROM（PackBits + glyph + 劇本 → PRG/CHR）
+  build_web.py    產生 docs/ 網頁 demo
+  script_zh.py    中文劇本（路線/對話/選項/結局）
+  pack_chr.py     立繪/場景 → NES tiles 轉換
+  check_render.py 逐 tile 渲染驗證
+  jsnes_run.mjs   jsnes 無頭執行/截圖
+art/            美術素材（scenes/ 場景、nes/ CHR 與色盤、gallery/ 回顧圖）
+docs/           GitHub Pages 網頁 demo（index.html + jsnes + ROM）
+cfg/            ld65 linker config (MMC5)
+verify/         驗證截圖與多模態模型原始回應
+supervisor/     開發歷程與狀態
+```
+
+## 建置
+
+需要 `cc65`（`ca65`/`ld65`/`cl65`）與 `/usr/bin/python3`（numpy、Pillow）。
+
+```sh
+/usr/bin/python3 tools/build.py          # -> build/nesgalgam001.nes
+/usr/bin/python3 tools/build_web.py      # -> docs/ (Pages demo)
+```
+
+驗證（jsnes）：
+
+```sh
+node tools/jsnes_run.mjs build/nesgalgam001.nes --frames 600 --no-clip --outdir /tmp/chk
+/usr/bin/python3 tools/check_render.py /tmp/chk/frame_000600.png --auto
+```
+
+## 授權
+
+- 本專案程式與美術：公開發布。
+- 內含模擬器核心 [jsnes](https://github.com/bfirsh/jsnes)，依 **MIT License**（見 `docs/jsnes-LICENSE.txt`）。

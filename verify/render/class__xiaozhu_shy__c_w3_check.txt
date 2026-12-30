@@ -1,0 +1,6 @@
+check_render: screen=class__xiaozhu_shy__c shot=verify/render/class__xiaozhu_shy__c_w3_ntsc.png
+  mode    : colour-number (ntsc palette)
+  tiles   : 960/960  (100.0000%)
+  pixels  : 61440/61440  (100.0000%)
+RESULT: PASS (need >= 1.0000)
+STATUS: DONE

@@ -1,0 +1,64 @@
+### start index 0
+check_render[auto]: best screen = cg__beach (window 0), score 61440/61440
+check_render: screen=cg__beach shot=/tmp/ms/frame_000011.png
+  mode    : colour-number (ntsc palette)
+  tiles   : 960/960  (100.0000%)
+  pixels  : 61440/61440  (100.0000%)
+RESULT: PASS (need >= 1.0000)
+STATUS: DONE
+### start index 42
+check_render[auto]: best screen = nurse__yizhen_smile__l (window 0), score 61440/61440
+check_render: screen=nurse__yizhen_smile__l shot=/tmp/ms/frame_000011.png
+  mode    : colour-number (ntsc palette)
+  tiles   : 960/960  (100.0000%)
+  pixels  : 61440/61440  (100.0000%)
+RESULT: PASS (need >= 1.0000)
+STATUS: DONE
+### start index 84
+check_render[auto]: best screen = hall__xinyan_smile__l (window 1), score 61440/61440
+check_render: screen=hall__xinyan_smile__l shot=/tmp/ms/frame_000011.png
+  mode    : colour-number (ntsc palette)
+  tiles   : 960/960  (100.0000%)
+  pixels  : 61440/61440  (100.0000%)
+RESULT: PASS (need >= 1.0000)
+STATUS: DONE
+### start index 126
+check_render[auto]: best screen = shop__yutong_smile__r (window 1), score 61440/61440
+check_render: screen=shop__yutong_smile__r shot=/tmp/ms/frame_000011.png
+  mode    : colour-number (ntsc palette)
+  tiles   : 960/960  (100.0000%)
+  pixels  : 61440/61440  (100.0000%)
+RESULT: PASS (need >= 1.0000)
+STATUS: DONE
+### start index 168
+check_render[auto]: best screen = library__xiaozhu_smile__l (window 2), score 61440/61440
+check_render: screen=library__xiaozhu_smile__l shot=/tmp/ms/frame_000011.png
+  mode    : colour-number (ntsc palette)
+  tiles   : 960/960  (100.0000%)
+  pixels  : 61440/61440  (100.0000%)
+RESULT: PASS (need >= 1.0000)
+STATUS: DONE
+### start index 210
+check_render[auto]: best screen = shop__yuqing_smile__l (window 2), score 61440/61440
+check_render: screen=shop__yuqing_smile__l shot=/tmp/ms/frame_000011.png
+  mode    : colour-number (ntsc palette)
+  tiles   : 960/960  (100.0000%)
+  pixels  : 61440/61440  (100.0000%)
+RESULT: PASS (need >= 1.0000)
+STATUS: DONE
+### start index 252
+check_render[auto]: best screen = gym__yuqing_smile__r (window 3), score 61440/61440
+check_render: screen=gym__yuqing_smile__r shot=/tmp/ms/frame_000011.png
+  mode    : colour-number (ntsc palette)
+  tiles   : 960/960  (100.0000%)
+  pixels  : 61440/61440  (100.0000%)
+RESULT: PASS (need >= 1.0000)
+STATUS: DONE
+### start index 294
+check_render[auto]: best screen = yard__zhihan_smile__l (window 3), score 61440/61440
+check_render: screen=yard__zhihan_smile__l shot=/tmp/ms/frame_000011.png
+  mode    : colour-number (ntsc palette)
+  tiles   : 960/960  (100.0000%)
+  pixels  : 61440/61440  (100.0000%)
+RESULT: PASS (need >= 1.0000)
+STATUS: DONE
