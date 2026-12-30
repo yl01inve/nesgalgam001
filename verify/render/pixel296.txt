@@ -1,4 +1,0 @@
-frames 296 screens 296
-pixel-exact RGB: 296/296 frames == screens.json (index order)
-bad: []
-RESULT: PASS
