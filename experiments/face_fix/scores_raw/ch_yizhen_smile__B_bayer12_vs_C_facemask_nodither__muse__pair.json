@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__B_bayer12_vs_C_facemask_nodither",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_yizhen_smile__B_bayer12_vs_C_facemask_nodither.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 24.6,
+    "text": "{\"clearer\":\"tie\",\"reason\":\"放大後兩側臉部在眼眉連續性、嘴形可辨度、鼻影與膚色均勻度上幾無差異，均無明顯抖色雜點覆蓋臉部。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "tie",
+    "reason": "放大後兩側臉部在眼眉連續性、嘴形可辨度、鼻影與膚色均勻度上幾無差異，均無明顯抖色雜點覆蓋臉部。"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__B_bayer12_vs_C_facemask_nodither",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xinyan_smile__B_bayer12_vs_C_facemask_nodither.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 28.0,
+    "text": "{\"clearer\": \"tie\", \"reason\": \"兩側眼眉連續度、嘴形可辨度、鼻影清晰度與膚色均勻度相當，皆無明顯斑駁或抖色雜點蓋臉，臉部清晰度無可辨差異。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "tie",
+    "reason": "兩側眼眉連續度、嘴形可辨度、鼻影清晰度與膚色均勻度相當，皆無明顯斑駁或抖色雜點蓋臉，臉部清晰度無可辨差異。"
+  }
+}

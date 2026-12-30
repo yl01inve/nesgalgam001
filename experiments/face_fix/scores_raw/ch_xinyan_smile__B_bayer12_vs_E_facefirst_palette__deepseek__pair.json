@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__B_bayer12_vs_E_facefirst_palette",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xinyan_smile__B_bayer12_vs_E_facefirst_palette.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 19.4,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右圖膚色較均勻且無明顯抖色雜點蓋臉，眼/眉/嘴仍可辨識。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右圖膚色較均勻且無明顯抖色雜點蓋臉，眼/眉/嘴仍可辨識。"
+  }
+}

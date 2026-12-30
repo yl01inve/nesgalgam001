@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__C_facemask_nodither_vs_E_facefirst_palette",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_zhihan_smile__C_facemask_nodither_vs_E_facefirst_palette.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 14.9,
+    "text": "{\"clearer\":\"LEFT\",\"reason\":\"左臉膚色較連續，眼眉與嘴形較可辨，右臉有較多白色抖色雜點蓋住臉部。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左臉膚色較連續，眼眉與嘴形較可辨，右臉有較多白色抖色雜點蓋住臉部。"
+  }
+}

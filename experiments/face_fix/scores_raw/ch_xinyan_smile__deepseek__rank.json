@@ -1,0 +1,74 @@
+{
+  "model": "deepseek",
+  "kind": "rank",
+  "key": "ch_xinyan_smile",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/ch_xinyan_smile__rankstrip.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 27.7,
+    "text": "{\"ranking\":[\"C_facemask_nodither\",\"D_nodither\",\"A_baseline\",\"E_facefirst_palette\",\"B_bayer12\",\"F_edgeboost\"],\"best\":\"C_facemask_nodither\",\"worst\":\"F_edgeboost\",\"defects\":{\"C_facemask_nodither\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"臉部遮罩關閉抖色，眼眉、嘴形、鼻影與膚色都清楚。\"},\"D_nodither\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"全圖無抖色，臉部乾淨，五官連續可辨。\"},\"A_baseline\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"baseline 抖色輕微，膚色有些雜點，但主要五官仍可辨。\"},\"E_facefirst_palette\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":false,\"comment\":\"臉部調色偏黃且膚色斑駁，鼻影較弱，但眼嘴仍可辨識。\"},\"B_bayer12\":{\"eyes_broken\":false,\"mouth_unclear\":true,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"Bayer 抖色規則覆蓋臉部，嘴形與鼻影被雜點干擾較不清楚。\"},\"F_edgeboost\":{\"eyes_broken\":true,\"mouth_unclear\":true,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":false,\"comment\":\"邊緣增強產生白色瑕疵，眼線與嘴形不連續，膚色斑駁。\"}}}",
+    "attempt": 1
+  },
+  "parsed": {
+    "ranking": [
+      "C_facemask_nodither",
+      "D_nodither",
+      "A_baseline",
+      "E_facefirst_palette",
+      "B_bayer12",
+      "F_edgeboost"
+    ],
+    "best": "C_facemask_nodither",
+    "worst": "F_edgeboost",
+    "defects": {
+      "C_facemask_nodither": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "臉部遮罩關閉抖色，眼眉、嘴形、鼻影與膚色都清楚。"
+      },
+      "D_nodither": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "全圖無抖色，臉部乾淨，五官連續可辨。"
+      },
+      "A_baseline": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "baseline 抖色輕微，膚色有些雜點，但主要五官仍可辨。"
+      },
+      "E_facefirst_palette": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "臉部調色偏黃且膚色斑駁，鼻影較弱，但眼嘴仍可辨識。"
+      },
+      "B_bayer12": {
+        "eyes_broken": false,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "Bayer 抖色規則覆蓋臉部，嘴形與鼻影被雜點干擾較不清楚。"
+      },
+      "F_edgeboost": {
+        "eyes_broken": true,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "邊緣增強產生白色瑕疵，眼線與嘴形不連續，膚色斑駁。"
+      }
+    }
+  }
+}

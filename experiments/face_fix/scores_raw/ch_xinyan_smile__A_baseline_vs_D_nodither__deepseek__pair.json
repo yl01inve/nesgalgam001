@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__A_baseline_vs_D_nodither",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xinyan_smile__A_baseline_vs_D_nodither.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 4.0,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"LEFT 的臉部膚色較平滑、抖色雜點較少，眼眉與嘴形仍連續可辨，右側臉部則有明顯斑駁雜點。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "LEFT 的臉部膚色較平滑、抖色雜點較少，眼眉與嘴形仍連續可辨，右側臉部則有明顯斑駁雜點。"
+  }
+}

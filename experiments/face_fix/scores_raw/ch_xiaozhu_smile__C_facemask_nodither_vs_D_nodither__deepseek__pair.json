@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__C_facemask_nodither_vs_D_nodither",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xiaozhu_smile__C_facemask_nodither_vs_D_nodither.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 24.7,
+    "text": "{\"clearer\": \"tie\", \"reason\": \"左右脸部细节相同，眼眉、嘴形、鼻影与抖色杂点均无明显差异。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "tie",
+    "reason": "左右脸部细节相同，眼眉、嘴形、鼻影与抖色杂点均无明显差异。"
+  }
+}

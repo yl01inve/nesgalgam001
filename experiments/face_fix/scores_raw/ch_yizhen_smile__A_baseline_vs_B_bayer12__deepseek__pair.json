@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__A_baseline_vs_B_bayer12",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_yizhen_smile__A_baseline_vs_B_bayer12.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 37.9,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側臉部的眼眉線條較連續，膚色較均勻且抖色雜點較少。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側臉部的眼眉線條較連續，膚色較均勻且抖色雜點較少。"
+  }
+}

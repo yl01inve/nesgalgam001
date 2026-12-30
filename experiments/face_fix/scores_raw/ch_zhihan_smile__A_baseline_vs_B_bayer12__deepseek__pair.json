@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__A_baseline_vs_B_bayer12",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_zhihan_smile__A_baseline_vs_B_bayer12.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 13.5,
+    "text": "{\"clearer\":\"tie\",\"reason\":\"左右臉在眼眉連續性、嘴形、鼻影與膚色雜點等標準上幾乎無差異，無法明顯判定哪邊較清楚。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "tie",
+    "reason": "左右臉在眼眉連續性、嘴形、鼻影與膚色雜點等標準上幾乎無差異，無法明顯判定哪邊較清楚。"
+  }
+}

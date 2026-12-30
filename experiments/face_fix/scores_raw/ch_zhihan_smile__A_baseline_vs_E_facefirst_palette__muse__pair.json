@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__A_baseline_vs_E_facefirst_palette",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_zhihan_smile__A_baseline_vs_E_facefirst_palette.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 12.7,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左側眼眉嘴形較連續可辨、頰部膚色塊平整乾淨，右側臉頰與下巴有抖色雜點斑駁蓋臉較糊。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左側眼眉嘴形較連續可辨、頰部膚色塊平整乾淨，右側臉頰與下巴有抖色雜點斑駁蓋臉較糊。"
+  }
+}

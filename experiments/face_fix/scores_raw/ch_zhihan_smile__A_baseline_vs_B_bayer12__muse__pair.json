@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__A_baseline_vs_B_bayer12",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_zhihan_smile__A_baseline_vs_B_bayer12.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 24.1,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側眼眉線條較連續、嘴形可辨，鼻影較收斂，膚色均勻少斑駁且無抖色雜點蓋臉。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側眼眉線條較連續、嘴形可辨，鼻影較收斂，膚色均勻少斑駁且無抖色雜點蓋臉。"
+  }
+}

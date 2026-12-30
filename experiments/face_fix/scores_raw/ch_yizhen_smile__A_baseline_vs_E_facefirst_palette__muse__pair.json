@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__A_baseline_vs_E_facefirst_palette",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_yizhen_smile__A_baseline_vs_E_facefirst_palette.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 34.7,
+    "text": "{\"clearer\":\"tie\",\"reason\":\"以臉部為限，兩側眼眉連續、嘴形可辨、鼻影與膚色皆平整相近，無明顯斑駁或抖色雜點直接蓋臉。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "tie",
+    "reason": "以臉部為限，兩側眼眉連續、嘴形可辨、鼻影與膚色皆平整相近，無明顯斑駁或抖色雜點直接蓋臉。"
+  }
+}

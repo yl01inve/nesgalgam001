@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__B_bayer12_vs_D_nodither",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xiaozhu_smile__B_bayer12_vs_D_nodither.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 21.1,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右邊眼眉與嘴形較連續可辨，膚色較不斑駁且抖色雜點較少。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右邊眼眉與嘴形較連續可辨，膚色較不斑駁且抖色雜點較少。"
+  }
+}

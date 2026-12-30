@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__C_facemask_nodither_vs_D_nodither",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xinyan_smile__C_facemask_nodither_vs_D_nodither.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 20.2,
+    "text": "{\"clearer\": \"tie\", \"reason\": \"在此放大對照下兩邊眼眉連續度、嘴形、鼻影與膚色平整度及臉部抖色雜點覆蓋程度皆無明顯差異。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "tie",
+    "reason": "在此放大對照下兩邊眼眉連續度、嘴形、鼻影與膚色平整度及臉部抖色雜點覆蓋程度皆無明顯差異。"
+  }
+}

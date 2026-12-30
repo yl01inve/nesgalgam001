@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__B_bayer12_vs_D_nodither",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_yizhen_smile__B_bayer12_vs_D_nodither.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 18.9,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右臉眼白與嘴齒更乾淨連續，膚色均勻無明顯抖色雜點蓋臉，眉眼鼻影皆比左側清晰可辨。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右臉眼白與嘴齒更乾淨連續，膚色均勻無明顯抖色雜點蓋臉，眉眼鼻影皆比左側清晰可辨。"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__B_bayer12_vs_D_nodither",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_yizhen_smile__B_bayer12_vs_D_nodither.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 19.4,
+    "text": "{\"clearer\":\"tie\",\"reason\":\"左右兩邊的眼眉、嘴形、鼻影與膚色細節幾乎一致，未見明顯抖色雜點差異。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "tie",
+    "reason": "左右兩邊的眼眉、嘴形、鼻影與膚色細節幾乎一致，未見明顯抖色雜點差異。"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__A_baseline_vs_C_facemask_nodither",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xinyan_smile__A_baseline_vs_C_facemask_nodither.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 16.1,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側臉部無抖色雜點、膚色均勻，眼眉嘴鼻影皆連續清晰可辨。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側臉部無抖色雜點、膚色均勻，眼眉嘴鼻影皆連續清晰可辨。"
+  }
+}

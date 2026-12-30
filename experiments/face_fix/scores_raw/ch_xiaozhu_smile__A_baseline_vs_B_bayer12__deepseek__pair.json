@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__A_baseline_vs_B_bayer12",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xiaozhu_smile__A_baseline_vs_B_bayer12.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 18.0,
+    "text": "{\"clearer\":\"tie\",\"reason\":\"左右兩邊的眼、眉、嘴、鼻影與膚色細節一致，無明顯抖色差異。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "tie",
+    "reason": "左右兩邊的眼、眉、嘴、鼻影與膚色細節一致，無明顯抖色差異。"
+  }
+}

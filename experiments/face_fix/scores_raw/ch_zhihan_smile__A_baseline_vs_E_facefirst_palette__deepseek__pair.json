@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__A_baseline_vs_E_facefirst_palette",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_zhihan_smile__A_baseline_vs_E_facefirst_palette.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 1.4,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左臉眼眉與嘴形較連續可辨，膚色較平滑；右臉有明顯抖色雜點與斑駁蓋臉。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左臉眼眉與嘴形較連續可辨，膚色較平滑；右臉有明顯抖色雜點與斑駁蓋臉。"
+  }
+}

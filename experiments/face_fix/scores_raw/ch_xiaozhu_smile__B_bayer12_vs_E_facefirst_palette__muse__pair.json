@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__B_bayer12_vs_E_facefirst_palette",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xiaozhu_smile__B_bayer12_vs_E_facefirst_palette.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 15.0,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左臉眼眉較連續、嘴形可辨，膚色斑駁與抖色雜點覆蓋少於右臉，整體較清晰。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左臉眼眉較連續、嘴形可辨，膚色斑駁與抖色雜點覆蓋少於右臉，整體較清晰。"
+  }
+}

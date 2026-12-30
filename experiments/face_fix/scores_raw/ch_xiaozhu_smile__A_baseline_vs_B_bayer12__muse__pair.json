@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__A_baseline_vs_B_bayer12",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xiaozhu_smile__A_baseline_vs_B_bayer12.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 20.9,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左側眼眉連續完整、嘴形唇線分明可辨且膚色均勻無抖色雜點蓋臉，臉部整體比右側更清楚。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左側眼眉連續完整、嘴形唇線分明可辨且膚色均勻無抖色雜點蓋臉，臉部整體比右側更清楚。"
+  }
+}

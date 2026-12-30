@@ -1,0 +1,74 @@
+{
+  "model": "muse",
+  "kind": "rank",
+  "key": "ch_zhihan_smile",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/ch_zhihan_smile__rankstrip.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 36.6,
+    "text": "{\"ranking\": [\"E_facefirst_palette\", \"C_facemask_nodither\", \"F_edgeboost\", \"D_nodither\", \"B_bayer12\", \"A_baseline\"], \"best\": \"E_facefirst_palette\", \"worst\": \"A_baseline\", \"defects\": {\"A_baseline\": {\"eyes_broken\": true, \"mouth_unclear\": true, \"nose_mushy\": true, \"skin_blotchy\": true, \"dither_noise_on_face\": true, \"comment\": \"額頭與頰緣佈滿粗粒抖色雜點，眼眉被切斷嘴形糊化最嚴重\"}, \"B_bayer12\": {\"eyes_broken\": false, \"mouth_unclear\": false, \"nose_mushy\": true, \"skin_blotchy\": true, \"dither_noise_on_face\": true, \"comment\": \"Bayer有序抖色仍在髮際與頰邊留格狀雜點，粉色腮紅呈生硬塊狀\"}, \"C_facemask_nodither\": {\"eyes_broken\": false, \"mouth_unclear\": false, \"nose_mushy\": false, \"skin_blotchy\": true, \"dither_noise_on_face\": false, \"comment\": \"臉部遮罩無抖色，眼眉嘴線最乾淨連續，僅腮紅為平塗實色塊\"}, \"D_nodither\": {\"eyes_broken\": false, \"mouth_unclear\": true, \"nose_mushy\": true, \"skin_blotchy\": true, \"dither_noise_on_face\": false, \"comment\": \"無抖色但平塗導致腮紅色塊擴散，鼻影糊化嘴唇對比偏弱\"}, \"E_facefirst_palette\": {\"eyes_broken\": false, \"mouth_unclear\": false, \"nose_mushy\": false, \"skin_blotchy\": false, \"dither_noise_on_face\": false, \"comment\": \"膚色優先調色，眼眉最連續可辨，嘴形與膚色過渡最接近原圖\"}, \"F_edgeboost\": {\"eyes_broken\": false, \"mouth_unclear\": false, \"nose_mushy\": true, \"skin_blotchy\": true, \"dither_noise_on_face\": false, \"comment\": \"邊緣增強使眼線眉線最銳利，腮紅仍為實色塊但無雜點蓋臉\"}}}",
+    "attempt": 1
+  },
+  "parsed": {
+    "ranking": [
+      "E_facefirst_palette",
+      "C_facemask_nodither",
+      "F_edgeboost",
+      "D_nodither",
+      "B_bayer12",
+      "A_baseline"
+    ],
+    "best": "E_facefirst_palette",
+    "worst": "A_baseline",
+    "defects": {
+      "A_baseline": {
+        "eyes_broken": true,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "額頭與頰緣佈滿粗粒抖色雜點，眼眉被切斷嘴形糊化最嚴重"
+      },
+      "B_bayer12": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "Bayer有序抖色仍在髮際與頰邊留格狀雜點，粉色腮紅呈生硬塊狀"
+      },
+      "C_facemask_nodither": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "臉部遮罩無抖色，眼眉嘴線最乾淨連續，僅腮紅為平塗實色塊"
+      },
+      "D_nodither": {
+        "eyes_broken": false,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "無抖色但平塗導致腮紅色塊擴散，鼻影糊化嘴唇對比偏弱"
+      },
+      "E_facefirst_palette": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "膚色優先調色，眼眉最連續可辨，嘴形與膚色過渡最接近原圖"
+      },
+      "F_edgeboost": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "邊緣增強使眼線眉線最銳利，腮紅仍為實色塊但無雜點蓋臉"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__A_baseline_vs_C_facemask_nodither",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_zhihan_smile__A_baseline_vs_C_facemask_nodither.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 13.6,
+    "text": "{\"clearer\":\"tie\",\"reason\":\"兩邊眼、嘴、鼻影與膚色細節幾乎相同，沒有明顯抖色雜點蓋臉。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "tie",
+    "reason": "兩邊眼、嘴、鼻影與膚色細節幾乎相同，沒有明顯抖色雜點蓋臉。"
+  }
+}

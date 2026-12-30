@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__A_baseline_vs_D_nodither",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xinyan_smile__A_baseline_vs_D_nodither.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 32.2,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"RIGHT臉部膚色更均勻無明顯抖色雜點蓋臉，眼/眉與嘴線連續可辨，鼻影較不糊，整體較LEFT清晰。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "RIGHT臉部膚色更均勻無明顯抖色雜點蓋臉，眼/眉與嘴線連續可辨，鼻影較不糊，整體較LEFT清晰。"
+  }
+}

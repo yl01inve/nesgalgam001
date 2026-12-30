@@ -1,0 +1,74 @@
+{
+  "model": "muse",
+  "kind": "rank",
+  "key": "ch_xiaozhu_smile",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/ch_xiaozhu_smile__rankstrip.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 17.6,
+    "text": "{\"ranking\": [\"E_facefirst_palette\", \"F_edgeboost\", \"C_facemask_nodither\", \"D_nodither\", \"A_baseline\", \"B_bayer12\"], \"best\": \"E_facefirst_palette\", \"worst\": \"B_bayer12\", \"defects\": {\"A_baseline\": {\"eyes_broken\": true, \"mouth_unclear\": true, \"nose_mushy\": true, \"skin_blotchy\": true, \"dither_noise_on_face\": true, \"comment\": \"額頭與下巴大白塊斷裂，眼眉受塊狀色階切碎，膚色粉白二值斑駁\"}, \"B_bayer12\": {\"eyes_broken\": true, \"mouth_unclear\": true, \"nose_mushy\": true, \"skin_blotchy\": true, \"dither_noise_on_face\": true, \"comment\": \"Bayer棋盤抖色雜點覆蓋全臉，眼眉最破碎、嘴形被色塊吞沒、清晰度最差\"}, \"C_facemask_nodither\": {\"eyes_broken\": false, \"mouth_unclear\": true, \"nose_mushy\": true, \"skin_blotchy\": true, \"dither_noise_on_face\": false, \"comment\": \"臉部遮罩無抖色故眼較乾淨，但嘴形仍糊且膚色粉白斑駁、鼻影糊掉\"}, \"D_nodither\": {\"eyes_broken\": false, \"mouth_unclear\": true, \"nose_mushy\": true, \"skin_blotchy\": true, \"dither_noise_on_face\": false, \"comment\": \"全圖無抖色但色階斷層生硬，白塊邊緣銳利、嘴形像素化鼻影消失\"}, \"E_facefirst_palette\": {\"eyes_broken\": false, \"mouth_unclear\": false, \"nose_mushy\": true, \"skin_blotchy\": false, \"dither_noise_on_face\": false, \"comment\": \"調色盤優先分配膚色，膚色過渡最自然、眼嘴連續可辨，僅鼻影仍偏糊\"}, \"F_edgeboost\": {\"eyes_broken\": false, \"mouth_unclear\": false, \"nose_mushy\": true, \"skin_blotchy\": true, \"dither_noise_on_face\": false, \"comment\": \"邊緣增強使眼線嘴線最銳利，但臉頰仍斑駁且髮緣有假輪廓橙邊\"}}}",
+    "attempt": 1
+  },
+  "parsed": {
+    "ranking": [
+      "E_facefirst_palette",
+      "F_edgeboost",
+      "C_facemask_nodither",
+      "D_nodither",
+      "A_baseline",
+      "B_bayer12"
+    ],
+    "best": "E_facefirst_palette",
+    "worst": "B_bayer12",
+    "defects": {
+      "A_baseline": {
+        "eyes_broken": true,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "額頭與下巴大白塊斷裂，眼眉受塊狀色階切碎，膚色粉白二值斑駁"
+      },
+      "B_bayer12": {
+        "eyes_broken": true,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "Bayer棋盤抖色雜點覆蓋全臉，眼眉最破碎、嘴形被色塊吞沒、清晰度最差"
+      },
+      "C_facemask_nodither": {
+        "eyes_broken": false,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "臉部遮罩無抖色故眼較乾淨，但嘴形仍糊且膚色粉白斑駁、鼻影糊掉"
+      },
+      "D_nodither": {
+        "eyes_broken": false,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "全圖無抖色但色階斷層生硬，白塊邊緣銳利、嘴形像素化鼻影消失"
+      },
+      "E_facefirst_palette": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": true,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "調色盤優先分配膚色，膚色過渡最自然、眼嘴連續可辨，僅鼻影仍偏糊"
+      },
+      "F_edgeboost": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "邊緣增強使眼線嘴線最銳利，但臉頰仍斑駁且髮緣有假輪廓橙邊"
+      }
+    }
+  }
+}

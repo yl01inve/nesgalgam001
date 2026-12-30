@@ -1,0 +1,1830 @@
+{
+  "rankstrips": {
+    "ch_yizhen_smile__deepseek": {
+      "model": "deepseek",
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "ranking": [
+          "D_nodither",
+          "C_facemask_nodither",
+          "E_facefirst_palette",
+          "A_baseline",
+          "B_bayer12",
+          "F_edgeboost"
+        ],
+        "best": "D_nodither",
+        "worst": "F_edgeboost",
+        "defects": {
+          "A_baseline": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "脸部基本可辨，眼眉嘴形清楚，仅局部轻微色阶。"
+          },
+          "B_bayer12": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "Bayer抖动铺满脸部，肤色斑驳且鼻影发糊。"
+          },
+          "C_facemask_nodither": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "脸部mask内无抖动，眼眉嘴清楚，鼻影稍淡但可辨。"
+          },
+          "D_nodither": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "全局无抖动，脸部平滑，眼眉嘴与鼻影最清楚。"
+          },
+          "E_facefirst_palette": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "脸部五官清楚且无抖色，但脖子/肤色色偏突兀。"
+          },
+          "F_edgeboost": {
+            "eyes_broken": true,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "边缘增强白块噪点盖脸，眼眉受损，肤色斑驳。"
+          }
+        }
+      },
+      "ok": true,
+      "elapsed": 19.0
+    },
+    "ch_yizhen_smile__muse": {
+      "model": "muse",
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "ranking": [
+          "E_facefirst_palette",
+          "C_facemask_nodither",
+          "D_nodither",
+          "A_baseline",
+          "B_bayer12",
+          "F_edgeboost"
+        ],
+        "best": "E_facefirst_palette",
+        "worst": "F_edgeboost",
+        "defects": {
+          "A_baseline": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "臉頰有輕微抖色與斑駁但眼眉嘴形仍可辨識"
+          },
+          "B_bayer12": {
+            "eyes_broken": true,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "Bayer有序抖色雜點覆蓋臉部眼周連續性下降"
+          },
+          "C_facemask_nodither": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "臉部遮罩無抖色膚色均勻眼嘴清晰"
+          },
+          "D_nodither": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "全圖無抖色臉部乾淨但鼻影色階略糊"
+          },
+          "E_facefirst_palette": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "臉部優先配色膚色最飽滿均勻五官最清晰"
+          },
+          "F_edgeboost": {
+            "eyes_broken": true,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "邊緣強化造成白塊挖空眼嘴變形膚色斷裂最糊"
+          }
+        }
+      },
+      "ok": true,
+      "elapsed": 26.9
+    },
+    "ch_zhihan_smile__deepseek": {
+      "model": "deepseek",
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "ranking": [
+          "C_facemask_nodither",
+          "D_nodither",
+          "F_edgeboost",
+          "A_baseline",
+          "E_facefirst_palette",
+          "B_bayer12"
+        ],
+        "best": "C_facemask_nodither",
+        "worst": "B_bayer12",
+        "defects": {
+          "A_baseline": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "脸颊有水平色带与轻微抖动，鼻影偏糊。"
+          },
+          "B_bayer12": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "Bayer 网点覆盖脸颊，肤色斑驳，抖色杂点明显。"
+          },
+          "C_facemask_nodither": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "脸部无抖动，眼/眉/嘴清晰，肤色均匀。"
+          },
+          "D_nodither": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "无抖动，脸部平滑，眼嘴可辨。"
+          },
+          "E_facefirst_palette": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "脸颊色块斑驳，鼻影糊，仍有抖动杂点。"
+          },
+          "F_edgeboost": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "边缘增强使眼眉较锐，但肤色斑驳且抖色杂点被强化。"
+          }
+        }
+      },
+      "ok": true,
+      "elapsed": 14.0
+    },
+    "ch_zhihan_smile__muse": {
+      "model": "muse",
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "ranking": [
+          "E_facefirst_palette",
+          "C_facemask_nodither",
+          "F_edgeboost",
+          "D_nodither",
+          "B_bayer12",
+          "A_baseline"
+        ],
+        "best": "E_facefirst_palette",
+        "worst": "A_baseline",
+        "defects": {
+          "A_baseline": {
+            "eyes_broken": true,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "額頭與頰緣佈滿粗粒抖色雜點，眼眉被切斷嘴形糊化最嚴重"
+          },
+          "B_bayer12": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "Bayer有序抖色仍在髮際與頰邊留格狀雜點，粉色腮紅呈生硬塊狀"
+          },
+          "C_facemask_nodither": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "臉部遮罩無抖色，眼眉嘴線最乾淨連續，僅腮紅為平塗實色塊"
+          },
+          "D_nodither": {
+            "eyes_broken": false,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "無抖色但平塗導致腮紅色塊擴散，鼻影糊化嘴唇對比偏弱"
+          },
+          "E_facefirst_palette": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "膚色優先調色，眼眉最連續可辨，嘴形與膚色過渡最接近原圖"
+          },
+          "F_edgeboost": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "邊緣增強使眼線眉線最銳利，腮紅仍為實色塊但無雜點蓋臉"
+          }
+        }
+      },
+      "ok": true,
+      "elapsed": 36.6
+    },
+    "ch_xiaozhu_smile__deepseek": {
+      "model": "deepseek",
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "ranking": [
+          "C_facemask_nodither",
+          "E_facefirst_palette",
+          "D_nodither",
+          "A_baseline",
+          "B_bayer12",
+          "F_edgeboost"
+        ],
+        "best": "C_facemask_nodither",
+        "worst": "F_edgeboost",
+        "defects": {
+          "A_baseline": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "五官可辨，但肤色呈块状，脸上无明显抖色杂点。"
+          },
+          "B_bayer12": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "脸部布满Bayer抖色网格，肤色斑驳，鼻影被杂点干扰。"
+          },
+          "C_facemask_nodither": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "脸部无抖动，眼眉嘴鼻清晰，肤色较均匀。"
+          },
+          "D_nodither": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "无抖色，五官清楚，但肤色块状略斑驳。"
+          },
+          "E_facefirst_palette": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "脸部优先调色，五官清晰，但肤色有轻微斑点。"
+          },
+          "F_edgeboost": {
+            "eyes_broken": true,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "边缘增强在脸上产生大量彩色杂点，肤色斑驳，眉毛与鼻影受干扰。"
+          }
+        }
+      },
+      "ok": true,
+      "elapsed": 16.2
+    },
+    "ch_xiaozhu_smile__muse": {
+      "model": "muse",
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "ranking": [
+          "E_facefirst_palette",
+          "F_edgeboost",
+          "C_facemask_nodither",
+          "D_nodither",
+          "A_baseline",
+          "B_bayer12"
+        ],
+        "best": "E_facefirst_palette",
+        "worst": "B_bayer12",
+        "defects": {
+          "A_baseline": {
+            "eyes_broken": true,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "額頭與下巴大白塊斷裂，眼眉受塊狀色階切碎，膚色粉白二值斑駁"
+          },
+          "B_bayer12": {
+            "eyes_broken": true,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "Bayer棋盤抖色雜點覆蓋全臉，眼眉最破碎、嘴形被色塊吞沒、清晰度最差"
+          },
+          "C_facemask_nodither": {
+            "eyes_broken": false,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "臉部遮罩無抖色故眼較乾淨，但嘴形仍糊且膚色粉白斑駁、鼻影糊掉"
+          },
+          "D_nodither": {
+            "eyes_broken": false,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "全圖無抖色但色階斷層生硬，白塊邊緣銳利、嘴形像素化鼻影消失"
+          },
+          "E_facefirst_palette": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "調色盤優先分配膚色，膚色過渡最自然、眼嘴連續可辨，僅鼻影仍偏糊"
+          },
+          "F_edgeboost": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "邊緣增強使眼線嘴線最銳利，但臉頰仍斑駁且髮緣有假輪廓橙邊"
+          }
+        }
+      },
+      "ok": true,
+      "elapsed": 17.6
+    },
+    "ch_xinyan_smile__deepseek": {
+      "model": "deepseek",
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "ranking": [
+          "C_facemask_nodither",
+          "D_nodither",
+          "A_baseline",
+          "E_facefirst_palette",
+          "B_bayer12",
+          "F_edgeboost"
+        ],
+        "best": "C_facemask_nodither",
+        "worst": "F_edgeboost",
+        "defects": {
+          "C_facemask_nodither": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "臉部遮罩關閉抖色，眼眉、嘴形、鼻影與膚色都清楚。"
+          },
+          "D_nodither": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "全圖無抖色，臉部乾淨，五官連續可辨。"
+          },
+          "A_baseline": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "baseline 抖色輕微，膚色有些雜點，但主要五官仍可辨。"
+          },
+          "E_facefirst_palette": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "臉部調色偏黃且膚色斑駁，鼻影較弱，但眼嘴仍可辨識。"
+          },
+          "B_bayer12": {
+            "eyes_broken": false,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "Bayer 抖色規則覆蓋臉部，嘴形與鼻影被雜點干擾較不清楚。"
+          },
+          "F_edgeboost": {
+            "eyes_broken": true,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "邊緣增強產生白色瑕疵，眼線與嘴形不連續，膚色斑駁。"
+          }
+        }
+      },
+      "ok": true,
+      "elapsed": 27.7
+    },
+    "ch_xinyan_smile__muse": {
+      "model": "muse",
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "ranking": [
+          "C_facemask_nodither",
+          "D_nodither",
+          "A_baseline",
+          "B_bayer12",
+          "E_facefirst_palette",
+          "F_edgeboost"
+        ],
+        "best": "C_facemask_nodither",
+        "worst": "F_edgeboost",
+        "defects": {
+          "A_baseline": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "臉頰與頸部有細微抖色雜點覆蓋膚色略黃斑，但眼眉嘴仍連續可辨"
+          },
+          "B_bayer12": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "Bayer 1:2 點陣抖色覆蓋全臉，鼻影被點陣糊化膚色斑駁感更重"
+          },
+          "C_facemask_nodither": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "臉部遮罩無抖色膚色平順，眼眉嘴鼻影皆連續清晰最乾淨"
+          },
+          "D_nodither": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "全圖無抖色臉部乾淨平順，僅調色板未針對臉部略平淡但清晰度次佳"
+          },
+          "E_facefirst_palette": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "無抖色但膚色量化成分層橫條色塊，鼻影消失膚色黃化斑駁嚴重"
+          },
+          "F_edgeboost": {
+            "eyes_broken": true,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "邊緣強化導致大塊馬賽克色塊，眼鏡斷裂嘴形糊掉鼻影膚色斑駁最嚴重"
+          }
+        }
+      },
+      "ok": true,
+      "elapsed": 28.5
+    }
+  },
+  "pairs": {
+    "ch_yizhen_smile__A_baseline_vs_B_bayer12__deepseek": {
+      "model": "deepseek",
+      "key": "ch_yizhen_smile__A_baseline_vs_B_bayer12",
+      "left": "B_bayer12",
+      "right": "A_baseline",
+      "pair": [
+        "A_baseline",
+        "B_bayer12"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側臉部的眼眉線條較連續，膚色較均勻且抖色雜點較少。"
+      },
+      "ok": true,
+      "elapsed": 37.9
+    },
+    "ch_yizhen_smile__A_baseline_vs_B_bayer12__muse": {
+      "model": "muse",
+      "key": "ch_yizhen_smile__A_baseline_vs_B_bayer12",
+      "left": "B_bayer12",
+      "right": "A_baseline",
+      "pair": [
+        "A_baseline",
+        "B_bayer12"
+      ],
+      "parsed": {
+        "clearer": "tie",
+        "reason": "兩側臉部在眼/眉連續度、嘴形、鼻影與膚色純淨度上表現一致，無明顯糊化或雜點差異。"
+      },
+      "ok": true,
+      "elapsed": 38.1
+    },
+    "ch_yizhen_smile__A_baseline_vs_C_facemask_nodither__deepseek": {
+      "model": "deepseek",
+      "key": "ch_yizhen_smile__A_baseline_vs_C_facemask_nodither",
+      "left": "A_baseline",
+      "right": "C_facemask_nodither",
+      "pair": [
+        "A_baseline",
+        "C_facemask_nodither"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉與嘴形較連續可辨，膚色較乾淨且臉上抖色雜點較少。"
+      },
+      "ok": true,
+      "elapsed": 9.3
+    },
+    "ch_yizhen_smile__A_baseline_vs_C_facemask_nodither__muse": {
+      "model": "muse",
+      "key": "ch_yizhen_smile__A_baseline_vs_C_facemask_nodither",
+      "left": "A_baseline",
+      "right": "C_facemask_nodither",
+      "pair": [
+        "A_baseline",
+        "C_facemask_nodither"
+      ],
+      "parsed": {
+        "clearer": "tie",
+        "reason": "兩邊臉部的眼眉連續性、嘴形可辨度與膚色平整度相當，皆無鼻影糊與抖色雜點蓋臉的明顯差異。"
+      },
+      "ok": true,
+      "elapsed": 43.0
+    },
+    "ch_yizhen_smile__A_baseline_vs_D_nodither__deepseek": {
+      "model": "deepseek",
+      "key": "ch_yizhen_smile__A_baseline_vs_D_nodither",
+      "left": "D_nodither",
+      "right": "A_baseline",
+      "pair": [
+        "A_baseline",
+        "D_nodither"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右邊眼白與牙齒較白、輪廓連續，臉部抖色雜點較少，因此較清楚。"
+      },
+      "ok": true,
+      "elapsed": 12.1
+    },
+    "ch_yizhen_smile__A_baseline_vs_D_nodither__muse": {
+      "model": "muse",
+      "key": "ch_yizhen_smile__A_baseline_vs_D_nodither",
+      "left": "D_nodither",
+      "right": "A_baseline",
+      "pair": [
+        "A_baseline",
+        "D_nodither"
+      ],
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側眼眉與嘴形連續可辨、鼻影較清晰且膚色均勻無明顯抖色雜點覆蓋，整體較右側清楚。"
+      },
+      "ok": true,
+      "elapsed": 40.3
+    },
+    "ch_yizhen_smile__A_baseline_vs_E_facefirst_palette__deepseek": {
+      "model": "deepseek",
+      "key": "ch_yizhen_smile__A_baseline_vs_E_facefirst_palette",
+      "left": "A_baseline",
+      "right": "E_facefirst_palette",
+      "pair": [
+        "A_baseline",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右臉五官邊緣較乾淨，且左側下巴與脖子有明顯抖色雜點造成膚色斑駁。"
+      },
+      "ok": true,
+      "elapsed": 3.0
+    },
+    "ch_yizhen_smile__A_baseline_vs_E_facefirst_palette__muse": {
+      "model": "muse",
+      "key": "ch_yizhen_smile__A_baseline_vs_E_facefirst_palette",
+      "left": "A_baseline",
+      "right": "E_facefirst_palette",
+      "pair": [
+        "A_baseline",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "tie",
+        "reason": "以臉部為限，兩側眼眉連續、嘴形可辨、鼻影與膚色皆平整相近，無明顯斑駁或抖色雜點直接蓋臉。"
+      },
+      "ok": true,
+      "elapsed": 34.7
+    },
+    "ch_yizhen_smile__B_bayer12_vs_C_facemask_nodither__deepseek": {
+      "model": "deepseek",
+      "key": "ch_yizhen_smile__B_bayer12_vs_C_facemask_nodither",
+      "left": "C_facemask_nodither",
+      "right": "B_bayer12",
+      "pair": [
+        "B_bayer12",
+        "C_facemask_nodither"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉與嘴形輪廓較連續，膚色抖色雜點較少且鼻影較清楚。"
+      },
+      "ok": true,
+      "elapsed": 18.8
+    },
+    "ch_yizhen_smile__B_bayer12_vs_C_facemask_nodither__muse": {
+      "model": "muse",
+      "key": "ch_yizhen_smile__B_bayer12_vs_C_facemask_nodither",
+      "left": "C_facemask_nodither",
+      "right": "B_bayer12",
+      "pair": [
+        "B_bayer12",
+        "C_facemask_nodither"
+      ],
+      "parsed": {
+        "clearer": "tie",
+        "reason": "放大後兩側臉部在眼眉連續性、嘴形可辨度、鼻影與膚色均勻度上幾無差異，均無明顯抖色雜點覆蓋臉部。"
+      },
+      "ok": true,
+      "elapsed": 24.6
+    },
+    "ch_yizhen_smile__B_bayer12_vs_D_nodither__deepseek": {
+      "model": "deepseek",
+      "key": "ch_yizhen_smile__B_bayer12_vs_D_nodither",
+      "left": "B_bayer12",
+      "right": "D_nodither",
+      "pair": [
+        "B_bayer12",
+        "D_nodither"
+      ],
+      "parsed": {
+        "clearer": "tie",
+        "reason": "左右兩邊的眼眉、嘴形、鼻影與膚色細節幾乎一致，未見明顯抖色雜點差異。"
+      },
+      "ok": true,
+      "elapsed": 19.4
+    },
+    "ch_yizhen_smile__B_bayer12_vs_D_nodither__muse": {
+      "model": "muse",
+      "key": "ch_yizhen_smile__B_bayer12_vs_D_nodither",
+      "left": "B_bayer12",
+      "right": "D_nodither",
+      "pair": [
+        "B_bayer12",
+        "D_nodither"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右臉眼白與嘴齒更乾淨連續，膚色均勻無明顯抖色雜點蓋臉，眉眼鼻影皆比左側清晰可辨。"
+      },
+      "ok": true,
+      "elapsed": 18.9
+    },
+    "ch_yizhen_smile__B_bayer12_vs_E_facefirst_palette__deepseek": {
+      "model": "deepseek",
+      "key": "ch_yizhen_smile__B_bayer12_vs_E_facefirst_palette",
+      "left": "E_facefirst_palette",
+      "right": "B_bayer12",
+      "pair": [
+        "B_bayer12",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左邊眼眉與嘴形較連續，鼻影乾淨且膚色沒有明顯抖色斑駁。"
+      },
+      "ok": true,
+      "elapsed": 2.4
+    },
+    "ch_yizhen_smile__B_bayer12_vs_E_facefirst_palette__muse": {
+      "model": "muse",
+      "key": "ch_yizhen_smile__B_bayer12_vs_E_facefirst_palette",
+      "left": "E_facefirst_palette",
+      "right": "B_bayer12",
+      "pair": [
+        "B_bayer12",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉與嘴形輪廓連續可辨、膚色均勻且鼻影不糊無抖色雜點蓋臉，左側下頜頸部有大塊橙色斑駁遮蓋影響清晰度。"
+      },
+      "ok": true,
+      "elapsed": 18.5
+    },
+    "ch_yizhen_smile__C_facemask_nodither_vs_D_nodither__deepseek": {
+      "model": "deepseek",
+      "key": "ch_yizhen_smile__C_facemask_nodither_vs_D_nodither",
+      "left": "D_nodither",
+      "right": "C_facemask_nodither",
+      "pair": [
+        "C_facemask_nodither",
+        "D_nodither"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右图脸部抖色杂点较少，肤色较均匀，眼、嘴和鼻影细节更连续清晰。"
+      },
+      "ok": true,
+      "elapsed": 19.9
+    },
+    "ch_yizhen_smile__C_facemask_nodither_vs_D_nodither__muse": {
+      "model": "muse",
+      "key": "ch_yizhen_smile__C_facemask_nodither_vs_D_nodither",
+      "left": "D_nodither",
+      "right": "C_facemask_nodither",
+      "pair": [
+        "C_facemask_nodither",
+        "D_nodither"
+      ],
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側臉部膚色均勻、眼與嘴形邊緣較連續，無抖色雜點蓋臉故較清晰。"
+      },
+      "ok": true,
+      "elapsed": 14.7
+    },
+    "ch_yizhen_smile__C_facemask_nodither_vs_E_facefirst_palette__deepseek": {
+      "model": "deepseek",
+      "key": "ch_yizhen_smile__C_facemask_nodither_vs_E_facefirst_palette",
+      "left": "C_facemask_nodither",
+      "right": "E_facefirst_palette",
+      "pair": [
+        "C_facemask_nodither",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右邊臉部膚色較均勻、較無抖色雜點，眼眉與嘴形也更連續清楚。"
+      },
+      "ok": true,
+      "elapsed": 1.6
+    },
+    "ch_yizhen_smile__C_facemask_nodither_vs_E_facefirst_palette__muse": {
+      "model": "muse",
+      "key": "ch_yizhen_smile__C_facemask_nodither_vs_E_facefirst_palette",
+      "left": "C_facemask_nodither",
+      "right": "E_facefirst_palette",
+      "pair": [
+        "C_facemask_nodither",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "tie",
+        "reason": "兩側臉部的眼/眉連續、嘴形清晰，鼻影與膚色皆均勻無斑駁抖色雜點，清晰度無差異。"
+      },
+      "ok": true,
+      "elapsed": 20.9
+    },
+    "ch_yizhen_smile__D_nodither_vs_E_facefirst_palette__deepseek": {
+      "model": "deepseek",
+      "key": "ch_yizhen_smile__D_nodither_vs_E_facefirst_palette",
+      "left": "E_facefirst_palette",
+      "right": "D_nodither",
+      "pair": [
+        "D_nodither",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "LEFT 的眼眉與嘴形清楚、膚色乾淨且無抖色雜點蓋臉，RIGHT 則在頸部與臉緣有明顯斑駁雜點。"
+      },
+      "ok": true,
+      "elapsed": 1.3
+    },
+    "ch_yizhen_smile__D_nodither_vs_E_facefirst_palette__muse": {
+      "model": "muse",
+      "key": "ch_yizhen_smile__D_nodither_vs_E_facefirst_palette",
+      "left": "E_facefirst_palette",
+      "right": "D_nodither",
+      "pair": [
+        "D_nodither",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側臉部眼眸線條連續、嘴形白齒清晰可辨且膚色均勻無抖色雜點，右側嘴部偏灰糊、清晰度較差。"
+      },
+      "ok": true,
+      "elapsed": 30.1
+    },
+    "ch_zhihan_smile__A_baseline_vs_B_bayer12__deepseek": {
+      "model": "deepseek",
+      "key": "ch_zhihan_smile__A_baseline_vs_B_bayer12",
+      "left": "B_bayer12",
+      "right": "A_baseline",
+      "pair": [
+        "A_baseline",
+        "B_bayer12"
+      ],
+      "parsed": {
+        "clearer": "tie",
+        "reason": "左右臉在眼眉連續性、嘴形、鼻影與膚色雜點等標準上幾乎無差異，無法明顯判定哪邊較清楚。"
+      },
+      "ok": true,
+      "elapsed": 13.5
+    },
+    "ch_zhihan_smile__A_baseline_vs_B_bayer12__muse": {
+      "model": "muse",
+      "key": "ch_zhihan_smile__A_baseline_vs_B_bayer12",
+      "left": "B_bayer12",
+      "right": "A_baseline",
+      "pair": [
+        "A_baseline",
+        "B_bayer12"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉線條較連續、嘴形可辨，鼻影較收斂，膚色均勻少斑駁且無抖色雜點蓋臉。"
+      },
+      "ok": true,
+      "elapsed": 24.1
+    },
+    "ch_zhihan_smile__A_baseline_vs_C_facemask_nodither__deepseek": {
+      "model": "deepseek",
+      "key": "ch_zhihan_smile__A_baseline_vs_C_facemask_nodither",
+      "left": "A_baseline",
+      "right": "C_facemask_nodither",
+      "pair": [
+        "A_baseline",
+        "C_facemask_nodither"
+      ],
+      "parsed": {
+        "clearer": "tie",
+        "reason": "兩邊眼、嘴、鼻影與膚色細節幾乎相同，沒有明顯抖色雜點蓋臉。"
+      },
+      "ok": true,
+      "elapsed": 13.6
+    },
+    "ch_zhihan_smile__A_baseline_vs_C_facemask_nodither__muse": {
+      "model": "muse",
+      "key": "ch_zhihan_smile__A_baseline_vs_C_facemask_nodither",
+      "left": "A_baseline",
+      "right": "C_facemask_nodither",
+      "pair": [
+        "A_baseline",
+        "C_facemask_nodither"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉較連續可辨、嘴形清晰，膚色均勻無明顯抖色雜點蓋臉，整體臉部較乾淨。"
+      },
+      "ok": true,
+      "elapsed": 33.5
+    },
+    "ch_zhihan_smile__A_baseline_vs_D_nodither__deepseek": {
+      "model": "deepseek",
+      "key": "ch_zhihan_smile__A_baseline_vs_D_nodither",
+      "left": "D_nodither",
+      "right": "A_baseline",
+      "pair": [
+        "A_baseline",
+        "D_nodither"
+      ],
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左邊的眼眉與嘴形邊緣較銳利，臉部抖色雜點較少，右邊有輕微模糊與灰色過渡。"
+      },
+      "ok": true,
+      "elapsed": 25.2
+    },
+    "ch_zhihan_smile__A_baseline_vs_D_nodither__muse": {
+      "model": "muse",
+      "key": "ch_zhihan_smile__A_baseline_vs_D_nodither",
+      "left": "D_nodither",
+      "right": "A_baseline",
+      "pair": [
+        "A_baseline",
+        "D_nodither"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉與嘴形輪廓更連續完整，鼻影較淡且膚色斑駁與抖色雜點明顯少於左側。"
+      },
+      "ok": true,
+      "elapsed": 13.8
+    },
+    "ch_zhihan_smile__A_baseline_vs_E_facefirst_palette__deepseek": {
+      "model": "deepseek",
+      "key": "ch_zhihan_smile__A_baseline_vs_E_facefirst_palette",
+      "left": "A_baseline",
+      "right": "E_facefirst_palette",
+      "pair": [
+        "A_baseline",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左臉眼眉與嘴形較連續可辨，膚色較平滑；右臉有明顯抖色雜點與斑駁蓋臉。"
+      },
+      "ok": true,
+      "elapsed": 1.4
+    },
+    "ch_zhihan_smile__A_baseline_vs_E_facefirst_palette__muse": {
+      "model": "muse",
+      "key": "ch_zhihan_smile__A_baseline_vs_E_facefirst_palette",
+      "left": "A_baseline",
+      "right": "E_facefirst_palette",
+      "pair": [
+        "A_baseline",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側眼眉嘴形較連續可辨、頰部膚色塊平整乾淨，右側臉頰與下巴有抖色雜點斑駁蓋臉較糊。"
+      },
+      "ok": true,
+      "elapsed": 12.7
+    },
+    "ch_zhihan_smile__B_bayer12_vs_C_facemask_nodither__deepseek": {
+      "model": "deepseek",
+      "key": "ch_zhihan_smile__B_bayer12_vs_C_facemask_nodither",
+      "left": "C_facemask_nodither",
+      "right": "B_bayer12",
+      "pair": [
+        "B_bayer12",
+        "C_facemask_nodither"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側臉部膚色較均勻，眼眉嘴鼻影的抖色雜點較少，五官較清楚。"
+      },
+      "ok": true,
+      "elapsed": 15.8
+    },
+    "ch_zhihan_smile__B_bayer12_vs_C_facemask_nodither__muse": {
+      "model": "muse",
+      "key": "ch_zhihan_smile__B_bayer12_vs_C_facemask_nodither",
+      "left": "C_facemask_nodither",
+      "right": "B_bayer12",
+      "pair": [
+        "B_bayer12",
+        "C_facemask_nodither"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉與嘴形輪廓較連續清晰，膚色均勻無斑駁或抖色雜點覆蓋，整體比左側更清楚。"
+      },
+      "ok": true,
+      "elapsed": 18.1
+    },
+    "ch_zhihan_smile__B_bayer12_vs_D_nodither__deepseek": {
+      "model": "deepseek",
+      "key": "ch_zhihan_smile__B_bayer12_vs_D_nodither",
+      "left": "B_bayer12",
+      "right": "D_nodither",
+      "pair": [
+        "B_bayer12",
+        "D_nodither"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉較連續且膚色抖色雜點較少，臉部細節較清晰。"
+      },
+      "ok": true,
+      "elapsed": 18.5
+    },
+    "ch_zhihan_smile__B_bayer12_vs_D_nodither__muse": {
+      "model": "muse",
+      "key": "ch_zhihan_smile__B_bayer12_vs_D_nodither",
+      "left": "B_bayer12",
+      "right": "D_nodither",
+      "pair": [
+        "B_bayer12",
+        "D_nodither"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉與嘴形邊緣更連續完整，膚色均勻、鼻影與抖色雜點較少，臉部整體較清楚。"
+      },
+      "ok": true,
+      "elapsed": 17.9
+    },
+    "ch_zhihan_smile__B_bayer12_vs_E_facefirst_palette__deepseek": {
+      "model": "deepseek",
+      "key": "ch_zhihan_smile__B_bayer12_vs_E_facefirst_palette",
+      "left": "E_facefirst_palette",
+      "right": "B_bayer12",
+      "pair": [
+        "B_bayer12",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側臉部膚色較均勻、眼眉與嘴形連續可辨，左側粉白抖色斑駁較蓋臉。"
+      },
+      "ok": true,
+      "elapsed": 45.6
+    },
+    "ch_zhihan_smile__B_bayer12_vs_E_facefirst_palette__muse": {
+      "model": "muse",
+      "key": "ch_zhihan_smile__B_bayer12_vs_E_facefirst_palette",
+      "left": "E_facefirst_palette",
+      "right": "B_bayer12",
+      "pair": [
+        "B_bayer12",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側膚色平整無斑駁抖點，眼眉嘴形更連續可辨，左側全臉被抖色雜點覆蓋較糊。"
+      },
+      "ok": true,
+      "elapsed": 28.1
+    },
+    "ch_zhihan_smile__C_facemask_nodither_vs_D_nodither__deepseek": {
+      "model": "deepseek",
+      "key": "ch_zhihan_smile__C_facemask_nodither_vs_D_nodither",
+      "left": "D_nodither",
+      "right": "C_facemask_nodither",
+      "pair": [
+        "C_facemask_nodither",
+        "D_nodither"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右圖臉部抖色雜點較少、膚色較均勻，眼眉與嘴形較連續可辨。"
+      },
+      "ok": true,
+      "elapsed": 17.5
+    },
+    "ch_zhihan_smile__C_facemask_nodither_vs_D_nodither__muse": {
+      "model": "muse",
+      "key": "ch_zhihan_smile__C_facemask_nodither_vs_D_nodither",
+      "left": "D_nodither",
+      "right": "C_facemask_nodither",
+      "pair": [
+        "C_facemask_nodither",
+        "D_nodither"
+      ],
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左臉眼眉線條較連續、嘴形可辨且鼻影膚色均勻無明顯斑駁與抖色雜點覆蓋。"
+      },
+      "ok": true,
+      "elapsed": 21.8
+    },
+    "ch_zhihan_smile__C_facemask_nodither_vs_E_facefirst_palette__deepseek": {
+      "model": "deepseek",
+      "key": "ch_zhihan_smile__C_facemask_nodither_vs_E_facefirst_palette",
+      "left": "C_facemask_nodither",
+      "right": "E_facefirst_palette",
+      "pair": [
+        "C_facemask_nodither",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左臉膚色較連續，眼眉與嘴形較可辨，右臉有較多白色抖色雜點蓋住臉部。"
+      },
+      "ok": true,
+      "elapsed": 14.9
+    },
+    "ch_zhihan_smile__C_facemask_nodither_vs_E_facefirst_palette__muse": {
+      "model": "muse",
+      "key": "ch_zhihan_smile__C_facemask_nodither_vs_E_facefirst_palette",
+      "left": "C_facemask_nodither",
+      "right": "E_facefirst_palette",
+      "pair": [
+        "C_facemask_nodither",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右臉膚色較均勻、嘴形與眼眉線條較連續可辨，左臉頰粉色塊狀斑駁與鼻影糊化較重。"
+      },
+      "ok": true,
+      "elapsed": 14.7
+    },
+    "ch_zhihan_smile__D_nodither_vs_E_facefirst_palette__deepseek": {
+      "model": "deepseek",
+      "key": "ch_zhihan_smile__D_nodither_vs_E_facefirst_palette",
+      "left": "E_facefirst_palette",
+      "right": "D_nodither",
+      "pair": [
+        "D_nodither",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側臉部抖色雜點較少、膚色較均勻，眼眉與嘴形也較連續可辨。"
+      },
+      "ok": true,
+      "elapsed": 11.3
+    },
+    "ch_zhihan_smile__D_nodither_vs_E_facefirst_palette__muse": {
+      "model": "muse",
+      "key": "ch_zhihan_smile__D_nodither_vs_E_facefirst_palette",
+      "left": "E_facefirst_palette",
+      "right": "D_nodither",
+      "pair": [
+        "D_nodither",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側臉部膚色均勻、無抖色斑駁雜點，眼眉嘴形線條連續可辨，整體比左側清晰。"
+      },
+      "ok": true,
+      "elapsed": 24.5
+    },
+    "ch_xiaozhu_smile__A_baseline_vs_B_bayer12__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xiaozhu_smile__A_baseline_vs_B_bayer12",
+      "left": "B_bayer12",
+      "right": "A_baseline",
+      "pair": [
+        "A_baseline",
+        "B_bayer12"
+      ],
+      "parsed": {
+        "clearer": "tie",
+        "reason": "左右兩邊的眼、眉、嘴、鼻影與膚色細節一致，無明顯抖色差異。"
+      },
+      "ok": true,
+      "elapsed": 18.0
+    },
+    "ch_xiaozhu_smile__A_baseline_vs_B_bayer12__muse": {
+      "model": "muse",
+      "key": "ch_xiaozhu_smile__A_baseline_vs_B_bayer12",
+      "left": "B_bayer12",
+      "right": "A_baseline",
+      "pair": [
+        "A_baseline",
+        "B_bayer12"
+      ],
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側眼眉連續完整、嘴形唇線分明可辨且膚色均勻無抖色雜點蓋臉，臉部整體比右側更清楚。"
+      },
+      "ok": true,
+      "elapsed": 20.9
+    },
+    "ch_xiaozhu_smile__A_baseline_vs_C_facemask_nodither__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xiaozhu_smile__A_baseline_vs_C_facemask_nodither",
+      "left": "A_baseline",
+      "right": "C_facemask_nodither",
+      "pair": [
+        "A_baseline",
+        "C_facemask_nodither"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側臉部白斑與抖色雜點較少，眼眉與嘴形較連續可辨。"
+      },
+      "ok": true,
+      "elapsed": 17.3
+    },
+    "ch_xiaozhu_smile__A_baseline_vs_C_facemask_nodither__muse": {
+      "model": "muse",
+      "key": "ch_xiaozhu_smile__A_baseline_vs_C_facemask_nodither",
+      "left": "A_baseline",
+      "right": "C_facemask_nodither",
+      "pair": [
+        "A_baseline",
+        "C_facemask_nodither"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉線條連續清晰、嘴形可辨且膚色均勻無明顯抖色雜點覆蓋，整體較左側乾淨。"
+      },
+      "ok": true,
+      "elapsed": 17.3
+    },
+    "ch_xiaozhu_smile__A_baseline_vs_D_nodither__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xiaozhu_smile__A_baseline_vs_D_nodither",
+      "left": "D_nodither",
+      "right": "A_baseline",
+      "pair": [
+        "A_baseline",
+        "D_nodither"
+      ],
+      "parsed": {
+        "clearer": "tie",
+        "reason": "左右兩邊的眼、眉、嘴形、鼻影與膚色雜點幾乎相同，無明顯清晰度差異。"
+      },
+      "ok": true,
+      "elapsed": 20.0
+    },
+    "ch_xiaozhu_smile__A_baseline_vs_D_nodither__muse": {
+      "model": "muse",
+      "key": "ch_xiaozhu_smile__A_baseline_vs_D_nodither",
+      "left": "D_nodither",
+      "right": "A_baseline",
+      "pair": [
+        "A_baseline",
+        "D_nodither"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側膚色均勻少抖色雜點，眼眉與嘴形連續清晰，鼻影乾淨，左側臉部斑駁且雜點較多。"
+      },
+      "ok": true,
+      "elapsed": 9.7
+    },
+    "ch_xiaozhu_smile__A_baseline_vs_E_facefirst_palette__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xiaozhu_smile__A_baseline_vs_E_facefirst_palette",
+      "left": "A_baseline",
+      "right": "E_facefirst_palette",
+      "pair": [
+        "A_baseline",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "LEFT 的眼眉與嘴形較連續清楚，臉部抖色雜點較少，右邊臉部有較多橙色抖色干擾。"
+      },
+      "ok": true,
+      "elapsed": 23.6
+    },
+    "ch_xiaozhu_smile__A_baseline_vs_E_facefirst_palette__muse": {
+      "model": "muse",
+      "key": "ch_xiaozhu_smile__A_baseline_vs_E_facefirst_palette",
+      "left": "A_baseline",
+      "right": "E_facefirst_palette",
+      "pair": [
+        "A_baseline",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側臉部眼眉線條較連續、嘴形可辨且膚色均勻無抖色雜點覆蓋，右側髮際抖色較重使臉部清晰度略差。"
+      },
+      "ok": true,
+      "elapsed": 36.4
+    },
+    "ch_xiaozhu_smile__B_bayer12_vs_C_facemask_nodither__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xiaozhu_smile__B_bayer12_vs_C_facemask_nodither",
+      "left": "C_facemask_nodither",
+      "right": "B_bayer12",
+      "pair": [
+        "B_bayer12",
+        "C_facemask_nodither"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右圖的眼眉輪廓、嘴形與鼻影較連續可辨，雖有輕微抖色雜點但未蓋住五官。"
+      },
+      "ok": true,
+      "elapsed": 40.0
+    },
+    "ch_xiaozhu_smile__B_bayer12_vs_C_facemask_nodither__muse": {
+      "model": "muse",
+      "key": "ch_xiaozhu_smile__B_bayer12_vs_C_facemask_nodither",
+      "left": "C_facemask_nodither",
+      "right": "B_bayer12",
+      "pair": [
+        "B_bayer12",
+        "C_facemask_nodither"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眉眼線條連續、嘴形乾淨、鼻影不糊且膚色均勻無抖色雜點，左側髮際與額頭有明顯斑駁雜色蓋臉。"
+      },
+      "ok": true,
+      "elapsed": 7.7
+    },
+    "ch_xiaozhu_smile__B_bayer12_vs_D_nodither__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xiaozhu_smile__B_bayer12_vs_D_nodither",
+      "left": "B_bayer12",
+      "right": "D_nodither",
+      "pair": [
+        "B_bayer12",
+        "D_nodither"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右邊眼眉與嘴形較連續可辨，膚色較不斑駁且抖色雜點較少。"
+      },
+      "ok": true,
+      "elapsed": 21.1
+    },
+    "ch_xiaozhu_smile__B_bayer12_vs_D_nodither__muse": {
+      "model": "muse",
+      "key": "ch_xiaozhu_smile__B_bayer12_vs_D_nodither",
+      "left": "B_bayer12",
+      "right": "D_nodither",
+      "pair": [
+        "B_bayer12",
+        "D_nodither"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右臉膚色均勻無斑駁抖色雜點，眼眉連續、嘴形可辨且輪廓乾淨，整體清晰度勝於左臉。"
+      },
+      "ok": true,
+      "elapsed": 21.6
+    },
+    "ch_xiaozhu_smile__B_bayer12_vs_E_facefirst_palette__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xiaozhu_smile__B_bayer12_vs_E_facefirst_palette",
+      "left": "E_facefirst_palette",
+      "right": "B_bayer12",
+      "pair": [
+        "B_bayer12",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側臉部膚色較均勻、眼眉嘴鼻較連續，左側白塊斑駁與雜點較蓋臉。"
+      },
+      "ok": true,
+      "elapsed": 7.9
+    },
+    "ch_xiaozhu_smile__B_bayer12_vs_E_facefirst_palette__muse": {
+      "model": "muse",
+      "key": "ch_xiaozhu_smile__B_bayer12_vs_E_facefirst_palette",
+      "left": "E_facefirst_palette",
+      "right": "B_bayer12",
+      "pair": [
+        "B_bayer12",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左臉眼眉較連續、嘴形可辨，膚色斑駁與抖色雜點覆蓋少於右臉，整體較清晰。"
+      },
+      "ok": true,
+      "elapsed": 15.0
+    },
+    "ch_xiaozhu_smile__C_facemask_nodither_vs_D_nodither__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xiaozhu_smile__C_facemask_nodither_vs_D_nodither",
+      "left": "D_nodither",
+      "right": "C_facemask_nodither",
+      "pair": [
+        "C_facemask_nodither",
+        "D_nodither"
+      ],
+      "parsed": {
+        "clearer": "tie",
+        "reason": "左右脸部细节相同，眼眉、嘴形、鼻影与抖色杂点均无明显差异。"
+      },
+      "ok": true,
+      "elapsed": 24.7
+    },
+    "ch_xiaozhu_smile__C_facemask_nodither_vs_D_nodither__muse": {
+      "model": "muse",
+      "key": "ch_xiaozhu_smile__C_facemask_nodither_vs_D_nodither",
+      "left": "D_nodither",
+      "right": "C_facemask_nodither",
+      "pair": [
+        "C_facemask_nodither",
+        "D_nodither"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側膚色均勻無斑駁抖色雜點，眼眉嘴形連續清晰，鼻影乾淨，左側額頭與臉頰有明顯抖色斑駁蓋臉。"
+      },
+      "ok": true,
+      "elapsed": 8.8
+    },
+    "ch_xiaozhu_smile__C_facemask_nodither_vs_E_facefirst_palette__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xiaozhu_smile__C_facemask_nodither_vs_E_facefirst_palette",
+      "left": "C_facemask_nodither",
+      "right": "E_facefirst_palette",
+      "pair": [
+        "C_facemask_nodither",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "LEFT 的臉部膚色較均勻、眼眉與嘴形連續可辨，RIGHT 臉上抖色雜點較多且膚色較斑駁。"
+      },
+      "ok": true,
+      "elapsed": 2.7
+    },
+    "ch_xiaozhu_smile__C_facemask_nodither_vs_E_facefirst_palette__muse": {
+      "model": "muse",
+      "key": "ch_xiaozhu_smile__C_facemask_nodither_vs_E_facefirst_palette",
+      "left": "C_facemask_nodither",
+      "right": "E_facefirst_palette",
+      "pair": [
+        "C_facemask_nodither",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "tie",
+        "reason": "兩側眼眉連續可辨、嘴形清晰、鼻影不糊、膚色均勻且無抖色雜點覆蓋臉部，清晰度相當。"
+      },
+      "ok": true,
+      "elapsed": 8.3
+    },
+    "ch_xiaozhu_smile__D_nodither_vs_E_facefirst_palette__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xiaozhu_smile__D_nodither_vs_E_facefirst_palette",
+      "left": "E_facefirst_palette",
+      "right": "D_nodither",
+      "pair": [
+        "D_nodither",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉線條較連續、嘴形較明確，且臉部膚色雜點較少。"
+      },
+      "ok": true,
+      "elapsed": 5.8
+    },
+    "ch_xiaozhu_smile__D_nodither_vs_E_facefirst_palette__muse": {
+      "model": "muse",
+      "key": "ch_xiaozhu_smile__D_nodither_vs_E_facefirst_palette",
+      "left": "E_facefirst_palette",
+      "right": "D_nodither",
+      "pair": [
+        "D_nodither",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉連續可辨、嘴形清晰，膚色均勻且無抖色雜點蓋臉，整體臉部清晰度明顯優於左側。"
+      },
+      "ok": true,
+      "elapsed": 11.2
+    },
+    "ch_xinyan_smile__A_baseline_vs_B_bayer12__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xinyan_smile__A_baseline_vs_B_bayer12",
+      "left": "B_bayer12",
+      "right": "A_baseline",
+      "pair": [
+        "A_baseline",
+        "B_bayer12"
+      ],
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左邊臉部膚色較均勻、眼眉與嘴形連續可辨，右邊臉部有明顯抖色雜點與斑駁。"
+      },
+      "ok": true,
+      "elapsed": 1.4
+    },
+    "ch_xinyan_smile__A_baseline_vs_B_bayer12__muse": {
+      "model": "muse",
+      "key": "ch_xinyan_smile__A_baseline_vs_B_bayer12",
+      "left": "B_bayer12",
+      "right": "A_baseline",
+      "pair": [
+        "A_baseline",
+        "B_bayer12"
+      ],
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側眼/眉與嘴形輪廓較連續清晰、鼻影膚色均勻無斑駁，右側臉部與背心可見明顯抖色雜點覆蓋。"
+      },
+      "ok": true,
+      "elapsed": 19.3
+    },
+    "ch_xinyan_smile__A_baseline_vs_C_facemask_nodither__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xinyan_smile__A_baseline_vs_C_facemask_nodither",
+      "left": "A_baseline",
+      "right": "C_facemask_nodither",
+      "pair": [
+        "A_baseline",
+        "C_facemask_nodither"
+      ],
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左邊臉部膚色較均勻、無明顯抖色雜點蓋臉，眼嘴鼻等特徵較連續清楚。"
+      },
+      "ok": true,
+      "elapsed": 14.5
+    },
+    "ch_xinyan_smile__A_baseline_vs_C_facemask_nodither__muse": {
+      "model": "muse",
+      "key": "ch_xinyan_smile__A_baseline_vs_C_facemask_nodither",
+      "left": "A_baseline",
+      "right": "C_facemask_nodither",
+      "pair": [
+        "A_baseline",
+        "C_facemask_nodither"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側臉部無抖色雜點、膚色均勻，眼眉嘴鼻影皆連續清晰可辨。"
+      },
+      "ok": true,
+      "elapsed": 16.1
+    },
+    "ch_xinyan_smile__A_baseline_vs_D_nodither__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xinyan_smile__A_baseline_vs_D_nodither",
+      "left": "D_nodither",
+      "right": "A_baseline",
+      "pair": [
+        "A_baseline",
+        "D_nodither"
+      ],
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "LEFT 的臉部膚色較平滑、抖色雜點較少，眼眉與嘴形仍連續可辨，右側臉部則有明顯斑駁雜點。"
+      },
+      "ok": true,
+      "elapsed": 4.0
+    },
+    "ch_xinyan_smile__A_baseline_vs_D_nodither__muse": {
+      "model": "muse",
+      "key": "ch_xinyan_smile__A_baseline_vs_D_nodither",
+      "left": "D_nodither",
+      "right": "A_baseline",
+      "pair": [
+        "A_baseline",
+        "D_nodither"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "RIGHT臉部膚色更均勻無明顯抖色雜點蓋臉，眼/眉與嘴線連續可辨，鼻影較不糊，整體較LEFT清晰。"
+      },
+      "ok": true,
+      "elapsed": 32.2
+    },
+    "ch_xinyan_smile__A_baseline_vs_E_facefirst_palette__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xinyan_smile__A_baseline_vs_E_facefirst_palette",
+      "left": "A_baseline",
+      "right": "E_facefirst_palette",
+      "pair": [
+        "A_baseline",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼鏡框、瞳孔、嘴形與鼻影較連續可辨，膚色雜點未遮住五官；左側雖膚色較均勻但五官對比不足。"
+      },
+      "ok": true,
+      "elapsed": 34.0
+    },
+    "ch_xinyan_smile__A_baseline_vs_E_facefirst_palette__muse": {
+      "model": "muse",
+      "key": "ch_xinyan_smile__A_baseline_vs_E_facefirst_palette",
+      "left": "A_baseline",
+      "right": "E_facefirst_palette",
+      "pair": [
+        "A_baseline",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左臉膚色均勻、眼眉與嘴形連續清晰，右臉膚色偏黃且面頰與頸部斑駁有雜點遮蓋。"
+      },
+      "ok": true,
+      "elapsed": 25.4
+    },
+    "ch_xinyan_smile__B_bayer12_vs_C_facemask_nodither__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xinyan_smile__B_bayer12_vs_C_facemask_nodither",
+      "left": "C_facemask_nodither",
+      "right": "B_bayer12",
+      "pair": [
+        "B_bayer12",
+        "C_facemask_nodither"
+      ],
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側鼻影與嘴形較清楚，右側下巴附近抖色雜點較明顯且鼻影較糊。"
+      },
+      "ok": true,
+      "elapsed": 29.7
+    },
+    "ch_xinyan_smile__B_bayer12_vs_C_facemask_nodither__muse": {
+      "model": "muse",
+      "key": "ch_xinyan_smile__B_bayer12_vs_C_facemask_nodither",
+      "left": "C_facemask_nodither",
+      "right": "B_bayer12",
+      "pair": [
+        "B_bayer12",
+        "C_facemask_nodither"
+      ],
+      "parsed": {
+        "clearer": "tie",
+        "reason": "兩側眼眉連續度、嘴形可辨度、鼻影清晰度與膚色均勻度相當，皆無明顯斑駁或抖色雜點蓋臉，臉部清晰度無可辨差異。"
+      },
+      "ok": true,
+      "elapsed": 28.0
+    },
+    "ch_xinyan_smile__B_bayer12_vs_D_nodither__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xinyan_smile__B_bayer12_vs_D_nodither",
+      "left": "B_bayer12",
+      "right": "D_nodither",
+      "pair": [
+        "B_bayer12",
+        "D_nodither"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右邊臉部膚色較均勻、眼眉與嘴形連續，左邊臉頰與領口附近抖色雜點較多。"
+      },
+      "ok": true,
+      "elapsed": 9.5
+    },
+    "ch_xinyan_smile__B_bayer12_vs_D_nodither__muse": {
+      "model": "muse",
+      "key": "ch_xinyan_smile__B_bayer12_vs_D_nodither",
+      "left": "B_bayer12",
+      "right": "D_nodither",
+      "pair": [
+        "B_bayer12",
+        "D_nodither"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側臉部膚色均勻無斑駁抖點，眼眉與嘴形線條連續清晰，整體比左側更乾淨可辨。"
+      },
+      "ok": true,
+      "elapsed": 14.3
+    },
+    "ch_xinyan_smile__B_bayer12_vs_E_facefirst_palette__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xinyan_smile__B_bayer12_vs_E_facefirst_palette",
+      "left": "E_facefirst_palette",
+      "right": "B_bayer12",
+      "pair": [
+        "B_bayer12",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右圖膚色較均勻且無明顯抖色雜點蓋臉，眼/眉/嘴仍可辨識。"
+      },
+      "ok": true,
+      "elapsed": 19.4
+    },
+    "ch_xinyan_smile__B_bayer12_vs_E_facefirst_palette__muse": {
+      "model": "muse",
+      "key": "ch_xinyan_smile__B_bayer12_vs_E_facefirst_palette",
+      "left": "E_facefirst_palette",
+      "right": "B_bayer12",
+      "pair": [
+        "B_bayer12",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側膚色均勻無斑駁抖色雜點，眼/眉與嘴形輪廓較連續清晰。"
+      },
+      "ok": true,
+      "elapsed": 14.8
+    },
+    "ch_xinyan_smile__C_facemask_nodither_vs_D_nodither__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xinyan_smile__C_facemask_nodither_vs_D_nodither",
+      "left": "D_nodither",
+      "right": "C_facemask_nodither",
+      "pair": [
+        "C_facemask_nodither",
+        "D_nodither"
+      ],
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左邊臉部膚色較均勻、抖色雜點較少，眼眉與嘴形也較清楚。"
+      },
+      "ok": true,
+      "elapsed": 2.7
+    },
+    "ch_xinyan_smile__C_facemask_nodither_vs_D_nodither__muse": {
+      "model": "muse",
+      "key": "ch_xinyan_smile__C_facemask_nodither_vs_D_nodither",
+      "left": "D_nodither",
+      "right": "C_facemask_nodither",
+      "pair": [
+        "C_facemask_nodither",
+        "D_nodither"
+      ],
+      "parsed": {
+        "clearer": "tie",
+        "reason": "在此放大對照下兩邊眼眉連續度、嘴形、鼻影與膚色平整度及臉部抖色雜點覆蓋程度皆無明顯差異。"
+      },
+      "ok": true,
+      "elapsed": 20.2
+    },
+    "ch_xinyan_smile__C_facemask_nodither_vs_E_facefirst_palette__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xinyan_smile__C_facemask_nodither_vs_E_facefirst_palette",
+      "left": "C_facemask_nodither",
+      "right": "E_facefirst_palette",
+      "pair": [
+        "C_facemask_nodither",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左邊臉部膚色較均勻、無明顯抖色雜點，眼嘴與鼻影較清楚可辨。"
+      },
+      "ok": true,
+      "elapsed": 2.7
+    },
+    "ch_xinyan_smile__C_facemask_nodither_vs_E_facefirst_palette__muse": {
+      "model": "muse",
+      "key": "ch_xinyan_smile__C_facemask_nodither_vs_E_facefirst_palette",
+      "left": "C_facemask_nodither",
+      "right": "E_facefirst_palette",
+      "pair": [
+        "C_facemask_nodither",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側眼眉連續清晰、嘴形可辨且膚色均勻無斑駁，右側膚色偏黃斑駁且有抖色雜點覆蓋臉部。"
+      },
+      "ok": true,
+      "elapsed": 8.2
+    },
+    "ch_xinyan_smile__D_nodither_vs_E_facefirst_palette__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xinyan_smile__D_nodither_vs_E_facefirst_palette",
+      "left": "E_facefirst_palette",
+      "right": "D_nodither",
+      "pair": [
+        "D_nodither",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側臉部膚色較均勻且無明顯抖色雜點，眼眉與嘴形也保持連續可辨。"
+      },
+      "ok": true,
+      "elapsed": 8.9
+    },
+    "ch_xinyan_smile__D_nodither_vs_E_facefirst_palette__muse": {
+      "model": "muse",
+      "key": "ch_xinyan_smile__D_nodither_vs_E_facefirst_palette",
+      "left": "E_facefirst_palette",
+      "right": "D_nodither",
+      "pair": [
+        "D_nodither",
+        "E_facefirst_palette"
+      ],
+      "parsed": {
+        "clearer": "tie",
+        "reason": "兩邊眼眉連續性、嘴形可辨度與膚色均勻度相當，無明顯糊影或抖色雜點差異。"
+      },
+      "ok": true,
+      "elapsed": 10.3
+    }
+  }
+}

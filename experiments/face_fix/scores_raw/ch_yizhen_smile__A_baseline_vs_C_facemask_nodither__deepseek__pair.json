@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__A_baseline_vs_C_facemask_nodither",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_yizhen_smile__A_baseline_vs_C_facemask_nodither.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 9.3,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側眼眉與嘴形較連續可辨，膚色較乾淨且臉上抖色雜點較少。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側眼眉與嘴形較連續可辨，膚色較乾淨且臉上抖色雜點較少。"
+  }
+}

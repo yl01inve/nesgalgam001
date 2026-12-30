@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__B_bayer12_vs_C_facemask_nodither",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xinyan_smile__B_bayer12_vs_C_facemask_nodither.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 29.7,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左側鼻影與嘴形較清楚，右側下巴附近抖色雜點較明顯且鼻影較糊。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左側鼻影與嘴形較清楚，右側下巴附近抖色雜點較明顯且鼻影較糊。"
+  }
+}

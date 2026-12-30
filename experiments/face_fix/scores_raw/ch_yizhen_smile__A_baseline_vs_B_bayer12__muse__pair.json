@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__A_baseline_vs_B_bayer12",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_yizhen_smile__A_baseline_vs_B_bayer12.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 38.1,
+    "text": "{\"clearer\": \"tie\", \"reason\": \"兩側臉部在眼/眉連續度、嘴形、鼻影與膚色純淨度上表現一致，無明顯糊化或雜點差異。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "tie",
+    "reason": "兩側臉部在眼/眉連續度、嘴形、鼻影與膚色純淨度上表現一致，無明顯糊化或雜點差異。"
+  }
+}

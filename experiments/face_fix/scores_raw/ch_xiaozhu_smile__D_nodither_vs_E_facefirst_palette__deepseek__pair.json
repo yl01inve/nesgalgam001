@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__D_nodither_vs_E_facefirst_palette",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xiaozhu_smile__D_nodither_vs_E_facefirst_palette.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 5.8,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側眼眉線條較連續、嘴形較明確，且臉部膚色雜點較少。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側眼眉線條較連續、嘴形較明確，且臉部膚色雜點較少。"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__A_baseline_vs_C_facemask_nodither",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_yizhen_smile__A_baseline_vs_C_facemask_nodither.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 43.0,
+    "text": "{\"clearer\": \"tie\", \"reason\": \"兩邊臉部的眼眉連續性、嘴形可辨度與膚色平整度相當，皆無鼻影糊與抖色雜點蓋臉的明顯差異。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "tie",
+    "reason": "兩邊臉部的眼眉連續性、嘴形可辨度與膚色平整度相當，皆無鼻影糊與抖色雜點蓋臉的明顯差異。"
+  }
+}

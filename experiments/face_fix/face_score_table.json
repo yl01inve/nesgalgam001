@@ -1,0 +1,167 @@
+{
+  "methods": [
+    {
+      "method": "A_baseline",
+      "face_de00": 6.976,
+      "face_de00_p95": 20.563,
+      "face_flat_noise": 3.543,
+      "global_de00": 4.934,
+      "tiles": 338.8,
+      "banks": 2,
+      "ml_mean_rank": 4.12,
+      "ml_pair_winrate": 0.48,
+      "pair_wins": 12,
+      "pair_losses": 13,
+      "pair_ties": 7,
+      "defects": {
+        "eyes_broken": 2,
+        "mouth_unclear": 2,
+        "nose_mushy": 3,
+        "skin_blotchy": 7,
+        "dither_noise_on_face": 6
+      },
+      "verdict": "現行 ROM 作法；臉部有抖色雜點，排序 4.12，被取代對象",
+      "clarity_rank": 4
+    },
+    {
+      "method": "B_bayer12",
+      "face_de00": 6.973,
+      "face_de00_p95": 20.543,
+      "face_flat_noise": 3.525,
+      "global_de00": 4.932,
+      "tiles": 334.8,
+      "banks": 2,
+      "ml_mean_rank": 5.12,
+      "ml_pair_winrate": 0.538,
+      "pair_wins": 14,
+      "pair_losses": 12,
+      "pair_ties": 6,
+      "defects": {
+        "eyes_broken": 2,
+        "mouth_unclear": 2,
+        "nose_mushy": 8,
+        "skin_blotchy": 8,
+        "dither_noise_on_face": 8
+      },
+      "verdict": "全臉 Bayer 網點把眉/鼻/膚打碎（缺陷 8/8/8，排序墊底）→ 不建議",
+      "clarity_rank": 6
+    },
+    {
+      "method": "C_facemask_nodither",
+      "face_de00": 6.978,
+      "face_de00_p95": 20.542,
+      "face_flat_noise": 3.532,
+      "global_de00": 4.935,
+      "tiles": 334.8,
+      "banks": 2,
+      "ml_mean_rank": 1.62,
+      "ml_pair_winrate": 0.542,
+      "pair_wins": 13,
+      "pair_losses": 11,
+      "pair_ties": 8,
+      "defects": {
+        "eyes_broken": 0,
+        "mouth_unclear": 1,
+        "nose_mushy": 1,
+        "skin_blotchy": 2,
+        "dither_noise_on_face": 0
+      },
+      "verdict": "★最佳：臉部遮罩禁抖，排序第1(1.62)、缺陷最乾淨(眼斷0/臉上抖色0)、dE00 持平 baseline",
+      "clarity_rank": 1
+    },
+    {
+      "method": "D_nodither",
+      "face_de00": 6.972,
+      "face_de00_p95": 20.536,
+      "face_flat_noise": 3.532,
+      "global_de00": 4.929,
+      "tiles": 334.5,
+      "banks": 2,
+      "ml_mean_rank": 2.62,
+      "ml_pair_winrate": 0.667,
+      "pair_wins": 18,
+      "pair_losses": 9,
+      "pair_ties": 5,
+      "defects": {
+        "eyes_broken": 0,
+        "mouth_unclear": 2,
+        "nose_mushy": 3,
+        "skin_blotchy": 3,
+        "dither_noise_on_face": 0
+      },
+      "verdict": "次佳（實作最簡）：全域不抖色，成對勝率最高(0.667)，臉部效果與 C 幾乎相同，背景失漸層",
+      "clarity_rank": 2
+    },
+    {
+      "method": "E_facefirst_palette",
+      "face_de00": 5.961,
+      "face_de00_p95": 18.32,
+      "face_flat_noise": 3.366,
+      "global_de00": 4.107,
+      "tiles": 339.2,
+      "banks": 2,
+      "ml_mean_rank": 2.75,
+      "ml_pair_winrate": 0.286,
+      "pair_wins": 8,
+      "pair_losses": 20,
+      "pair_ties": 4,
+      "defects": {
+        "eyes_broken": 0,
+        "mouth_unclear": 0,
+        "nose_mushy": 4,
+        "skin_blotchy": 4,
+        "dither_noise_on_face": 1
+      },
+      "verdict": "客觀 dE00 最佳(5.96)但破壞磁磚交界→臉部硬色塊，成對勝率最低(0.286)→ 不建議",
+      "clarity_rank": 3
+    },
+    {
+      "method": "F_edgeboost",
+      "face_de00": 6.981,
+      "face_de00_p95": 20.856,
+      "face_flat_noise": 4.435,
+      "global_de00": 4.728,
+      "tiles": 346.5,
+      "banks": 2,
+      "ml_mean_rank": 4.75,
+      "ml_pair_winrate": null,
+      "pair_wins": 0,
+      "pair_losses": 0,
+      "pair_ties": 0,
+      "defects": {
+        "eyes_broken": 5,
+        "mouth_unclear": 3,
+        "nose_mushy": 7,
+        "skin_blotchy": 8,
+        "dither_noise_on_face": 3
+      },
+      "verdict": "邊緣強化使眼線斷裂（眼斷5/8）→ 不建議",
+      "clarity_rank": 5
+    }
+  ],
+  "rankstrip_n": 8,
+  "pair_n": 80,
+  "models": [
+    "deepseek",
+    "muse"
+  ],
+  "recommendation": {
+    "best_method": "C_facemask_nodither",
+    "params": "nesimg.convert(img, palette=global_palette, mask=face_mask, dither_k=18, dither_div=6)",
+    "runner_up": "D_nodither (dither=False)",
+    "avoid": [
+      "B_bayer12",
+      "F_edgeboost"
+    ],
+    "note": "face-first palette 客觀 dE00 最佳但視覺有 8x8 色塊，不建議直接採用",
+    "clarity_order": [
+      "C_facemask_nodither",
+      "D_nodither",
+      "E_facefirst_palette",
+      "A_baseline",
+      "F_edgeboost",
+      "B_bayer12"
+    ],
+    "refutes_prior": "先前排序把 Bayer 置於 不抖色 之上；本實驗顯示 Bayer 對臉最差，不抖色明顯較佳"
+  }
+}

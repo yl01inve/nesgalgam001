@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__B_bayer12_vs_D_nodither",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_zhihan_smile__B_bayer12_vs_D_nodither.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 18.5,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側眼眉較連續且膚色抖色雜點較少，臉部細節較清晰。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側眼眉較連續且膚色抖色雜點較少，臉部細節較清晰。"
+  }
+}

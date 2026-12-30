@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__C_facemask_nodither_vs_E_facefirst_palette",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xinyan_smile__C_facemask_nodither_vs_E_facefirst_palette.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 2.7,
+    "text": "{\"clearer\":\"LEFT\",\"reason\":\"左邊臉部膚色較均勻、無明顯抖色雜點，眼嘴與鼻影較清楚可辨。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左邊臉部膚色較均勻、無明顯抖色雜點，眼嘴與鼻影較清楚可辨。"
+  }
+}

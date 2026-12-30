@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__C_facemask_nodither_vs_E_facefirst_palette",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_zhihan_smile__C_facemask_nodither_vs_E_facefirst_palette.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 14.7,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右臉膚色較均勻、嘴形與眼眉線條較連續可辨，左臉頰粉色塊狀斑駁與鼻影糊化較重。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右臉膚色較均勻、嘴形與眼眉線條較連續可辨，左臉頰粉色塊狀斑駁與鼻影糊化較重。"
+  }
+}

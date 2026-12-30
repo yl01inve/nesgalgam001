@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__A_baseline_vs_E_facefirst_palette",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xiaozhu_smile__A_baseline_vs_E_facefirst_palette.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 23.6,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"LEFT 的眼眉與嘴形較連續清楚，臉部抖色雜點較少，右邊臉部有較多橙色抖色干擾。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "LEFT 的眼眉與嘴形較連續清楚，臉部抖色雜點較少，右邊臉部有較多橙色抖色干擾。"
+  }
+}

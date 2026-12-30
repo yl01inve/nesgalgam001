@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__C_facemask_nodither_vs_E_facefirst_palette",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_yizhen_smile__C_facemask_nodither_vs_E_facefirst_palette.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 20.9,
+    "text": "{\"clearer\":\"tie\",\"reason\":\"兩側臉部的眼/眉連續、嘴形清晰，鼻影與膚色皆均勻無斑駁抖色雜點，清晰度無差異。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "tie",
+    "reason": "兩側臉部的眼/眉連續、嘴形清晰，鼻影與膚色皆均勻無斑駁抖色雜點，清晰度無差異。"
+  }
+}

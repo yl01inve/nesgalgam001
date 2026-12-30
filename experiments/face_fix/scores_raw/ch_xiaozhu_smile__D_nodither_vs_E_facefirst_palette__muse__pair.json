@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__D_nodither_vs_E_facefirst_palette",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xiaozhu_smile__D_nodither_vs_E_facefirst_palette.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 11.2,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側眼眉連續可辨、嘴形清晰，膚色均勻且無抖色雜點蓋臉，整體臉部清晰度明顯優於左側。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側眼眉連續可辨、嘴形清晰，膚色均勻且無抖色雜點蓋臉，整體臉部清晰度明顯優於左側。"
+  }
+}

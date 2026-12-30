@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__B_bayer12_vs_D_nodither",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xinyan_smile__B_bayer12_vs_D_nodither.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 14.3,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側臉部膚色均勻無斑駁抖點，眼眉與嘴形線條連續清晰，整體比左側更乾淨可辨。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側臉部膚色均勻無斑駁抖點，眼眉與嘴形線條連續清晰，整體比左側更乾淨可辨。"
+  }
+}

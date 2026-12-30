@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__B_bayer12_vs_C_facemask_nodither",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xiaozhu_smile__B_bayer12_vs_C_facemask_nodither.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 40.0,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右圖的眼眉輪廓、嘴形與鼻影較連續可辨，雖有輕微抖色雜點但未蓋住五官。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右圖的眼眉輪廓、嘴形與鼻影較連續可辨，雖有輕微抖色雜點但未蓋住五官。"
+  }
+}

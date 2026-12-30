@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__A_baseline_vs_B_bayer12",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xinyan_smile__A_baseline_vs_B_bayer12.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 1.4,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左邊臉部膚色較均勻、眼眉與嘴形連續可辨，右邊臉部有明顯抖色雜點與斑駁。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左邊臉部膚色較均勻、眼眉與嘴形連續可辨，右邊臉部有明顯抖色雜點與斑駁。"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__D_nodither_vs_E_facefirst_palette",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_yizhen_smile__D_nodither_vs_E_facefirst_palette.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 1.3,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"LEFT 的眼眉與嘴形清楚、膚色乾淨且無抖色雜點蓋臉，RIGHT 則在頸部與臉緣有明顯斑駁雜點。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "LEFT 的眼眉與嘴形清楚、膚色乾淨且無抖色雜點蓋臉，RIGHT 則在頸部與臉緣有明顯斑駁雜點。"
+  }
+}

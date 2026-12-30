@@ -1,0 +1,74 @@
+{
+  "model": "muse",
+  "kind": "rank",
+  "key": "ch_xinyan_smile",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/ch_xinyan_smile__rankstrip.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 28.5,
+    "text": "{\"ranking\": [\"C_facemask_nodither\", \"D_nodither\", \"A_baseline\", \"B_bayer12\", \"E_facefirst_palette\", \"F_edgeboost\"], \"best\": \"C_facemask_nodither\", \"worst\": \"F_edgeboost\", \"defects\": {\"A_baseline\": {\"eyes_broken\": false, \"mouth_unclear\": false, \"nose_mushy\": false, \"skin_blotchy\": true, \"dither_noise_on_face\": true, \"comment\": \"臉頰與頸部有細微抖色雜點覆蓋膚色略黃斑，但眼眉嘴仍連續可辨\"}, \"B_bayer12\": {\"eyes_broken\": false, \"mouth_unclear\": false, \"nose_mushy\": true, \"skin_blotchy\": true, \"dither_noise_on_face\": true, \"comment\": \"Bayer 1:2 點陣抖色覆蓋全臉，鼻影被點陣糊化膚色斑駁感更重\"}, \"C_facemask_nodither\": {\"eyes_broken\": false, \"mouth_unclear\": false, \"nose_mushy\": false, \"skin_blotchy\": false, \"dither_noise_on_face\": false, \"comment\": \"臉部遮罩無抖色膚色平順，眼眉嘴鼻影皆連續清晰最乾淨\"}, \"D_nodither\": {\"eyes_broken\": false, \"mouth_unclear\": false, \"nose_mushy\": false, \"skin_blotchy\": false, \"dither_noise_on_face\": false, \"comment\": \"全圖無抖色臉部乾淨平順，僅調色板未針對臉部略平淡但清晰度次佳\"}, \"E_facefirst_palette\": {\"eyes_broken\": false, \"mouth_unclear\": false, \"nose_mushy\": true, \"skin_blotchy\": true, \"dither_noise_on_face\": false, \"comment\": \"無抖色但膚色量化成分層橫條色塊，鼻影消失膚色黃化斑駁嚴重\"}, \"F_edgeboost\": {\"eyes_broken\": true, \"mouth_unclear\": true, \"nose_mushy\": true, \"skin_blotchy\": true, \"dither_noise_on_face\": false, \"comment\": \"邊緣強化導致大塊馬賽克色塊，眼鏡斷裂嘴形糊掉鼻影膚色斑駁最嚴重\"}}}",
+    "attempt": 1
+  },
+  "parsed": {
+    "ranking": [
+      "C_facemask_nodither",
+      "D_nodither",
+      "A_baseline",
+      "B_bayer12",
+      "E_facefirst_palette",
+      "F_edgeboost"
+    ],
+    "best": "C_facemask_nodither",
+    "worst": "F_edgeboost",
+    "defects": {
+      "A_baseline": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "臉頰與頸部有細微抖色雜點覆蓋膚色略黃斑，但眼眉嘴仍連續可辨"
+      },
+      "B_bayer12": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "Bayer 1:2 點陣抖色覆蓋全臉，鼻影被點陣糊化膚色斑駁感更重"
+      },
+      "C_facemask_nodither": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "臉部遮罩無抖色膚色平順，眼眉嘴鼻影皆連續清晰最乾淨"
+      },
+      "D_nodither": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "全圖無抖色臉部乾淨平順，僅調色板未針對臉部略平淡但清晰度次佳"
+      },
+      "E_facefirst_palette": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "無抖色但膚色量化成分層橫條色塊，鼻影消失膚色黃化斑駁嚴重"
+      },
+      "F_edgeboost": {
+        "eyes_broken": true,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "邊緣強化導致大塊馬賽克色塊，眼鏡斷裂嘴形糊掉鼻影膚色斑駁最嚴重"
+      }
+    }
+  }
+}

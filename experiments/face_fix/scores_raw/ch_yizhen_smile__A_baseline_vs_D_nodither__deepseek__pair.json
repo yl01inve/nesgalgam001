@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__A_baseline_vs_D_nodither",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_yizhen_smile__A_baseline_vs_D_nodither.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 12.1,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右邊眼白與牙齒較白、輪廓連續，臉部抖色雜點較少，因此較清楚。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右邊眼白與牙齒較白、輪廓連續，臉部抖色雜點較少，因此較清楚。"
+  }
+}

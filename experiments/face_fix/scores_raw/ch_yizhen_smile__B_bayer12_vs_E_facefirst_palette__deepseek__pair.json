@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__B_bayer12_vs_E_facefirst_palette",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_yizhen_smile__B_bayer12_vs_E_facefirst_palette.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 2.4,
+    "text": "{\"clearer\":\"LEFT\",\"reason\":\"左邊眼眉與嘴形較連續，鼻影乾淨且膚色沒有明顯抖色斑駁。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左邊眼眉與嘴形較連續，鼻影乾淨且膚色沒有明顯抖色斑駁。"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__D_nodither_vs_E_facefirst_palette",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_zhihan_smile__D_nodither_vs_E_facefirst_palette.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 24.5,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側臉部膚色均勻、無抖色斑駁雜點，眼眉嘴形線條連續可辨，整體比左側清晰。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側臉部膚色均勻、無抖色斑駁雜點，眼眉嘴形線條連續可辨，整體比左側清晰。"
+  }
+}

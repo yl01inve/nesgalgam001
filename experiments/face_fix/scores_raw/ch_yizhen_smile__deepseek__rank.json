@@ -1,0 +1,74 @@
+{
+  "model": "deepseek",
+  "kind": "rank",
+  "key": "ch_yizhen_smile",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/ch_yizhen_smile__rankstrip.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 19.0,
+    "text": "{\"ranking\":[\"D_nodither\",\"C_facemask_nodither\",\"E_facefirst_palette\",\"A_baseline\",\"B_bayer12\",\"F_edgeboost\"],\"best\":\"D_nodither\",\"worst\":\"F_edgeboost\",\"defects\":{\"A_baseline\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"脸部基本可辨，眼眉嘴形清楚，仅局部轻微色阶。\"},\"B_bayer12\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"Bayer抖动铺满脸部，肤色斑驳且鼻影发糊。\"},\"C_facemask_nodither\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"脸部mask内无抖动，眼眉嘴清楚，鼻影稍淡但可辨。\"},\"D_nodither\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"全局无抖动，脸部平滑，眼眉嘴与鼻影最清楚。\"},\"E_facefirst_palette\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"脸部五官清楚且无抖色，但脖子/肤色色偏突兀。\"},\"F_edgeboost\":{\"eyes_broken\":true,\"mouth_unclear\":false,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"边缘增强白块噪点盖脸，眼眉受损，肤色斑驳。\"}}}",
+    "attempt": 1
+  },
+  "parsed": {
+    "ranking": [
+      "D_nodither",
+      "C_facemask_nodither",
+      "E_facefirst_palette",
+      "A_baseline",
+      "B_bayer12",
+      "F_edgeboost"
+    ],
+    "best": "D_nodither",
+    "worst": "F_edgeboost",
+    "defects": {
+      "A_baseline": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "脸部基本可辨，眼眉嘴形清楚，仅局部轻微色阶。"
+      },
+      "B_bayer12": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "Bayer抖动铺满脸部，肤色斑驳且鼻影发糊。"
+      },
+      "C_facemask_nodither": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "脸部mask内无抖动，眼眉嘴清楚，鼻影稍淡但可辨。"
+      },
+      "D_nodither": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "全局无抖动，脸部平滑，眼眉嘴与鼻影最清楚。"
+      },
+      "E_facefirst_palette": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "脸部五官清楚且无抖色，但脖子/肤色色偏突兀。"
+      },
+      "F_edgeboost": {
+        "eyes_broken": true,
+        "mouth_unclear": false,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "边缘增强白块噪点盖脸，眼眉受损，肤色斑驳。"
+      }
+    }
+  }
+}

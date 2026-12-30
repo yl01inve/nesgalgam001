@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__A_baseline_vs_E_facefirst_palette",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_yizhen_smile__A_baseline_vs_E_facefirst_palette.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 3.0,
+    "text": "{\"clearer\":\"RIGHT\",\"reason\":\"右臉五官邊緣較乾淨，且左側下巴與脖子有明顯抖色雜點造成膚色斑駁。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右臉五官邊緣較乾淨，且左側下巴與脖子有明顯抖色雜點造成膚色斑駁。"
+  }
+}

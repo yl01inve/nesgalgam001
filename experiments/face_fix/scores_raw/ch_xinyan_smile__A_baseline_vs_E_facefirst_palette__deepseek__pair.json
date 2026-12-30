@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__A_baseline_vs_E_facefirst_palette",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xinyan_smile__A_baseline_vs_E_facefirst_palette.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 34.0,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側眼鏡框、瞳孔、嘴形與鼻影較連續可辨，膚色雜點未遮住五官；左側雖膚色較均勻但五官對比不足。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側眼鏡框、瞳孔、嘴形與鼻影較連續可辨，膚色雜點未遮住五官；左側雖膚色較均勻但五官對比不足。"
+  }
+}

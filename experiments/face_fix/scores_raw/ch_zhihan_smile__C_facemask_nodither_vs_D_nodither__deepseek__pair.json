@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__C_facemask_nodither_vs_D_nodither",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_zhihan_smile__C_facemask_nodither_vs_D_nodither.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 17.5,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右圖臉部抖色雜點較少、膚色較均勻，眼眉與嘴形較連續可辨。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右圖臉部抖色雜點較少、膚色較均勻，眼眉與嘴形較連續可辨。"
+  }
+}

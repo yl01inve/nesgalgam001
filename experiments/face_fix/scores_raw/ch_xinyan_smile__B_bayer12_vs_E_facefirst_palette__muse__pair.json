@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__B_bayer12_vs_E_facefirst_palette",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xinyan_smile__B_bayer12_vs_E_facefirst_palette.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 14.8,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側膚色均勻無斑駁抖色雜點，眼/眉與嘴形輪廓較連續清晰。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側膚色均勻無斑駁抖色雜點，眼/眉與嘴形輪廓較連續清晰。"
+  }
+}

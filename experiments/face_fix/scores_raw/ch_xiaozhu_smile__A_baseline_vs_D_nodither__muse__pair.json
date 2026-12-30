@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__A_baseline_vs_D_nodither",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xiaozhu_smile__A_baseline_vs_D_nodither.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 9.7,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側膚色均勻少抖色雜點，眼眉與嘴形連續清晰，鼻影乾淨，左側臉部斑駁且雜點較多。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側膚色均勻少抖色雜點，眼眉與嘴形連續清晰，鼻影乾淨，左側臉部斑駁且雜點較多。"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__A_baseline_vs_E_facefirst_palette",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xinyan_smile__A_baseline_vs_E_facefirst_palette.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 25.4,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左臉膚色均勻、眼眉與嘴形連續清晰，右臉膚色偏黃且面頰與頸部斑駁有雜點遮蓋。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左臉膚色均勻、眼眉與嘴形連續清晰，右臉膚色偏黃且面頰與頸部斑駁有雜點遮蓋。"
+  }
+}

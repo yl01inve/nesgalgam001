@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__B_bayer12_vs_E_facefirst_palette",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_yizhen_smile__B_bayer12_vs_E_facefirst_palette.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 18.5,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側眼眉與嘴形輪廓連續可辨、膚色均勻且鼻影不糊無抖色雜點蓋臉，左側下頜頸部有大塊橙色斑駁遮蓋影響清晰度。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側眼眉與嘴形輪廓連續可辨、膚色均勻且鼻影不糊無抖色雜點蓋臉，左側下頜頸部有大塊橙色斑駁遮蓋影響清晰度。"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__D_nodither_vs_E_facefirst_palette",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xinyan_smile__D_nodither_vs_E_facefirst_palette.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 10.3,
+    "text": "{\"clearer\": \"tie\", \"reason\": \"兩邊眼眉連續性、嘴形可辨度與膚色均勻度相當，無明顯糊影或抖色雜點差異。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "tie",
+    "reason": "兩邊眼眉連續性、嘴形可辨度與膚色均勻度相當，無明顯糊影或抖色雜點差異。"
+  }
+}

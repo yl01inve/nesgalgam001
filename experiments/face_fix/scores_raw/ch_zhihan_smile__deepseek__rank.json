@@ -1,0 +1,74 @@
+{
+  "model": "deepseek",
+  "kind": "rank",
+  "key": "ch_zhihan_smile",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/ch_zhihan_smile__rankstrip.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 14.0,
+    "text": "{\"ranking\":[\"C_facemask_nodither\",\"D_nodither\",\"F_edgeboost\",\"A_baseline\",\"E_facefirst_palette\",\"B_bayer12\"],\"best\":\"C_facemask_nodither\",\"worst\":\"B_bayer12\",\"defects\":{\"A_baseline\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"脸颊有水平色带与轻微抖动，鼻影偏糊。\"},\"B_bayer12\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"Bayer 网点覆盖脸颊，肤色斑驳，抖色杂点明显。\"},\"C_facemask_nodither\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"脸部无抖动，眼/眉/嘴清晰，肤色均匀。\"},\"D_nodither\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"无抖动，脸部平滑，眼嘴可辨。\"},\"E_facefirst_palette\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"脸颊色块斑驳，鼻影糊，仍有抖动杂点。\"},\"F_edgeboost\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"边缘增强使眼眉较锐，但肤色斑驳且抖色杂点被强化。\"}}}",
+    "attempt": 1
+  },
+  "parsed": {
+    "ranking": [
+      "C_facemask_nodither",
+      "D_nodither",
+      "F_edgeboost",
+      "A_baseline",
+      "E_facefirst_palette",
+      "B_bayer12"
+    ],
+    "best": "C_facemask_nodither",
+    "worst": "B_bayer12",
+    "defects": {
+      "A_baseline": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "脸颊有水平色带与轻微抖动，鼻影偏糊。"
+      },
+      "B_bayer12": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "Bayer 网点覆盖脸颊，肤色斑驳，抖色杂点明显。"
+      },
+      "C_facemask_nodither": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "脸部无抖动，眼/眉/嘴清晰，肤色均匀。"
+      },
+      "D_nodither": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "无抖动，脸部平滑，眼嘴可辨。"
+      },
+      "E_facefirst_palette": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "脸颊色块斑驳，鼻影糊，仍有抖动杂点。"
+      },
+      "F_edgeboost": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "边缘增强使眼眉较锐，但肤色斑驳且抖色杂点被强化。"
+      }
+    }
+  }
+}

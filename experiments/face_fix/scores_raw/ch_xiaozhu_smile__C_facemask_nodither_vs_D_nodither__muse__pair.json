@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__C_facemask_nodither_vs_D_nodither",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xiaozhu_smile__C_facemask_nodither_vs_D_nodither.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 8.8,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側膚色均勻無斑駁抖色雜點，眼眉嘴形連續清晰，鼻影乾淨，左側額頭與臉頰有明顯抖色斑駁蓋臉。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側膚色均勻無斑駁抖色雜點，眼眉嘴形連續清晰，鼻影乾淨，左側額頭與臉頰有明顯抖色斑駁蓋臉。"
+  }
+}

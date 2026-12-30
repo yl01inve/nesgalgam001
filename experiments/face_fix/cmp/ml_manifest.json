@@ -1,0 +1,370 @@
+{
+  "rankstrips": {
+    "ch_yizhen_smile": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/ch_yizhen_smile__rankstrip.png",
+    "ch_zhihan_smile": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/ch_zhihan_smile__rankstrip.png",
+    "ch_xiaozhu_smile": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/ch_xiaozhu_smile__rankstrip.png",
+    "ch_xinyan_smile": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/ch_xinyan_smile__rankstrip.png"
+  },
+  "pairs": {
+    "ch_yizhen_smile__A_baseline_vs_B_bayer12": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_yizhen_smile__A_baseline_vs_B_bayer12.png",
+      "left": "B_bayer12",
+      "right": "A_baseline",
+      "pair": [
+        "A_baseline",
+        "B_bayer12"
+      ]
+    },
+    "ch_yizhen_smile__A_baseline_vs_C_facemask_nodither": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_yizhen_smile__A_baseline_vs_C_facemask_nodither.png",
+      "left": "A_baseline",
+      "right": "C_facemask_nodither",
+      "pair": [
+        "A_baseline",
+        "C_facemask_nodither"
+      ]
+    },
+    "ch_yizhen_smile__A_baseline_vs_D_nodither": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_yizhen_smile__A_baseline_vs_D_nodither.png",
+      "left": "D_nodither",
+      "right": "A_baseline",
+      "pair": [
+        "A_baseline",
+        "D_nodither"
+      ]
+    },
+    "ch_yizhen_smile__A_baseline_vs_E_facefirst_palette": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_yizhen_smile__A_baseline_vs_E_facefirst_palette.png",
+      "left": "A_baseline",
+      "right": "E_facefirst_palette",
+      "pair": [
+        "A_baseline",
+        "E_facefirst_palette"
+      ]
+    },
+    "ch_yizhen_smile__B_bayer12_vs_C_facemask_nodither": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_yizhen_smile__B_bayer12_vs_C_facemask_nodither.png",
+      "left": "C_facemask_nodither",
+      "right": "B_bayer12",
+      "pair": [
+        "B_bayer12",
+        "C_facemask_nodither"
+      ]
+    },
+    "ch_yizhen_smile__B_bayer12_vs_D_nodither": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_yizhen_smile__B_bayer12_vs_D_nodither.png",
+      "left": "B_bayer12",
+      "right": "D_nodither",
+      "pair": [
+        "B_bayer12",
+        "D_nodither"
+      ]
+    },
+    "ch_yizhen_smile__B_bayer12_vs_E_facefirst_palette": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_yizhen_smile__B_bayer12_vs_E_facefirst_palette.png",
+      "left": "E_facefirst_palette",
+      "right": "B_bayer12",
+      "pair": [
+        "B_bayer12",
+        "E_facefirst_palette"
+      ]
+    },
+    "ch_yizhen_smile__C_facemask_nodither_vs_D_nodither": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_yizhen_smile__C_facemask_nodither_vs_D_nodither.png",
+      "left": "D_nodither",
+      "right": "C_facemask_nodither",
+      "pair": [
+        "C_facemask_nodither",
+        "D_nodither"
+      ]
+    },
+    "ch_yizhen_smile__C_facemask_nodither_vs_E_facefirst_palette": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_yizhen_smile__C_facemask_nodither_vs_E_facefirst_palette.png",
+      "left": "C_facemask_nodither",
+      "right": "E_facefirst_palette",
+      "pair": [
+        "C_facemask_nodither",
+        "E_facefirst_palette"
+      ]
+    },
+    "ch_yizhen_smile__D_nodither_vs_E_facefirst_palette": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_yizhen_smile__D_nodither_vs_E_facefirst_palette.png",
+      "left": "E_facefirst_palette",
+      "right": "D_nodither",
+      "pair": [
+        "D_nodither",
+        "E_facefirst_palette"
+      ]
+    },
+    "ch_zhihan_smile__A_baseline_vs_B_bayer12": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_zhihan_smile__A_baseline_vs_B_bayer12.png",
+      "left": "B_bayer12",
+      "right": "A_baseline",
+      "pair": [
+        "A_baseline",
+        "B_bayer12"
+      ]
+    },
+    "ch_zhihan_smile__A_baseline_vs_C_facemask_nodither": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_zhihan_smile__A_baseline_vs_C_facemask_nodither.png",
+      "left": "A_baseline",
+      "right": "C_facemask_nodither",
+      "pair": [
+        "A_baseline",
+        "C_facemask_nodither"
+      ]
+    },
+    "ch_zhihan_smile__A_baseline_vs_D_nodither": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_zhihan_smile__A_baseline_vs_D_nodither.png",
+      "left": "D_nodither",
+      "right": "A_baseline",
+      "pair": [
+        "A_baseline",
+        "D_nodither"
+      ]
+    },
+    "ch_zhihan_smile__A_baseline_vs_E_facefirst_palette": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_zhihan_smile__A_baseline_vs_E_facefirst_palette.png",
+      "left": "A_baseline",
+      "right": "E_facefirst_palette",
+      "pair": [
+        "A_baseline",
+        "E_facefirst_palette"
+      ]
+    },
+    "ch_zhihan_smile__B_bayer12_vs_C_facemask_nodither": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_zhihan_smile__B_bayer12_vs_C_facemask_nodither.png",
+      "left": "C_facemask_nodither",
+      "right": "B_bayer12",
+      "pair": [
+        "B_bayer12",
+        "C_facemask_nodither"
+      ]
+    },
+    "ch_zhihan_smile__B_bayer12_vs_D_nodither": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_zhihan_smile__B_bayer12_vs_D_nodither.png",
+      "left": "B_bayer12",
+      "right": "D_nodither",
+      "pair": [
+        "B_bayer12",
+        "D_nodither"
+      ]
+    },
+    "ch_zhihan_smile__B_bayer12_vs_E_facefirst_palette": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_zhihan_smile__B_bayer12_vs_E_facefirst_palette.png",
+      "left": "E_facefirst_palette",
+      "right": "B_bayer12",
+      "pair": [
+        "B_bayer12",
+        "E_facefirst_palette"
+      ]
+    },
+    "ch_zhihan_smile__C_facemask_nodither_vs_D_nodither": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_zhihan_smile__C_facemask_nodither_vs_D_nodither.png",
+      "left": "D_nodither",
+      "right": "C_facemask_nodither",
+      "pair": [
+        "C_facemask_nodither",
+        "D_nodither"
+      ]
+    },
+    "ch_zhihan_smile__C_facemask_nodither_vs_E_facefirst_palette": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_zhihan_smile__C_facemask_nodither_vs_E_facefirst_palette.png",
+      "left": "C_facemask_nodither",
+      "right": "E_facefirst_palette",
+      "pair": [
+        "C_facemask_nodither",
+        "E_facefirst_palette"
+      ]
+    },
+    "ch_zhihan_smile__D_nodither_vs_E_facefirst_palette": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_zhihan_smile__D_nodither_vs_E_facefirst_palette.png",
+      "left": "E_facefirst_palette",
+      "right": "D_nodither",
+      "pair": [
+        "D_nodither",
+        "E_facefirst_palette"
+      ]
+    },
+    "ch_xiaozhu_smile__A_baseline_vs_B_bayer12": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xiaozhu_smile__A_baseline_vs_B_bayer12.png",
+      "left": "B_bayer12",
+      "right": "A_baseline",
+      "pair": [
+        "A_baseline",
+        "B_bayer12"
+      ]
+    },
+    "ch_xiaozhu_smile__A_baseline_vs_C_facemask_nodither": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xiaozhu_smile__A_baseline_vs_C_facemask_nodither.png",
+      "left": "A_baseline",
+      "right": "C_facemask_nodither",
+      "pair": [
+        "A_baseline",
+        "C_facemask_nodither"
+      ]
+    },
+    "ch_xiaozhu_smile__A_baseline_vs_D_nodither": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xiaozhu_smile__A_baseline_vs_D_nodither.png",
+      "left": "D_nodither",
+      "right": "A_baseline",
+      "pair": [
+        "A_baseline",
+        "D_nodither"
+      ]
+    },
+    "ch_xiaozhu_smile__A_baseline_vs_E_facefirst_palette": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xiaozhu_smile__A_baseline_vs_E_facefirst_palette.png",
+      "left": "A_baseline",
+      "right": "E_facefirst_palette",
+      "pair": [
+        "A_baseline",
+        "E_facefirst_palette"
+      ]
+    },
+    "ch_xiaozhu_smile__B_bayer12_vs_C_facemask_nodither": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xiaozhu_smile__B_bayer12_vs_C_facemask_nodither.png",
+      "left": "C_facemask_nodither",
+      "right": "B_bayer12",
+      "pair": [
+        "B_bayer12",
+        "C_facemask_nodither"
+      ]
+    },
+    "ch_xiaozhu_smile__B_bayer12_vs_D_nodither": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xiaozhu_smile__B_bayer12_vs_D_nodither.png",
+      "left": "B_bayer12",
+      "right": "D_nodither",
+      "pair": [
+        "B_bayer12",
+        "D_nodither"
+      ]
+    },
+    "ch_xiaozhu_smile__B_bayer12_vs_E_facefirst_palette": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xiaozhu_smile__B_bayer12_vs_E_facefirst_palette.png",
+      "left": "E_facefirst_palette",
+      "right": "B_bayer12",
+      "pair": [
+        "B_bayer12",
+        "E_facefirst_palette"
+      ]
+    },
+    "ch_xiaozhu_smile__C_facemask_nodither_vs_D_nodither": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xiaozhu_smile__C_facemask_nodither_vs_D_nodither.png",
+      "left": "D_nodither",
+      "right": "C_facemask_nodither",
+      "pair": [
+        "C_facemask_nodither",
+        "D_nodither"
+      ]
+    },
+    "ch_xiaozhu_smile__C_facemask_nodither_vs_E_facefirst_palette": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xiaozhu_smile__C_facemask_nodither_vs_E_facefirst_palette.png",
+      "left": "C_facemask_nodither",
+      "right": "E_facefirst_palette",
+      "pair": [
+        "C_facemask_nodither",
+        "E_facefirst_palette"
+      ]
+    },
+    "ch_xiaozhu_smile__D_nodither_vs_E_facefirst_palette": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xiaozhu_smile__D_nodither_vs_E_facefirst_palette.png",
+      "left": "E_facefirst_palette",
+      "right": "D_nodither",
+      "pair": [
+        "D_nodither",
+        "E_facefirst_palette"
+      ]
+    },
+    "ch_xinyan_smile__A_baseline_vs_B_bayer12": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xinyan_smile__A_baseline_vs_B_bayer12.png",
+      "left": "B_bayer12",
+      "right": "A_baseline",
+      "pair": [
+        "A_baseline",
+        "B_bayer12"
+      ]
+    },
+    "ch_xinyan_smile__A_baseline_vs_C_facemask_nodither": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xinyan_smile__A_baseline_vs_C_facemask_nodither.png",
+      "left": "A_baseline",
+      "right": "C_facemask_nodither",
+      "pair": [
+        "A_baseline",
+        "C_facemask_nodither"
+      ]
+    },
+    "ch_xinyan_smile__A_baseline_vs_D_nodither": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xinyan_smile__A_baseline_vs_D_nodither.png",
+      "left": "D_nodither",
+      "right": "A_baseline",
+      "pair": [
+        "A_baseline",
+        "D_nodither"
+      ]
+    },
+    "ch_xinyan_smile__A_baseline_vs_E_facefirst_palette": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xinyan_smile__A_baseline_vs_E_facefirst_palette.png",
+      "left": "A_baseline",
+      "right": "E_facefirst_palette",
+      "pair": [
+        "A_baseline",
+        "E_facefirst_palette"
+      ]
+    },
+    "ch_xinyan_smile__B_bayer12_vs_C_facemask_nodither": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xinyan_smile__B_bayer12_vs_C_facemask_nodither.png",
+      "left": "C_facemask_nodither",
+      "right": "B_bayer12",
+      "pair": [
+        "B_bayer12",
+        "C_facemask_nodither"
+      ]
+    },
+    "ch_xinyan_smile__B_bayer12_vs_D_nodither": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xinyan_smile__B_bayer12_vs_D_nodither.png",
+      "left": "B_bayer12",
+      "right": "D_nodither",
+      "pair": [
+        "B_bayer12",
+        "D_nodither"
+      ]
+    },
+    "ch_xinyan_smile__B_bayer12_vs_E_facefirst_palette": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xinyan_smile__B_bayer12_vs_E_facefirst_palette.png",
+      "left": "E_facefirst_palette",
+      "right": "B_bayer12",
+      "pair": [
+        "B_bayer12",
+        "E_facefirst_palette"
+      ]
+    },
+    "ch_xinyan_smile__C_facemask_nodither_vs_D_nodither": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xinyan_smile__C_facemask_nodither_vs_D_nodither.png",
+      "left": "D_nodither",
+      "right": "C_facemask_nodither",
+      "pair": [
+        "C_facemask_nodither",
+        "D_nodither"
+      ]
+    },
+    "ch_xinyan_smile__C_facemask_nodither_vs_E_facefirst_palette": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xinyan_smile__C_facemask_nodither_vs_E_facefirst_palette.png",
+      "left": "C_facemask_nodither",
+      "right": "E_facefirst_palette",
+      "pair": [
+        "C_facemask_nodither",
+        "E_facefirst_palette"
+      ]
+    },
+    "ch_xinyan_smile__D_nodither_vs_E_facefirst_palette": {
+      "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_xinyan_smile__D_nodither_vs_E_facefirst_palette.png",
+      "left": "E_facefirst_palette",
+      "right": "D_nodither",
+      "pair": [
+        "D_nodither",
+        "E_facefirst_palette"
+      ]
+    }
+  }
+}

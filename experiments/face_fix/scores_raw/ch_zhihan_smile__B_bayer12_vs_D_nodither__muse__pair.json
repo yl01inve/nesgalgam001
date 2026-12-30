@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__B_bayer12_vs_D_nodither",
+  "path": "/root/.hermes/cache/scratch/face_fix_work/experiments/face_fix/cmp/pairs/ch_zhihan_smile__B_bayer12_vs_D_nodither.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 17.9,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側眼眉與嘴形邊緣更連續完整，膚色均勻、鼻影與抖色雜點較少，臉部整體較清楚。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側眼眉與嘴形邊緣更連續完整，膚色均勻、鼻影與抖色雜點較少，臉部整體較清楚。"
+  }
+}
