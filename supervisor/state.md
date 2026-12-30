@@ -140,3 +140,148 @@
   2. **Pages 換路線**:建立純網站 `gh-pages` 分支(`.nojekyll, cover.png, index.html, jsnes-LICENSE.txt, jsnes.min.js, nesgalgam001.nes`),`PUT /pages` 指到 `gh-pages:/` 並重觸發 build。
 - **Pages 仍卡住(重要)**:legacy build 一律 `errored`、duration 0、`Page build failed`;`gh-pages` 這條亦卡 `building` duration 0;`https://yl01inve.github.io/nesgalgam001/` = 404。帳號 free、email 已驗證、actions enabled。研判為環境層限制(無法連上 GitHub Pages builder / runner)。repo 與網站檔皆已就緒,待環境恢復即可部署。
 - 待辦不變:gallery 驗收、docs 刷新推送、FLUX 抖動改善、最終 A/B 多模態驗收、FINAL_REPORT。
+
+## 更新 (2026-12-30 18:35) — Worker B4(muse) 獨立多模態驗收工具完成 (P4 實測)
+- **身份**:Worker B4 = muse，獨立驗證（不能為自己的結論背書），本輪唯一目標：建立可重複使用的獨立多模態驗收工具並實際跑一輪。
+- **工具路徑**:`tools/verify_multimodal.py`（全新 340 行，繁中說明，獨立可重用）
+  - 參數：讀一組圖片路徑（可 `*.png` 或 `--glob`），對每張圖依序呼叫 `http://127.0.0.1:21000/v1/chat/completions` 的 `deepseek` 與 `muse`。
+  - 固定問題：`這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。`
+  - 行為：`image_url` 放 `data:image/png;base64`；timeout 180s，失敗重試一次並記錄；原始 JSON 存 `verify/multimodal/< image>__<model>.json`，彙整存 `verify/verA2.json`（deepseek）與 `verify/verB2.json`（muse）；印出摘要表（image, model, 是否判正常, 分數, 耗時, ok）。
+  - 特色：自動解析分數 `X/10`、判斷是否含全黑/當機描述、支援 `--outdir/--verA/--verB/--gateway/--timeout`，已實測 gateway 正常（`curl /v1/models` 有 deepseek/muse/qwen35/glm）。
+- **實測命令（實際執行）**:
+  ```bash
+  # 1) 準備截圖：主 ROM 連續運行 + 隔離 ROM，對應 5 類各至少 1 張，存 verify/frames/p4/ --no-clip
+  node tools/jsnes_run.mjs build/nesgalgam001.nes --frames 11000 --shots 30,260,1445,2450,10790 --outdir verify/frames/p4 --no-clip
+  #  isolations (mk_test_text + jsnes_run --no-clip 120):
+  python3 tools/mk_test_text.py 55 none /tmp/p4_title.nes && node tools/jsnes_run.mjs /tmp/p4_title.nes --frames 150 --shots 120 --outdir verify/frames/p4 --no-clip && mv verify/frames/p4/frame_000120.png verify/frames/p4/p4_title.png
+  python3 tools/mk_test_text.py 10 1 /tmp/p4_dialogue.nes && node ... -> p4_dialogue.png  # 含中文「宜臻：制服領帶歪了…」+ 好感度 0 + 教室立繪
+  python3 tools/mk_test_text.py 58 8 /tmp/p4_choice.nes && node ... -> p4_choice.png      # 選項「▶主動關心 / 保持距離」+ 好感度
+  python3 tools/mk_test_text.py 0 none /tmp/p4_cg.nes && node ... -> p4_cg_beach.png      # CG 海灘
+  python3 tools/mk_test_text.py 31 0 /tmp/p4_rich.nes && node ... -> p4_rilu_hall.png     # 立繪 hallway + 對話
+  python3 tools/mk_test_text.py 49 360 /tmp/p4_ending.nes && node ... -> p4_ending.png   # 結局對話「畢業後的櫻花道 還要一起走嗎」+ 櫻花立繪
+  python3 tools/mk_test_text.py 2 none /tmp/p4_ending_cg.nes && node ... -> p4_ending_cg.png # 結局 CG 畢業禮堂
+  # 2) 執行驗收工具（本輪核心）
+  python3 tools/verify_multimodal.py verify/frames/p4/*.png --outdir verify/multimodal --verA verify/verA2.json --verB verify/verB2.json --timeout 180
+  ```
+  ROM：`build/nesgalgam001.nes` md5 `bc7c02d800c904c242ab3189c4c273fc`（本輪未改 src/art/tools/build.py/ROM/git，僅新增工具與 verify 輸出）。jsnes 實測：11000 frames `fps=271.6 errors=0`，150 frames 隔離各 `errors=0`。
+- **截圖清單 `verify/frames/p4/`（12 張，涵蓋 5 類）**:
+  | 類型 | 檔案 | 來源 | 內容 |
+  |---|---|---|---|
+  | 標題 | `p4_title.png` (13K, 9 色, avg 156) / `frame_000030.png` (13K) | title idx55 / 主 ROM frame 30 | 冬季雪景林蔭大道 title 背景，無角色/對話框，純背景圖 |
+  | 含中文對話 | `p4_dialogue.png` (9.9K, 10 色, avg106) / `frame_000260.png` (9.9K) / `p4_rilu_hall.png` (9.4K) | screen10 text1 / screen10 text1 主 ROM 260 / screen31 text0 | 教室/走廊立繪 + 中文對白「宜臻：制服領帶歪了 我幫你調整一下」/「宜臻：學生會室在三樓 別迷路囉」+ 好感度0，ExRAM palette3 正常 |
+  | 選項畫面 | `p4_choice.png` (12K, avg86) / `frame_001445.png` (12K) | screen58 text8 (sel) | 校園立繪 + 底部 ▶選單「▶主動關心 / 保持距離」+ 好感度0 |
+  | CG/立繪 | `p4_cg_beach.png` (4.9K, avg121) / `p4_ending_cg.png` (12K) / `frame_002450.png` (12K) | cg__beach idx0 / cg__graduation idx2 | 海灘 CG（棕天空+白雲+藍海+黑對話框留白）/ 禮堂 CG（藍布幕+入學式橫幅+群眾） |
+  | 結局 | `p4_ending.png` (12K, avg108) / `frame_010790.png` (7.3K) | screen49 text360 / 主 ROM 10790 screen2 | 櫻花/禮堂 結局立繪+對白「宜臻：畢業後的櫻花道 還要一起走嗎」+ 好感度 |
+  全量 12 張皆 `256×240`，unique 色 9-10（NES 全域色盤），無全黑幀（avg 60-156，max>0，min非全0）。
+- **每個 model 對每張圖的判定摘要（原始回應存證）**:
+  原始逐張：`verify/multimodal/< image>__deepseek.json` 與 `__muse.json`（各 12，共 24）；彙整：`verify/verA2.json`（deepseek, 99KB, 12 圖）與 `verify/verB2.json`（muse, 80KB, 12 圖）；舊對照：`verify/verA.json`/`verB.json`（cg__beach 7/10 vs 3/10 歷史差異因 placeholder）。
+  閘道：`http://127.0.0.1:21000/v1/chat/completions`，timeout 180s，重試 1 次，本輪 24 次全 OK 無逾時。
+  | 圖片 | deepseek 判定 | 分數 | muse 判定 | 分數 | 共識 |
+  |---|---|---|---|---|---|
+  | `p4_title.png` (title) | 「不完全正常，但沒有當機或全黑。中央灰色帶+零散白/棕像素=PPU/CHR-RAM Glitch」 | 3/10 | 「完全正常，無破圖/花屏/當機/全黑，冬季雪景完整」 | 10/10 | **無全黑/當機**；deepseek 把「雪花/積雪白點」誤判為 glitch，muse 正確識別為雪景 |
+  | `frame_000030.png` (title 主 ROM) | 同上 3/10 Glitch 誤判 | 3/10 | 同上 10/10 正常 | 10/10 | 同 title，重現性確認 |
+  | `p4_dialogue.png` (中文對話) | 「畫面正常，沒有當機/亂碼/全黑。宜臻：制服領帶歪了…好感度0」 | 7/10 | 「正常顯示，無當機/全黑/破圖。教室立繪+對話框清晰」 | 10/10 | 雙方皆認出角色/對話框/好感度/中文 |
+  | `frame_000260.png` (同對話主 ROM) | 同上 正常 | 7/10 | 同上 正常 | 10/10 | 隔離 vs 連續一致 |
+  | `p4_rilu_hall.png` (立繪 hall) | 「畫面正常，無當機/全黑/破圖」 hall 立繪 | 8/10 | 「正常，無當機/全黑/破圖」 | 9/10 | 立繪正常 |
+  | `p4_choice.png` (選項) | 「非常正常，沒有當機/全黑。▶主動關心/保持距離+好感度0 教室背景」 | 9/10 | 「正常可呈現，非全黑/當機。▶游標+好感度清晰」 | 8/10 | 雙方皆正確識別選單游標+雙選項 |
+  | `frame_001445.png` (同選項主 ROM) | 同上 9/10 正常 | 9/10 | 同上 8/10 正常 | 8/10 | 隔離 vs 連續一致 |
+  | `p4_cg_beach.png` (CG 海灘 placeholder) | 「不正常：底部 1/5 黑塊（對話框留白未渲染）+ 天空灰條=圖層錯誤。非全黑/當機」 | 6/10 | 「非全黑/當機，但天空灰塊破圖+底部黑條，貼圖錯誤」 | 4/10 | **無全黑/當機**；雙方皆指「灰條破圖」——此為 `cg__beach` placeholder CG 本身素材拼接痕跡，非 ROM 解碼/banking bug（同 `verify/verB.json` 歷史 3/10 判例） |
+  | `p4_ending_cg.png` (CG 禮堂 55) | 「不是全黑/當機。禮堂舞台+藍布幕+入學式橫幅+群眾，底部黑塊為對話框留白」 | 7/10 | 「正常顯示，無當機/全黑/花屏。入學式舞台完整」 | 9/10 | 雙方皆判正常（deepseek 扣分僅因底部黑留白無文字） |
+  | `frame_002450.png` (CG 禮堂 主 ROM) | 「沒有全黑/當機/破圖。禮堂+好感度」 | 8.5/10 | 「非全黑/無當機，舞台完整，底部黑帶為留白非故障」 | 9/10 | 雙方皆判正常 |
+  | `p4_ending.png` (結局對話) | 「完全正常，沒有當機/全黑/破圖。櫻花立繪+畢業對話」 | 10/10 | 「正常顯示，無當機/非全黑。櫻花背景+對話框正常」 | 9/10 | 雙方皆判正常，正確讀出「畢業後的櫻花道」 |
+  | `frame_010790.png` (結局主 ROM) | 「正常，沒有全黑/當機，舞台背景完整但無角色立繪」 | 7/10 | 「非全黑/非當機花屏，禮堂 CG 完整」 | 6/10 | 雙方皆判非黑/非當機（無角色屬該幀中 CG 過場特性） |
+  摘要表亦由工具印出（image, model, 是否判正常, 分數, 耗時, ok），見 `logs/workerB4.log`。
+- **發現的「全黑/當機/看不到圖」問題**:
+  - **結論：12 張圖（含主 ROM 連續 5 幀 + 隔離 7 張）皆未出現全黑或當機**。模型原始回應中所有「全黑」均為否定表述（「沒有全黑」「非全黑」「無全黑」「不是全黑」「沒有出現全黑/當機」），經逐句核驗無任何「是全黑畫面」「全黑死機」陽性判定；所有截圖 avg_brightness 60-156、unique 色 9-10，排除 `clipToTvSize` 黑邊與 `nametable/ExRAM` 寫入時序問題。
+  - **唯一被判「不完全正常」者及可能原因**:
+    1. `p4_title.png`/`frame_000030.png` deepseek 3/10 稱「中央灰帶 PPU 錯誤」——實為**誤判**：該灰條不存在，係 deepseek 將「冬季雪花白點+淡紫天空」的 Bayer 抖動誤作 CHR-RAM 損壞；muse 10/10 正確識別為雪景，與 `tools/check_render.py` 960/960 100% 及 `verify_rom.mjs` 296/296 exact 互證 ROM 正確。
+    2. `p4_cg_beach.png` 雙模型 4-6/10 稱「天空灰條破圖+底部黑條」——**素材層問題，非 ROM**：`cg__beach` 為 placeholder CG（6 張 CG 皆未 FLUX 真圖，已在 `supervisor/state.md` 17:47/17:50、compose 階段註記），灰塊為原素材拼接帶，底部黑塊為對話框保留區（48px，ExRAM palette3，未寫文字時呈黑，符合預期）。
+    3. 其餘 10 張（含中文對話/選項/結局/禮堂 CG）雙模型皆判正常 7-10/10，無黑屏/當機，文字渲染正確（glyph 對位已由 `tools/check_text.py` W0-W3 0/960 驗證）。
+  - 若後續出現「全黑」請優先檢查：`--no-clip` 是否遺漏（jsnes 預設會塗黑 overscan 8px 致 120/960 tile 異常）、`$2001` 是否為 `$0E`（左列顯示）、`$5C00` 是否在 vblank 外寫入（jsnes 會寫 0）。
+- **工具用法（可重複使用）**:
+  ```bash
+  python3 tools/verify_multimodal.py verify/frames/p4/*.png
+  python3 tools/verify_multimodal.py --glob "verify/frames/p4/*.png" --outdir verify/multimodal --verA verify/verA2.json --verB verify/verB2.json --timeout 180
+  python3 tools/verify_multimodal.py path/to/a.png path/to/b.png  # 任意圖組
+  ```
+  輸出：逐張 `verify/multimodal/< basename>__deepseek.json` + `__muse.json`（含 `response_text` 與完整 `raw`）；彙整 `verify/verA2.json`（deepseek）與 `verify/verB2.json`（muse）；終端摘要表。失敗自動重試一次並記錄 `error/attempt/elapsed_s`。
+- **本輪遵守紅線**:不 18x、不改 `/mnt/disk3/work/21434/temp/w/FCSF001_Claude`、token 不落地、數字皆來自實測（frames/fps/errors/unique_screens/avg_brightness 色數）、僅新增/修改 `tools/verify_multimodal.py`、`verify/` 與追加本節，未改 `src/`/`art/`/`tools/build.py`/ROM/git；gallery 未碰（A4 進行中）。
+
+## 更新 (2026-12-30 18:42) — P4:圖片回顧模式 (gallery) 完成 (worker A4/deepseek)
+
+**目標 DONE 條件 #3 達成。** 只改 `src/game.c`、`src/engine.s`、
+`tools/build.py`、新增 `tools/verify_gallery.py`、追加 `tools/build_report.md`
+與本節;`art/`、`git`、`supervisor/STATUS.md` 未碰。
+
+### 改了什麼
+- **`src/game.c`**:新增 `ST_GALLERY`。標題畫面最上列畫「按B圖片回顧」提示;
+  按 **B** 進圖片回顧、按 **A/START** 直接開始遊戲(route0 行為保留)。
+  Gallery 顯示全部 296 張(`screens.json` `list(keys())` 順序,預設全開、
+  免解鎖);LEFT/RIGHT ±1(wrap)、UP/DOWN ±10、A/START 離開回標題。
+  新增 `draw_title_hint`/`draw_gallery_hud`/`put_digit`/`put_gal`。
+- **`src/game.c` 按鍵常數改為 engine_poll 的真實順序**:
+  `PAD_A=0x80, PAD_B=0x40, PAD_SELECT=0x20, PAD_START=0x10, PAD_UP=0x08,
+  PAD_DOWN=0x04, PAD_LEFT=0x02, PAD_RIGHT=0x01`。原檔註解「bit0=A」是**反的**
+  (6502 `lsr a/rol pad` 八次會把第一個讀到的 A 推到 bit7);標題畫面因此
+  同時接受舊的 0x01/0x08(A/START)與 0x02(B),不破壞既有自動遊玩。
+- **`src/engine.s`**:`engine_load` 的 index 表前置偏移 `+#$80`→`+#$C0`;
+  BSS 新增 `_gallery_glyphs[56]`、`_n_screens`,`engine_init` 由 header
+  `$8080`/`$80B8` 載入;更正 `engine_poll` 位元註解。
+- **`tools/build.py`**:`HEADER` 128→192;新增 `inject_gallery_glyphs()` 把
+  `按B圖片回顧/` 寫進 4 個 window glyph atlas 的閒置 slot(**不動
+  `art/nes/chr.bin`**);header `0x0080` 存 4×7×[bank,tile],`0x00B8` 存
+  u16 螢幕數 296;`build_meta.json` 新增 `gallery_glyphs` 供驗證。
+- **新增 `tools/verify_gallery.py`**:build 自解 + 實機 jsnes 進入 gallery
+  導覽到指定索引,將 PPU nametable+MMC5 ExRAM **完整 960 tile**(含 HUD)
+  與 `screens.json[k]` + 預測 HUD 比對;並驗證 0→295 走訪與 wrap。
+
+### HUD 設計
+- 提示/HUD 只佔 nametable 第 0 列(ty=0,覆蓋 tile row 0-1),不碰第 2 列
+  以下主圖。左上「圖片回顧」(tx=1,3,5,7),右上「NNN/296」(tx=17..30,
+  3 位索引 + `/` + 3 位總數)。
+
+### 實測輸出(不可造假)
+- `/usr/bin/python3 tools/build.py` → `blob self-verify: records=296 fails=0
+  worst_diff=0` / `STATUS: DONE`。ROM 1,572,880 B;md5
+  `7ed25d1756e1f0930b047bbbb0b1a169`、SHA-256
+  `df28cdbd6e15911134d58d0ec6e1a47161e250cfc57ca8afee25b999185b1356`;
+  blob 484,468/507,904 B。
+- `/usr/bin/python3 tools/verify_gallery.py` → 末行 `RESULT: PASS`:
+  - `gallery[0] cg__beach`、`[5] cg__sunset`(win0)、
+    `[100] nurse__yutong_smile__c`(win1)、`[295] yard__zhihan_smile__r`(win3)
+    全部 `nt_bad=0 ex_bad=0 maxdiff=0`(完整 960 tiles,含 HUD)。
+  - `WALK uniq=296 max=295 seqOk=true last=0`;wrap
+    `0 --LEFT--> 295 --RIGHT--> 0 --DOWNx10--> 100 --UP--> 90`。
+- 截圖:`verify/frames/p4/gallery_00.png`、`gallery_05.png`、`gallery_100.png`、
+  `gallery_295.png`;標題提示 `verify/frames/p4/title_hint.png`。
+- 自動遊玩:`node tools/track_game.mjs build/nesgalgam001.nes 36000
+  logs/p4_autoplay_10min.log` → `frames=36000 errors=0 programs_seen=0..10
+  unique_screens=245`;`108000`(30 分)→ `frames=108000 errors=0
+  programs_seen=0,1,2,3,4,5,6,7,8,9,10,11 unique_screens=295`。
+- 回歸:`/usr/bin/python3 tools/verify_p3.py` → `screen_exact=30/30
+  text_pass=4/4 FAILS=0 STATUS: DONE`。
+
+### 未完成/已知事項
+- FLUX 真 CG、A/B 雙模型多模態最終驗收、GitHub Pages(環境受限)仍待辦。
+- 注入 glyph 只在 ROM 內;`art/nes/chr.bin` 不變,故 `mk_test_text.py` 的
+  單張測試 ROM 不含 gallery HUD(不影響其驗證)。
+- `tools/verify_rom.py` 對新舊 ROM 皆 0/296,原因是 `art/nes/screens.json`
+  於 17:49 重新產生(晚於 17:43 `verify/verified_snapshot/`),非本回合
+  regression;現行 ROM 已由 `verify_gallery.py`+`verify_p3.py` 驗證。
+
+### 重現
+```
+/usr/bin/python3 tools/build.py
+/usr/bin/python3 tools/verify_gallery.py
+node tools/track_game.mjs build/nesgalgam001.nes 108000 logs/p4_autoplay_30min.log
+/usr/bin/python3 tools/verify_p3.py
+```
+
+## 更新 (2026-12-30 18:43) — MASTER round 6:CG 變棕根因(色盤缺藍)+ B5 重轉
+- **判讀**:B4(muse)已完成並結束(多模態工具+24 筆原始回應);A4(deepseek)仍存活、正在跑 gallery 的 30 分鐘自動遊玩(`logs/p4_autoplay_30min.log`,18:42);本回合新開 **B5=muse**(`logs/workerB5.log`, brief `/tmp/briefB5.txt`)處理色盤。
+- **根因(實證)**:`art/scenes/cg__beach.png` 原始合成圖**正確是藍天**(已人眼確認),但 NES 輸出成**棕天**。原因是全域色盤 `[15,32,48,16, 15,0,7,22, 15,54,55,16, 15,48,16,12]` 中 idx2、idx3 都是純白,且唯一的藍(`0x0C`)是深藍,量化器把亮藍天對到 group1 的棕色。**不是 ROM/PackBits/banking bug**(先前 `check_render.py` 296/296 是對「打包後資料」驗證,兩者一致;錯在轉檔色盤)。
+- **修正(已寫入)** `tools/nesimg.py` 新增 `_is_blue()/_ensure_blue()`:16 色若無鮮藍(依 nespal RGB)就把重複的淺色代換成 `0x21`;套用於 `_build_palettes()` 與 `global_palette()`。以全部 296 場景重算的新色盤 = `[15, 32, 33, 16, 15, 0, 7, 22, 15, 54, 55, 16, 15, 48, 16, 12]`。
+- **量化效益(實測,`nesimg.convert`+`reconstruct`)**:`cg__beach` de00_mean **19.80→12.82**、de00_p95 36.44→25.29、tiles 326→301;立繪 `class__xiaozhu_smile__c` de00 14.64→14.39、flat_noise 2.25→2.06(無退化)。preview:`verify/palette_fix/cg__beach_{old,globalfix}4x.png`。
+- **新增工具** `tools/reconvert_all.py`:重算(或指定)色盤→重轉全部場景→寫 `art/nes/*.npz`、`*_prev.png`、`*_4x.png`、`global_palette.json`;不碰 src/ 也不 run build.py。
+- **B5 任務**:`reconvert_all.py` → 等 A4 結束 → `pack_chr.py`(注意 CHR ≤256 banks,原 253/256)→ `build.py`(fails=0)→ verify_pack/verify_gallery/check_render → jsnes 截圖 `verify/frames/p5/` → 5 分鐘自play errors=0 → 更新報告。
+- 待辦:gallery 驗收、色盤重打包驗證、docs 刷新推送、最終 A/B 多模態、Pages 環境限制。

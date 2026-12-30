@@ -90,3 +90,26 @@ A3 收尾 → 實作圖片回顧模式 → FLUX 真 CG → 最終多模態驗證
 `STATUS.md` 維持 `RUNNING`,回合結束。
 -- MASTER round 4 done 2026-12-30T18:17:40+00:00 status=RUNNING
 ===== MASTER ROUND 5 2026-12-30T18:27:40+00:00 =====
+回合 5 完成。摘要:
+
+## 現況判讀
+- **worker A3 已於 18:03 完成 M1–M3 後結束**(非崩潰),其後 ~24 分鐘無進展 → 依合約**換模型重啟**。
+- 本回合新開兩個 worker,皆背景執行且有實際產出。
+
+## 本回合具體產出
+1. **A4 = deepseek(新)**:實作**圖片回顧模式**(DONE 條件 #3)。已見 `src/game.c` 新增 `ST_GALLERY`/`gallery_idx`/`gallery_glyphs`(標題按 B 進入、全部 296 張可瀏覽),新 ROM `48b07692a8a02ee23b55356fdbe1ee81`,jsnes 開機實測 `errors=0`。進行中。
+2. **B4 = muse(新)**:建 `tools/verify_multimodal.py` 並實跑 deepseek/muse 雙模型;已產出 `verify/frames/p4/p4_{title,dialogue,choice,cg_beach,rilu_hall,ending,ending_cg}.png` 與 `verify/multimodal/frame_000030__{deepseek,muse}.json`。進行中。
+3. **master**:確認 `docs/` = 最新文字版 ROM(`bc7c02d8…`)並實測 900 frames `errors=0`,重跑 `tools/build_web.py`。
+4. **Pages 換路線**:新增純網站 `gh-pages` 分支並把 Pages source 指到 `gh-pages:/`、重觸發 build(舊路線 legacy 立即 `errored`)。
+5. 更新 `STATUS.md`(RUNNING)、`state.md`,commit `1a2cbeb` 已 push。
+
+## 卡點
+- **Pages 仍 404**:legacy build 立即失敗、`gh-pages` 路線卡 `building`(duration 0),研判為**環境層限制**(無法連上 GitHub Pages builder);repo 與網站檔皆就緒。
+- gallery 尚未完成逐張驗收;FLUX 圖抖動(flat_noise 偏高)待改善;最終 A/B 多模態驗收待做。
+
+## 下一步
+A4 完成 gallery(需 `records=296 fails=0` + 296 張逐張比對 + 自動遊玩 `errors=0`)→ 刷新 docs 並 push → B4 完成多模態工具與回應 → 抖動改善 → 最終多模態驗收 → `FINAL_REPORT.md`。
+
+`STATUS.md` 維持 `RUNNING`,回合結束。
+-- MASTER round 5 done 2026-12-30T18:31:16+00:00 status=RUNNING
+===== MASTER ROUND 6 2026-12-30T18:41:16+00:00 =====

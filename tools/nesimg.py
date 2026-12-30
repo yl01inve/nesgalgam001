@@ -252,6 +252,49 @@ def _pad_group(g, backdrop):
     return [int(x) for x in g[:3]]
 
 
+# vivid-blue candidates (nespal RGB order), used by _ensure_blue
+_BLUE_CANDIDATES = [0x21, 0x11, 0x12, 0x01]
+
+
+def _is_blue(c):
+    r, g, b = (float(v) for v in RGB[int(c)])
+    return (b > 120.0) and (b > r + 40.0) and (b > g + 20.0)
+
+
+def _ensure_blue(palette, backdrop):
+    """Guarantee at least one vivid blue so skies/water quantise correctly.
+
+    The k-means global palette is dominated by skin/uniform tones and often has
+    no saturated blue at all, which maps blue skies to brown.  When none of the
+    16 slots is blue, replace a duplicated light colour (typically a second
+    white) with a bright blue.
+    """
+    palette = [int(c) for c in palette]
+    if any(_is_blue(c) for c in palette):
+        return palette
+    counts = {}
+    for c in palette:
+        counts[c] = counts.get(c, 0) + 1
+    best = -1
+    best_score = -1.0
+    for i, c in enumerate(palette):
+        if c == int(backdrop):
+            continue
+        if counts.get(c, 0) >= 2:
+            score = float(RGB[c].sum())
+            if score > best_score:
+                best_score = score
+                best = i
+    if best < 0:
+        for i in range(len(palette) - 1, -1, -1):
+            if palette[i] != int(backdrop):
+                best = i
+                break
+    if best >= 0:
+        palette[best] = _BLUE_CANDIDATES[0]
+    return palette
+
+
 def _build_palettes(src, backdrop, ui_palette, rng):
     """Return (palette[16], L list, L weights)."""
     flat = src.reshape(-1, 3).astype(np.float64)
@@ -289,6 +332,7 @@ def _build_palettes(src, backdrop, ui_palette, rng):
     palette = palette[:16]
     while len(palette) < 16:
         palette.append(int(backdrop))
+    palette = _ensure_blue(palette, backdrop)
     return palette, L, Lw
 
 
@@ -361,6 +405,7 @@ def global_palette(srcs, backdrop=0x0F, ui_palette=True, seed=20240607,
     palette = palette[:16]
     while len(palette) < 16:
         palette.append(int(backdrop))
+    palette = _ensure_blue(palette, backdrop)
     return palette
 
 
