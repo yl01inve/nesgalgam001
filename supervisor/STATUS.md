@@ -1,7 +1,7 @@
 RUNNING
-階段:P3 遊戲邏輯/中文對話(worker A3 deepseek 背景執行中);P2 渲染已 100% 結案
-已完成:P2 ROM 逐像素驗證(本回合 25/25 螢幕、W0-W3 全 100%);tools/check_render.py、tools/mk_test_screen.py、jsnes_run.mjs 修正;雙模型多模態初測(verA/verB.json)
-卡點:標題/對話/選項/好感度/自動遊玩/圖片回顧尚未實作;cg__beach 等 CG 仍是 placeholder(FLUX 真圖待生)
-下一步:worker A3 產 M1 中文對話→M2 標題流程→M3 CPU 自動遊玩;再 B 獨立驗證→GitHub repo+Pages
-最新產物:verify/verA.json、verify/verB.json、verify/render/sweep25.txt、verify/render/cg__beach_ntsc.png、verify/render/class__xiaozhu_shy__c_w3_ntsc.png、tools/check_render.py、tools/mk_test_screen.py、logs/workerA3.log
+階段:P3 遊戲邏輯(中文對話/標題/選項/好感度/CPU 自動遊玩)已大幅完成;P2 渲染 100%;公開 repo+Pages 已上線
+已完成:① CPU 自動遊玩 30 分鐘實測 108000 frames=30min、errors=0、12 programs(6 路線+6 結局)全到、295 unique screens(證據 verify/p3/autoplay_30min.log)② GitHub 公開 repo 已 push 1603 檔、Pages 已啟用(建置中):https://yl01inve.github.io/nesgalgam001/ ③ 網頁 demo docs/ 已建置並以 jsnes.min.js 實測載入 ROM 1200 frames OK(tools/build_web.py)④ README.md 已建
+卡點:圖片回顧(gallery)模式尚未實作(唯一未達 DONE 的玩法項);FLUX 真 CG 尚未替換 placeholder;最終雙模型多模態驗證待做
+下一步:worker A3 收尾 M1/M3 驗證並更新報告 → 實作圖片回顧模式 → FLUX 真 CG 替換 → 最終 A/B 多模態驗證 → FINAL_REPORT.md → STATUS: DONE
+最新產物:README.md、docs/index.html、docs/nesgalgam001.nes、tools/build_web.py、verify/p3/autoplay_30min.log、https://github.com/yl01inve/nesgalgam001
 預估剩餘:數小時(多回合)

@@ -92,3 +92,14 @@
 - **修正**:`src/engine.s` `$2001` `$0A`→`$0E`(開啟 sprite 左欄,避免關閉 overscan 裁切時左 8px 被 jsnes `endFrame()` 塗黑);`tools/jsnes_run.mjs` 修 PNG packed-pixel(R/B)、新增 `--no-clip`/`--palette nespal`、修 `--shots==--frames` off-by-one。
 - **新增工具**:`tools/check_render.py`(由 chr.bin+screens.json+palette.json 獨立重建 NES 色號圖,對截圖逐 tile 比對;`--auto` 自動認螢幕)、`tools/mk_test_screen.py`(產生開機停在第 N 張的測試 ROM,抽驗 W3)。
 - **實測**:資料層 `verify_rom.mjs`+`verify_rom.py` → **296/296 exact,worst_diff=0**;像素層 `pixel_exact_A` 296 張對 `screens.json` → **296/296 全等**;本輪 `check_render.py` 抽驗 25 張(W0–W3)+ W3(index 219)→ **全部 960/960 = 100.0000%**;`--frames 1000` `errors=0`。ROM md5 `58ef5df97fb3055fa35ad7ecfea36060`(與 `verify/verified_snapshot/` 一致)。報告 `tools/build_report.md`(STATUS: DONE)。
+
+## 更新 (2026-12-30 18:02) — MASTER round 4:P3 30 分鐘自動遊玩達標 + 公開發佈上線
+- **worker A3(deepseek,PID 3940413)存活且持續產出**(非空轉):本回合期間它跑完 `node tools/track_game.mjs build/nesgalgam001.nes 108000 logs/track_autoplay_30min.log`,並持續產生 `verify/frames/p3/text_w0.png`、`build/game_text.*`(M1 文字繪製驗證中)。
+- **重大里程碑:CPU 自動遊玩 30 分鐘實測通過**。`108000 frames = 1800 s = 30 min`、**errors=0**、`programs_seen=0,1,2,3,4,5,6,7,8,9,10,11`(6 條路線 + 6 個結局全部走到)、`unique_screens=295`。證據凍結:`verify/p3/autoplay_30min.log`(71 KB)、`verify/p3/track_20k.log`。→ 對應 DONE 條件 #2。
+- **公開發佈完成(本回合具體產出)**:
+  1. 新增 `tools/build_web.py` → 產生 `docs/`(`index.html` 手寫、無外部依賴;`nesgalgam001.nes`;`jsnes.min.js` + MIT LICENSE;`cover.png`)。網頁支援鍵盤/虛擬按鍵、自動遊玩切換、音效、全螢幕、存讀檔(localStorage)。
+  2. 以 `python3 -m http.server --directory docs` 實測 index/ROM/jsnes/LICENSE 皆 HTTP 200;並用**同一份 `jsnes.min.js`** 在 node 載入 `docs/nesgalgam001.nes` 跑 1200 frames 成功(證明 demo 核心可用)。
+  3. 新增 `README.md`(玩法/操作/線上 demo/專案結構/建置/授權)、`.gitignore`(排除 build/logs/npz/verify frames 等衍生大檔)。
+  4. 用 API 建立公開 repo `yl01inve/nesgalgam001`,首次 commit `b9d01df`(1603 檔),push 成功;啟用 Pages(source `main` /docs)→ **https://yl01inve.github.io/nesgalgam001/**。token 全程經 credential helper,未落地。
+- **仍缺(下一步交棒)**:① **圖片回顧(gallery)模式尚未實作**——`src/game.c` 目前只有 ST_TITLE/ST_TEXT/ST_CHOICE/ST_ENDING,這是唯一未達 DONE 的玩法項;② FLUX 真 CG 尚未替换 placeholder;③ 最終 A/B 雙模型多模態驗證;④ `FINAL_REPORT.md`。
+- 建議:A3 收尾後,新開 worker 專攻 gallery(圖片回顧預設全開,可用 `art/gallery/` 既有素材),再換 B 做獨立多模態驗證。
