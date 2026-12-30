@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__G5c_vs_G5p",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__G5c_vs_G5p.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 16.4,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"同等顯示尺寸下LEFT臉部佔比更大，眼眉連續完整、嘴形與鼻影可辨且膚色無斑駁抖色雜點，整體辨識度明顯優於RIGHT。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "同等顯示尺寸下LEFT臉部佔比更大，眼眉連續完整、嘴形與鼻影可辨且膚色無斑駁抖色雜點，整體辨識度明顯優於RIGHT。"
+  }
+}

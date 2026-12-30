@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__As_vs_G5p",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__As_vs_G5p.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 13.9,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左臉眼/眉與嘴形較完整連續、膚色均勻少斑駁，右臉白點抖色雜訊蓋臉且鼻影模糊。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左臉眼/眉與嘴形較完整連續、膚色均勻少斑駁，右臉白點抖色雜訊蓋臉且鼻影模糊。"
+  }
+}

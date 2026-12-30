@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__As_vs_G5p",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__As_vs_G5p.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 44.1,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側嘴形與鼻影對比清晰可辨、膚色平整無抖色雜點覆蓋，眼鏡與輪廓線條連續度亦優於左側淡糊。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側嘴形與鼻影對比清晰可辨、膚色平整無抖色雜點覆蓋，眼鏡與輪廓線條連續度亦優於左側淡糊。"
+  }
+}

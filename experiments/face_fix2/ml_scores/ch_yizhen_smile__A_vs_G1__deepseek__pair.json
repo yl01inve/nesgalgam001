@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__A_vs_G1",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_yizhen_smile__A_vs_G1.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 24.4,
+    "text": "{\"clearer\":\"RIGHT\",\"reason\":\"右側眼眉與嘴形輪廓較連續、膚色較均勻，左側臉部斑駁與抖色雜點較多。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側眼眉與嘴形輪廓較連續、膚色較均勻，左側臉部斑駁與抖色雜點較多。"
+  }
+}

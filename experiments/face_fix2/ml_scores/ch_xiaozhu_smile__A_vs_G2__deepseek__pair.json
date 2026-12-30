@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__A_vs_G2",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__A_vs_G2.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 0.1,
+    "text": "{\"clearer\":\"RIGHT\",\"reason\":\"右側眼眉與嘴形較連續可辨，鼻影較清楚且臉部抖色雜點較少。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側眼眉與嘴形較連續可辨，鼻影較清楚且臉部抖色雜點較少。"
+  }
+}

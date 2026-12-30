@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__G5_vs_G5p",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__G5_vs_G5p.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 19.1,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左臉保留膚色與陰影漸層，眼眉連續、嘴形與鼻影清楚可辨；右臉大面積過曝成白色，五官對比減弱。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左臉保留膚色與陰影漸層，眼眉連續、嘴形與鼻影清楚可辨；右臉大面積過曝成白色，五官對比減弱。"
+  }
+}

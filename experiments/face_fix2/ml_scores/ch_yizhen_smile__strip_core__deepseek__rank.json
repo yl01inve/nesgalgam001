@@ -1,0 +1,64 @@
+{
+  "model": "deepseek",
+  "kind": "rank",
+  "key": "ch_yizhen_smile__strip_core",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/strips/ch_yizhen_smile__strip_core.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 24.4,
+    "text": "{\"ranking\":[\"G1\",\"G2\",\"A\",\"G3\",\"G4\"],\"worst\":\"G4\",\"defects\":{\"A\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"五官清晰可辨，膚色平坦無雜點，但下半臉被白底裁切。\"},\"G1\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"眼眉嘴鼻連續清晰，膚色均勻，無抖色雜點。\"},\"G2\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"與 G1 相近，五官清晰，無明顯雜點。\"},\"G3\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"五官可辨，膚色平坦，但下半臉被白底裁切，細節略少。\"},\"G4\":{\"eyes_broken\":true,\"mouth_unclear\":true,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"全臉佈滿抖色雜點，膚色斑駁，五官被雜訊干擾。\"}}}",
+    "attempt": 1
+  },
+  "parsed": {
+    "ranking": [
+      "G1",
+      "G2",
+      "A",
+      "G3",
+      "G4"
+    ],
+    "worst": "G4",
+    "defects": {
+      "A": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "五官清晰可辨，膚色平坦無雜點，但下半臉被白底裁切。"
+      },
+      "G1": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "眼眉嘴鼻連續清晰，膚色均勻，無抖色雜點。"
+      },
+      "G2": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "與 G1 相近，五官清晰，無明顯雜點。"
+      },
+      "G3": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "五官可辨，膚色平坦，但下半臉被白底裁切，細節略少。"
+      },
+      "G4": {
+        "eyes_broken": true,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "全臉佈滿抖色雜點，膚色斑駁，五官被雜訊干擾。"
+      }
+    }
+  }
+}

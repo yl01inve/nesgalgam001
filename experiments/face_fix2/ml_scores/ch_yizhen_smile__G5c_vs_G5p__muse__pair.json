@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__G5c_vs_G5p",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_yizhen_smile__G5c_vs_G5p.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 6.0,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側臉部膚色均勻無斑駁雜點，眼眉與嘴形輪廓更連續清晰，鼻影乾淨無糊塊。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側臉部膚色均勻無斑駁雜點，眼眉與嘴形輪廓更連續清晰，鼻影乾淨無糊塊。"
+  }
+}

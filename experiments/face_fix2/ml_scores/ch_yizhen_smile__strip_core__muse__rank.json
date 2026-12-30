@@ -1,0 +1,64 @@
+{
+  "model": "muse",
+  "kind": "rank",
+  "key": "ch_yizhen_smile__strip_core",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/strips/ch_yizhen_smile__strip_core.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 19.3,
+    "text": "{\"ranking\":[\"G1\",\"G2\",\"G3\",\"A\",\"G4\"],\"worst\":\"G4\",\"defects\":{\"A\":{\"eyes_broken\":true,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"無抖色但眼線上緣有缺口且輪廓鋸齒，嘴形可辨但眼部連續性受損。\"},\"G1\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"眼瞼眼珠輪廓最連續完整，膚色平坦均勻無斑駁，嘴鼻皆清晰。\"},\"G2\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"眼睛嘴形皆清晰連續，膚色均勻僅下唇陰影略淡，整體清晰度次高。\"},\"G3\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"小圖中眼嘴尚可辨識但眼部細節與線條比G1/G2糊，膚色無抖色。\"},\"G4\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"全臉頰與鼻周佈滿棕色抖色雜點，膚色斑駁鼻影糊掉最嚴重。\"}}}",
+    "attempt": 1
+  },
+  "parsed": {
+    "ranking": [
+      "G1",
+      "G2",
+      "G3",
+      "A",
+      "G4"
+    ],
+    "worst": "G4",
+    "defects": {
+      "A": {
+        "eyes_broken": true,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "無抖色但眼線上緣有缺口且輪廓鋸齒，嘴形可辨但眼部連續性受損。"
+      },
+      "G1": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "眼瞼眼珠輪廓最連續完整，膚色平坦均勻無斑駁，嘴鼻皆清晰。"
+      },
+      "G2": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "眼睛嘴形皆清晰連續，膚色均勻僅下唇陰影略淡，整體清晰度次高。"
+      },
+      "G3": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "小圖中眼嘴尚可辨識但眼部細節與線條比G1/G2糊，膚色無抖色。"
+      },
+      "G4": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "全臉頰與鼻周佈滿棕色抖色雜點，膚色斑駁鼻影糊掉最嚴重。"
+      }
+    }
+  }
+}

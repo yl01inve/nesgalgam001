@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__G5_vs_G1",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__G5_vs_G1.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 3.1,
+    "text": "{\"clearer\":\"LEFT\",\"reason\":\"左圖眼眉與嘴形連續可辨、膚色乾淨；右圖眼部與臉部有明顯抖色雜點，五官較破碎。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左圖眼眉與嘴形連續可辨、膚色乾淨；右圖眼部與臉部有明顯抖色雜點，五官較破碎。"
+  }
+}

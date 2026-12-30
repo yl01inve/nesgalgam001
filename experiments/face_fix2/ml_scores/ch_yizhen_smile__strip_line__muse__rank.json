@@ -1,0 +1,64 @@
+{
+  "model": "muse",
+  "kind": "rank",
+  "key": "ch_yizhen_smile__strip_line",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/strips/ch_yizhen_smile__strip_line.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 29.8,
+    "text": "{\"ranking\": [\"G5\",\"G5p\",\"G5c\",\"A\",\"As\"], \"worst\": \"As\", \"defects\": {\"A\": {\"eyes_broken\": true, \"mouth_unclear\": false, \"nose_mushy\": true, \"skin_blotchy\": true, \"dither_noise_on_face\": false, \"comment\": \"眉毛被額頭白塊截斷，鼻影淡至消失，臉頰下顎多處實色白塊導致膚色斑駁\"}, \"As\": {\"eyes_broken\": true, \"mouth_unclear\": true, \"nose_mushy\": true, \"skin_blotchy\": true, \"dither_noise_on_face\": false, \"comment\": \"白塊最大且侵入眼周與嘴角，眉眼不連續、嘴下顎發黃糊化遮蓋最嚴重\"}, \"G5\": {\"eyes_broken\": false, \"mouth_unclear\": false, \"nose_mushy\": false, \"skin_blotchy\": false, \"dither_noise_on_face\": false, \"comment\": \"五官線條連續清晰，膚色均勻無白塊雜點，為五者中最乾淨\"}, \"G5p\": {\"eyes_broken\": false, \"mouth_unclear\": false, \"nose_mushy\": false, \"skin_blotchy\": true, \"dither_noise_on_face\": false, \"comment\": \"整體清晰眼嘴可辨，僅髮緣與臉頰邊緣有小白塊輕微斑駁\"}, \"G5c\": {\"eyes_broken\": true, \"mouth_unclear\": false, \"nose_mushy\": true, \"skin_blotchy\": true, \"dither_noise_on_face\": false, \"comment\": \"放大導致眼部塊化暈黃、鼻影拉長糊掉，邊緣殘留白塊影響清晰度\"}}}",
+    "attempt": 1
+  },
+  "parsed": {
+    "ranking": [
+      "G5",
+      "G5p",
+      "G5c",
+      "A",
+      "As"
+    ],
+    "worst": "As",
+    "defects": {
+      "A": {
+        "eyes_broken": true,
+        "mouth_unclear": false,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "眉毛被額頭白塊截斷，鼻影淡至消失，臉頰下顎多處實色白塊導致膚色斑駁"
+      },
+      "As": {
+        "eyes_broken": true,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "白塊最大且侵入眼周與嘴角，眉眼不連續、嘴下顎發黃糊化遮蓋最嚴重"
+      },
+      "G5": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "五官線條連續清晰，膚色均勻無白塊雜點，為五者中最乾淨"
+      },
+      "G5p": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "整體清晰眼嘴可辨，僅髮緣與臉頰邊緣有小白塊輕微斑駁"
+      },
+      "G5c": {
+        "eyes_broken": true,
+        "mouth_unclear": false,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "放大導致眼部塊化暈黃、鼻影拉長糊掉，邊緣殘留白塊影響清晰度"
+      }
+    }
+  }
+}

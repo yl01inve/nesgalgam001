@@ -1,0 +1,301 @@
+{
+  "metric": {
+    "A": {
+      "face_de00_mean": 11.028,
+      "face_de00_p95": 21.418,
+      "face_flat_noise": 4.086,
+      "line_survival": 0.517,
+      "face_color_blocks": 8.0,
+      "face_dark_cc": 11.5,
+      "global_de00_mean": 4.934,
+      "n": 4
+    },
+    "As": {
+      "face_de00_mean": 10.546,
+      "face_de00_p95": 18.94,
+      "face_flat_noise": 5.427,
+      "line_survival": 0.481,
+      "face_color_blocks": 8.5,
+      "face_dark_cc": 13.0,
+      "global_de00_mean": 4.066,
+      "n": 4
+    },
+    "G1": {
+      "face_de00_mean": 10.028,
+      "face_de00_p95": 19.457,
+      "face_flat_noise": 3.324,
+      "line_survival": 0.506,
+      "face_color_blocks": 6.75,
+      "face_dark_cc": 12.25,
+      "global_de00_mean": 38.252,
+      "n": 4
+    },
+    "G2": {
+      "face_de00_mean": 10.786,
+      "face_de00_p95": 20.289,
+      "face_flat_noise": 3.362,
+      "line_survival": 0.566,
+      "face_color_blocks": 8.25,
+      "face_dark_cc": 12.75,
+      "global_de00_mean": 5.689,
+      "n": 4
+    },
+    "G3": {
+      "face_de00_mean": 10.968,
+      "face_de00_p95": 22.17,
+      "face_flat_noise": 2.699,
+      "line_survival": 0.463,
+      "face_color_blocks": 6.75,
+      "face_dark_cc": 15.5,
+      "global_de00_mean": 59.001,
+      "n": 4
+    },
+    "G4": {
+      "face_de00_mean": 11.571,
+      "face_de00_p95": 26.518,
+      "face_flat_noise": 27.41,
+      "line_survival": 0.503,
+      "face_color_blocks": 6.75,
+      "face_dark_cc": 63.75,
+      "global_de00_mean": 38.741,
+      "n": 4
+    },
+    "G5": {
+      "face_de00_mean": 17.158,
+      "face_de00_p95": 72.4,
+      "face_flat_noise": 4.162,
+      "line_survival": 0.81,
+      "face_color_blocks": 8.25,
+      "face_dark_cc": 9.25,
+      "global_de00_mean": 9.103,
+      "n": 4
+    },
+    "G5p": {
+      "face_de00_mean": 16.869,
+      "face_de00_p95": 72.526,
+      "face_flat_noise": 5.155,
+      "line_survival": 0.792,
+      "face_color_blocks": 8.5,
+      "face_dark_cc": 9.25,
+      "global_de00_mean": 8.329,
+      "n": 4
+    },
+    "G5c": {
+      "face_de00_mean": 15.077,
+      "face_de00_p95": 58.25,
+      "face_flat_noise": 3.664,
+      "line_survival": 0.816,
+      "face_color_blocks": 8.0,
+      "face_dark_cc": 11.5,
+      "global_de00_mean": 7.245,
+      "n": 4
+    }
+  },
+  "winrate": {
+    "A": {
+      "wins": 16,
+      "losses": 32,
+      "ties": 0,
+      "winrate": 0.333
+    },
+    "As": {
+      "wins": 3,
+      "losses": 13,
+      "ties": 0,
+      "winrate": 0.188
+    },
+    "G1": {
+      "wins": 33,
+      "losses": 7,
+      "ties": 0,
+      "winrate": 0.825
+    },
+    "G2": {
+      "wins": 7,
+      "losses": 1,
+      "ties": 0,
+      "winrate": 0.875
+    },
+    "G3": {
+      "wins": 2,
+      "losses": 6,
+      "ties": 0,
+      "winrate": 0.25
+    },
+    "G4": {
+      "wins": 0,
+      "losses": 8,
+      "ties": 0,
+      "winrate": 0.0
+    },
+    "G5": {
+      "wins": 10,
+      "losses": 14,
+      "ties": 0,
+      "winrate": 0.417
+    },
+    "G5p": {
+      "wins": 20,
+      "losses": 12,
+      "ties": 0,
+      "winrate": 0.625
+    },
+    "G5c": {
+      "wins": 13,
+      "losses": 11,
+      "ties": 0,
+      "winrate": 0.542
+    }
+  },
+  "defects": {
+    "A": {
+      "total_defects": 39,
+      "n_judged": 16,
+      "eyes_broken": 8,
+      "mouth_unclear": 8,
+      "nose_mushy": 11,
+      "skin_blotchy": 9,
+      "dither_noise_on_face": 3
+    },
+    "As": {
+      "total_defects": 22,
+      "n_judged": 8,
+      "eyes_broken": 3,
+      "mouth_unclear": 4,
+      "nose_mushy": 5,
+      "skin_blotchy": 6,
+      "dither_noise_on_face": 4
+    },
+    "G1": {
+      "total_defects": 3,
+      "n_judged": 8,
+      "eyes_broken": 0,
+      "mouth_unclear": 0,
+      "nose_mushy": 0,
+      "skin_blotchy": 1,
+      "dither_noise_on_face": 2
+    },
+    "G2": {
+      "total_defects": 12,
+      "n_judged": 8,
+      "eyes_broken": 2,
+      "mouth_unclear": 2,
+      "nose_mushy": 3,
+      "skin_blotchy": 5,
+      "dither_noise_on_face": 0
+    },
+    "G3": {
+      "total_defects": 1,
+      "n_judged": 8,
+      "eyes_broken": 0,
+      "mouth_unclear": 0,
+      "nose_mushy": 0,
+      "skin_blotchy": 0,
+      "dither_noise_on_face": 1
+    },
+    "G4": {
+      "total_defects": 24,
+      "n_judged": 8,
+      "eyes_broken": 2,
+      "mouth_unclear": 2,
+      "nose_mushy": 5,
+      "skin_blotchy": 7,
+      "dither_noise_on_face": 8
+    },
+    "G5": {
+      "total_defects": 17,
+      "n_judged": 8,
+      "eyes_broken": 4,
+      "mouth_unclear": 4,
+      "nose_mushy": 4,
+      "skin_blotchy": 4,
+      "dither_noise_on_face": 1
+    },
+    "G5p": {
+      "total_defects": 13,
+      "n_judged": 8,
+      "eyes_broken": 2,
+      "mouth_unclear": 1,
+      "nose_mushy": 2,
+      "skin_blotchy": 5,
+      "dither_noise_on_face": 3
+    },
+    "G5c": {
+      "total_defects": 17,
+      "n_judged": 8,
+      "eyes_broken": 3,
+      "mouth_unclear": 2,
+      "nose_mushy": 4,
+      "skin_blotchy": 5,
+      "dither_noise_on_face": 3
+    }
+  },
+  "pairs": {
+    "A_vs_G1": {
+      "A": 2,
+      "G1": 6
+    },
+    "A_vs_G2": {
+      "G2": 7,
+      "A": 1
+    },
+    "G1_vs_G3": {
+      "G3": 2,
+      "G1": 6
+    },
+    "G1_vs_G4": {
+      "G1": 8
+    },
+    "A_vs_G5": {
+      "A": 3,
+      "G5": 5
+    },
+    "G5_vs_G5p": {
+      "G5p": 4,
+      "G5": 4
+    },
+    "A_vs_As": {
+      "As": 2,
+      "A": 6
+    },
+    "G1_vs_G5": {
+      "G5": 1,
+      "G1": 7
+    },
+    "A_vs_G5p": {
+      "G5p": 6,
+      "A": 2
+    },
+    "As_vs_G5p": {
+      "G5p": 7,
+      "As": 1
+    },
+    "A_vs_G5c": {
+      "G5c": 6,
+      "A": 2
+    },
+    "G1_vs_G5c": {
+      "G5c": 2,
+      "G1": 6
+    },
+    "G5c_vs_G5p": {
+      "G5p": 3,
+      "G5c": 5
+    }
+  },
+  "pair_totals": {
+    "A_vs_G1": 8,
+    "A_vs_G2": 8,
+    "G1_vs_G3": 8,
+    "G1_vs_G4": 8,
+    "A_vs_G5": 8,
+    "G5_vs_G5p": 8,
+    "A_vs_As": 8,
+    "G1_vs_G5": 8,
+    "A_vs_G5p": 8,
+    "As_vs_G5p": 8,
+    "A_vs_G5c": 8,
+    "G1_vs_G5c": 8,
+    "G5c_vs_G5p": 8
+  }
+}

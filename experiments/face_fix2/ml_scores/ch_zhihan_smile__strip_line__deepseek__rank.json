@@ -1,0 +1,64 @@
+{
+  "model": "deepseek",
+  "kind": "rank",
+  "key": "ch_zhihan_smile__strip_line",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/strips/ch_zhihan_smile__strip_line.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 36.5,
+    "text": "{\"ranking\":[\"G5p\",\"G5c\",\"G5\",\"A\",\"As\"],\"worst\":\"As\",\"defects\":{\"A\":{\"eyes_broken\":true,\"mouth_unclear\":true,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":false,\"comment\":\"眼可辨但眉缺失，嘴形極淡，鼻影糊，膚色白塊斑駁，無明顯抖色\"},\"As\":{\"eyes_broken\":true,\"mouth_unclear\":true,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"抖色雜點佈滿臉部，嘴鼻模糊，膚色斑駁\"},\"G5\":{\"eyes_broken\":true,\"mouth_unclear\":true,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":false,\"comment\":\"眼可辨但眉缺，嘴形小且不清，鼻影塊狀，膚色白塊斑駁，無明顯抖色\"},\"G5p\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"眉眼嘴較可辨，鼻影尚可，但膚色斑駁且臉上有抖色雜點\"},\"G5c\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"五官大而可辨，但塊狀嚴重且抖色雜點/膚色斑駁\"}}}",
+    "attempt": 1
+  },
+  "parsed": {
+    "ranking": [
+      "G5p",
+      "G5c",
+      "G5",
+      "A",
+      "As"
+    ],
+    "worst": "As",
+    "defects": {
+      "A": {
+        "eyes_broken": true,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "眼可辨但眉缺失，嘴形極淡，鼻影糊，膚色白塊斑駁，無明顯抖色"
+      },
+      "As": {
+        "eyes_broken": true,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "抖色雜點佈滿臉部，嘴鼻模糊，膚色斑駁"
+      },
+      "G5": {
+        "eyes_broken": true,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "眼可辨但眉缺，嘴形小且不清，鼻影塊狀，膚色白塊斑駁，無明顯抖色"
+      },
+      "G5p": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "眉眼嘴較可辨，鼻影尚可，但膚色斑駁且臉上有抖色雜點"
+      },
+      "G5c": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "五官大而可辨，但塊狀嚴重且抖色雜點/膚色斑駁"
+      }
+    }
+  }
+}

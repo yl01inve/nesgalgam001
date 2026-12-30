@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__As_vs_G5p",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__As_vs_G5p.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 18.6,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左側眼眉嘴線連續完整、膚色均勻，右側嘴形斷裂模糊且臉部有明顯抖色雜點斑駁。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左側眼眉嘴線連續完整、膚色均勻，右側嘴形斷裂模糊且臉部有明顯抖色雜點斑駁。"
+  }
+}

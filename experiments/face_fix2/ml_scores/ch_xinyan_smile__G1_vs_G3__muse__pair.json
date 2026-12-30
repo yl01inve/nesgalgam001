@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__G1_vs_G3",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__G1_vs_G3.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 16.4,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左側臉部佔比更大致使眼睫、瞳孔高光與嘴形更連續可辨且膚色均勻無斑駁抖色，右側臉部縮小導致五官細節較小難辨。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左側臉部佔比更大致使眼睫、瞳孔高光與嘴形更連續可辨且膚色均勻無斑駁抖色，右側臉部縮小導致五官細節較小難辨。"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__A_vs_G5",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__A_vs_G5.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 37.9,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左側眼/眉線條連續、嘴形與鼻影清晰可辨，右側嘴形淡化模糊且鼻影與腮紅連染糊成一片，故左側較清楚。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左側眼/眉線條連續、嘴形與鼻影清晰可辨，右側嘴形淡化模糊且鼻影與腮紅連染糊成一片，故左側較清楚。"
+  }
+}

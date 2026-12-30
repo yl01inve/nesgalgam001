@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__A_vs_G2",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__A_vs_G2.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 18.4,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右圖的眼眉與嘴形更大且線條連續可辨，鼻影清楚，膚色色塊較實且無明顯抖色雜點蓋臉。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右圖的眼眉與嘴形更大且線條連續可辨，鼻影清楚，膚色色塊較實且無明顯抖色雜點蓋臉。"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__As_vs_G5p",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__As_vs_G5p.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 12.0,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左臉膚色與眼眉嘴形較連續且少雜點，右臉抖色白點使膚色斑駁、遮蓋細節。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左臉膚色與眼眉嘴形較連續且少雜點，右臉抖色白點使膚色斑駁、遮蓋細節。"
+  }
+}

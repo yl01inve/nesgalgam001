@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__G1_vs_G4",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__G1_vs_G4.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 3.6,
+    "text": "{\"clearer\":\"RIGHT\",\"reason\":\"右圖膚色乾淨、眼眉與嘴形連續清楚，左圖抖色雜點較多且膚色斑駁。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右圖膚色乾淨、眼眉與嘴形連續清楚，左圖抖色雜點較多且膚色斑駁。"
+  }
+}

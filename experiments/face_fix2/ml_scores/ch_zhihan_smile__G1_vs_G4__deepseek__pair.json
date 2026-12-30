@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__G1_vs_G4",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__G1_vs_G4.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 0.3,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右圖臉部膚色平滑無抖色雜點，相對左圖的棋盤格網點遮蓋，五官邊緣更乾淨可辨。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右圖臉部膚色平滑無抖色雜點，相對左圖的棋盤格網點遮蓋，五官邊緣更乾淨可辨。"
+  }
+}

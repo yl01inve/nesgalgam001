@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__G1_vs_G3",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__G1_vs_G3.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 34.1,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左側眼眉線條連續完整、嘴形鼻影清晰可辨且膚色乾淨無抖色雜點，右側雖放大但眉眼被裁切截斷且輪廓像素塊感更重。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左側眼眉線條連續完整、嘴形鼻影清晰可辨且膚色乾淨無抖色雜點，右側雖放大但眉眼被裁切截斷且輪廓像素塊感更重。"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "model": "muse",
+  "kind": "rank",
+  "key": "ch_xiaozhu_smile__strip_line",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/strips/ch_xiaozhu_smile__strip_line.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 35.5,
+    "text": "{\"ranking\":[\"As\",\"G5p\",\"G5c\",\"G5\",\"A\"],\"worst\":\"A\",\"defects\":{\"A\":{\"eyes_broken\":true,\"mouth_unclear\":true,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"白塊與藍黃雜色大面積蓋臉，眼嘴鼻皆糊最嚴重。\"},\"As\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"眼眉嘴線連續清晰，膚色均勻僅零星白點。\"},\"G5\":{\"eyes_broken\":true,\"mouth_unclear\":true,\"nose_mushy\":false,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"灰階抖色滲入臉側，下顎白塊致膚色斑駁嘴形泛黃。\"},\"G5p\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":true,\"dither_noise_on_face\":false,\"comment\":\"整體乾淨眼嘴可辨，僅額頭下顎有輕微白塊斑駁。\"},\"G5c\":{\"eyes_broken\":true,\"mouth_unclear\":false,\"nose_mushy\":true,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"放大下眉眼被白像素切斷鼻影縮成單點，但中央膚色相對平整。\"}}}",
+    "attempt": 1
+  },
+  "parsed": {
+    "ranking": [
+      "As",
+      "G5p",
+      "G5c",
+      "G5",
+      "A"
+    ],
+    "worst": "A",
+    "defects": {
+      "A": {
+        "eyes_broken": true,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "白塊與藍黃雜色大面積蓋臉，眼嘴鼻皆糊最嚴重。"
+      },
+      "As": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "眼眉嘴線連續清晰，膚色均勻僅零星白點。"
+      },
+      "G5": {
+        "eyes_broken": true,
+        "mouth_unclear": true,
+        "nose_mushy": false,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "灰階抖色滲入臉側，下顎白塊致膚色斑駁嘴形泛黃。"
+      },
+      "G5p": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "整體乾淨眼嘴可辨，僅額頭下顎有輕微白塊斑駁。"
+      },
+      "G5c": {
+        "eyes_broken": true,
+        "mouth_unclear": false,
+        "nose_mushy": true,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "放大下眉眼被白像素切斷鼻影縮成單點，但中央膚色相對平整。"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__G5p_vs_A",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__G5p_vs_A.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 1.2,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左臉五官線條連續、嘴形與眼型清晰且膚色平整無抖色雜點，右臉則被棋盤式抖色覆蓋使嘴形破碎、膚色斑駁。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左臉五官線條連續、嘴形與眼型清晰且膚色平整無抖色雜點，右臉則被棋盤式抖色覆蓋使嘴形破碎、膚色斑駁。"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__A_vs_G1",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__A_vs_G1.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 35.4,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右圖眼/眉/嘴輪廓清晰且無抖色雜點蓋臉，整體五官較易辨識。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右圖眼/眉/嘴輪廓清晰且無抖色雜點蓋臉，整體五官較易辨識。"
+  }
+}

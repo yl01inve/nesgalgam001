@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__G5p_vs_A",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__G5p_vs_A.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 1.4,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左邊的眼睛/眉毛/嘴形與眼鏡線條連續可辨、膚色平整，右邊眼睛泛白、五官與嘴形明顯模糊。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左邊的眼睛/眉毛/嘴形與眼鏡線條連續可辨、膚色平整，右邊眼睛泛白、五官與嘴形明顯模糊。"
+  }
+}

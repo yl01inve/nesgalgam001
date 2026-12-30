@@ -1,0 +1,64 @@
+{
+  "model": "muse",
+  "kind": "rank",
+  "key": "ch_zhihan_smile__strip_line",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/strips/ch_zhihan_smile__strip_line.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 29.5,
+    "text": "{\"ranking\": [\"G5c\",\"As\",\"G5p\",\"A\",\"G5\"], \"worst\": \"G5\", \"defects\": {\"A\": {\"eyes_broken\": false, \"mouth_unclear\": false, \"nose_mushy\": true, \"skin_blotchy\": true, \"dither_noise_on_face\": false, \"comment\": \"大塊白底矩形漏失導致膚色斑駁但眼與嘴線條仍可辨識\"}, \"As\": {\"eyes_broken\": false, \"mouth_unclear\": false, \"nose_mushy\": true, \"skin_blotchy\": false, \"dither_noise_on_face\": false, \"comment\": \"膚色基本均勻粉色僅眼周有白塊，眼嘴清晰度高\"}, \"G5\": {\"eyes_broken\": true, \"mouth_unclear\": true, \"nose_mushy\": true, \"skin_blotchy\": true, \"dither_noise_on_face\": false, \"comment\": \"右眼糊成黑塊、嘴形重影且白粉交錯最嚴重\"}, \"G5p\": {\"eyes_broken\": true, \"mouth_unclear\": true, \"nose_mushy\": true, \"skin_blotchy\": false, \"dither_noise_on_face\": false, \"comment\": \"臉面多為實色粉膚但眉眼頂部被切且嘴下有重影塊\"}, \"G5c\": {\"eyes_broken\": false, \"mouth_unclear\": false, \"nose_mushy\": false, \"skin_blotchy\": false, \"dither_noise_on_face\": false, \"comment\": \"近景裁切下眼眉嘴形完整、膚色平整無雜點最清晰\"}}}",
+    "attempt": 1
+  },
+  "parsed": {
+    "ranking": [
+      "G5c",
+      "As",
+      "G5p",
+      "A",
+      "G5"
+    ],
+    "worst": "G5",
+    "defects": {
+      "A": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "大塊白底矩形漏失導致膚色斑駁但眼與嘴線條仍可辨識"
+      },
+      "As": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": true,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "膚色基本均勻粉色僅眼周有白塊，眼嘴清晰度高"
+      },
+      "G5": {
+        "eyes_broken": true,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "右眼糊成黑塊、嘴形重影且白粉交錯最嚴重"
+      },
+      "G5p": {
+        "eyes_broken": true,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "臉面多為實色粉膚但眉眼頂部被切且嘴下有重影塊"
+      },
+      "G5c": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "近景裁切下眼眉嘴形完整、膚色平整無雜點最清晰"
+      }
+    }
+  }
+}

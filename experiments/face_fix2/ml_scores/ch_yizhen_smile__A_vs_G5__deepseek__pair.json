@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__A_vs_G5",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_yizhen_smile__A_vs_G5.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 7.8,
+    "text": "{\"clearer\":\"LEFT\",\"reason\":\"左邊眼眉與嘴形邊緣較連續清楚，膚色較均勻且較少抖色雜點。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左邊眼眉與嘴形邊緣較連續清楚，膚色較均勻且較少抖色雜點。"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__A_vs_G5",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__A_vs_G5.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 14.7,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左圖眼眉、嘴形與鼻影輪廓較連續明確，右圖五官邊緣偏糊。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左圖眼眉、嘴形與鼻影輪廓較連續明確，右圖五官邊緣偏糊。"
+  }
+}

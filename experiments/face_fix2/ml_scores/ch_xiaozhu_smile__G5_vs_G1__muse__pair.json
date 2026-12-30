@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__G5_vs_G1",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__G5_vs_G1.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 13.1,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左側眼眉與嘴形連續可辨、膚色過渡自然，右側則被大塊白斑與抖色雜點切割遮蓋導致五官模糊。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左側眼眉與嘴形連續可辨、膚色過渡自然，右側則被大塊白斑與抖色雜點切割遮蓋導致五官模糊。"
+  }
+}

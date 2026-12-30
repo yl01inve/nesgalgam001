@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__G5c_vs_G1",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__G5c_vs_G1.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 12.1,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右臉膚色較均勻、眼鏡與嘴形輪廓較平滑，且沒有明顯抖色雜點蓋臉。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右臉膚色較均勻、眼鏡與嘴形輪廓較平滑，且沒有明顯抖色雜點蓋臉。"
+  }
+}

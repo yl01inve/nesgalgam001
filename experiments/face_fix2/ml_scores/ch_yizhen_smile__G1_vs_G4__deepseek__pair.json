@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__G1_vs_G4",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_yizhen_smile__G1_vs_G4.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 33.6,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左圖膚色為大片乾淨色塊，眼眉與嘴形輪廓連續銳利；右圖佈滿抖色雜點，臉部與嘴部被雜訊蓋住而顯得斑駁模糊。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左圖膚色為大片乾淨色塊，眼眉與嘴形輪廓連續銳利；右圖佈滿抖色雜點，臉部與嘴部被雜訊蓋住而顯得斑駁模糊。"
+  }
+}

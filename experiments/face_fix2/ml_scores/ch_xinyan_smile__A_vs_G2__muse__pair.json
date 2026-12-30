@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__A_vs_G2",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__A_vs_G2.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 33.0,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左側臉部放大比例較大，眼眉睫毛與嘴形線條連續可辨且膚色均勻無抖色斑駁雜點覆蓋。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左側臉部放大比例較大，眼眉睫毛與嘴形線條連續可辨且膚色均勻無抖色斑駁雜點覆蓋。"
+  }
+}

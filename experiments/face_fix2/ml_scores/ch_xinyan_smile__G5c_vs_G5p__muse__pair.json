@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__G5c_vs_G5p",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__G5c_vs_G5p.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 13.0,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側臉部眼眉嘴形線條較連續平滑、膚色平整且無明顯斑駁抖色雜點覆蓋臉部，清晰度優於左側放大後的鋸齒與色塊感。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側臉部眼眉嘴形線條較連續平滑、膚色平整且無明顯斑駁抖色雜點覆蓋臉部，清晰度優於左側放大後的鋸齒與色塊感。"
+  }
+}

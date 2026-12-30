@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__A_vs_As",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_yizhen_smile__A_vs_As.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 25.5,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側臉部眼眉嘴形完整連續、膚色均勻無白塊抖色雜點，左側則有大塊白塊缺損與膚色斑駁遮蓋臉部。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側臉部眼眉嘴形完整連續、膚色均勻無白塊抖色雜點，左側則有大塊白塊缺損與膚色斑駁遮蓋臉部。"
+  }
+}

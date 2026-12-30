@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__G5c_vs_G1",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__G5c_vs_G1.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 17.9,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側眼眉連續可辨、嘴形清晰、鼻影柔和且膚色乾淨無斑駁抖色雜點，左側則眼部斷線、嘴形破碎且臉部佈滿白點雜訊。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側眼眉連續可辨、嘴形清晰、鼻影柔和且膚色乾淨無斑駁抖色雜點，左側則眼部斷線、嘴形破碎且臉部佈滿白點雜訊。"
+  }
+}

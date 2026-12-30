@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__A_vs_G5",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__A_vs_G5.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 1.2,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左臉膚色較平順少斑駁，眼眉與嘴形連續可辨，右臉眼周與臉頰出現明顯抖色雜點。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左臉膚色較平順少斑駁，眼眉與嘴形連續可辨，右臉眼周與臉頰出現明顯抖色雜點。"
+  }
+}

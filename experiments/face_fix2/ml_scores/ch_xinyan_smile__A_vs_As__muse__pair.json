@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__A_vs_As",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__A_vs_As.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 14.3,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左側膚色均勻無斑駁、眼眉鼻嘴線條連續可辨，右側膚色有明顯色塊斑駁與抖色雜點蓋臉。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左側膚色均勻無斑駁、眼眉鼻嘴線條連續可辨，右側膚色有明顯色塊斑駁與抖色雜點蓋臉。"
+  }
+}

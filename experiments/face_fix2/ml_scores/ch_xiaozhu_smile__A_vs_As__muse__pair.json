@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__A_vs_As",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__A_vs_As.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 27.0,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左側眼眉與眼球輪廓連續可辨、嘴鼻細節清晰且膚色均勻，右側額頭與下巴被大塊白色雜點覆蓋導致五官解析度下降。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左側眼眉與眼球輪廓連續可辨、嘴鼻細節清晰且膚色均勻，右側額頭與下巴被大塊白色雜點覆蓋導致五官解析度下降。"
+  }
+}

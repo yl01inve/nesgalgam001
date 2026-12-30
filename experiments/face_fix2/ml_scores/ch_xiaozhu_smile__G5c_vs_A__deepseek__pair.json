@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__G5c_vs_A",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__G5c_vs_A.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 7.1,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側眼眉、嘴形與鼻影連續可辨，膚色均勻；左側臉部白色斑駁與抖色遮蓋細節。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側眼眉、嘴形與鼻影連續可辨，膚色均勻；左側臉部白色斑駁與抖色遮蓋細節。"
+  }
+}

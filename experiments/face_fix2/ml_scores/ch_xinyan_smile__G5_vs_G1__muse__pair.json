@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__G5_vs_G1",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__G5_vs_G1.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 5.5,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左側眼眉睫毛與嘴線連續可辨、膚色均勻無抖色斑駁，右側臉部像素化明顯且細節較糊。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左側眼眉睫毛與嘴線連續可辨、膚色均勻無抖色斑駁，右側臉部像素化明顯且細節較糊。"
+  }
+}

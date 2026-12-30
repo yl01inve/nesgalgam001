@@ -1,0 +1,64 @@
+{
+  "model": "deepseek",
+  "kind": "rank",
+  "key": "ch_xiaozhu_smile__strip_line",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/strips/ch_xiaozhu_smile__strip_line.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 23.1,
+    "text": "{\"ranking\":[\"G5c\",\"G5p\",\"As\",\"G5\",\"A\"],\"worst\":\"A\",\"defects\":{\"A\":{\"eyes_broken\":false,\"mouth_unclear\":true,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"大量白色抖色與斑塊遮住嘴鼻，臉部最不清楚。\"},\"As\":{\"eyes_broken\":false,\"mouth_unclear\":true,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"抖色較少但嘴鼻仍被白點糊住，膚色斑駁。\"},\"G5\":{\"eyes_broken\":false,\"mouth_unclear\":true,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":false,\"comment\":\"大塊白斑與高對比造成嘴鼻模糊，膚色斑駁。\"},\"G5p\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"五官較清楚，但臉頰仍有白斑與抖色。\"},\"G5c\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"五官最大最清楚，但臉部仍有明顯抖色斑塊。\"}}}",
+    "attempt": 1
+  },
+  "parsed": {
+    "ranking": [
+      "G5c",
+      "G5p",
+      "As",
+      "G5",
+      "A"
+    ],
+    "worst": "A",
+    "defects": {
+      "A": {
+        "eyes_broken": false,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "大量白色抖色與斑塊遮住嘴鼻，臉部最不清楚。"
+      },
+      "As": {
+        "eyes_broken": false,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "抖色較少但嘴鼻仍被白點糊住，膚色斑駁。"
+      },
+      "G5": {
+        "eyes_broken": false,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "大塊白斑與高對比造成嘴鼻模糊，膚色斑駁。"
+      },
+      "G5p": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "五官較清楚，但臉頰仍有白斑與抖色。"
+      },
+      "G5c": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "五官最大最清楚，但臉部仍有明顯抖色斑塊。"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__G5_vs_G1",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__G5_vs_G1.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 2.3,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左側眼眉連續、嘴形清晰、鼻影膚色均勻無斑駁，右側則有明顯色塊、抖色雜點蓋臉導致五官糊化。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左側眼眉連續、嘴形清晰、鼻影膚色均勻無斑駁，右側則有明顯色塊、抖色雜點蓋臉導致五官糊化。"
+  }
+}

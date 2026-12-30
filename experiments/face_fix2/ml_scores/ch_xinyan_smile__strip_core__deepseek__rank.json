@@ -1,0 +1,64 @@
+{
+  "model": "deepseek",
+  "kind": "rank",
+  "key": "ch_xinyan_smile__strip_core",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/strips/ch_xinyan_smile__strip_core.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 29.8,
+    "text": "{\n  \"ranking\": [\"G1\", \"G3\", \"G2\", \"A\", \"G4\"],\n  \"worst\": \"G4\",\n  \"defects\": {\n    \"A\": {\n      \"eyes_broken\": false,\n      \"mouth_unclear\": false,\n      \"nose_mushy\": true,\n      \"skin_blotchy\": false,\n      \"dither_noise_on_face\": false,\n      \"comment\": \"整體平滑但細節偏淡，鼻影模糊，嘴形勉強可辨。\"\n    },\n    \"G1\": {\n      \"eyes_broken\": false,\n      \"mouth_unclear\": false,\n      \"nose_mushy\": false,\n      \"skin_blotchy\": false,\n      \"dither_noise_on_face\": false,\n      \"comment\": \"五官大而連續，嘴鼻清楚，膚色乾淨無雜點。\"\n    },\n    \"G2\": {\n      \"eyes_broken\": false,\n      \"mouth_unclear\": false,\n      \"nose_mushy\": false,\n      \"skin_blotchy\": true,\n      \"dither_noise_on_face\": false,\n      \"comment\": \"眼睛與眼鏡很清楚，但嘴鼻偏小，臉頰有少量色塊雜點。\"\n    },\n    \"G3\": {\n      \"eyes_broken\": false,\n      \"mouth_unclear\": false,\n      \"nose_mushy\": false,\n      \"skin_blotchy\": false,\n      \"dither_noise_on_face\": false,\n      \"comment\": \"五官平衡清楚，無明顯斑駁或抖色。\"\n    },\n    \"G4\": {\n      \"eyes_broken\": false,\n      \"mouth_unclear\": false,\n      \"nose_mushy\": false,\n      \"skin_blotchy\": true,\n      \"dither_noise_on_face\": true,\n      \"comment\": \"臉部佈滿抖色雜點，膚色斑駁，五官被雜點干擾。\"\n    }\n  }\n}",
+    "attempt": 1
+  },
+  "parsed": {
+    "ranking": [
+      "G1",
+      "G3",
+      "G2",
+      "A",
+      "G4"
+    ],
+    "worst": "G4",
+    "defects": {
+      "A": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": true,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "整體平滑但細節偏淡，鼻影模糊，嘴形勉強可辨。"
+      },
+      "G1": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "五官大而連續，嘴鼻清楚，膚色乾淨無雜點。"
+      },
+      "G2": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "眼睛與眼鏡很清楚，但嘴鼻偏小，臉頰有少量色塊雜點。"
+      },
+      "G3": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "五官平衡清楚，無明顯斑駁或抖色。"
+      },
+      "G4": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "臉部佈滿抖色雜點，膚色斑駁，五官被雜點干擾。"
+      }
+    }
+  }
+}

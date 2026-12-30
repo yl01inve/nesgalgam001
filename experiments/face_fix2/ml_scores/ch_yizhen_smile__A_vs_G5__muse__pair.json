@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__A_vs_G5",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_yizhen_smile__A_vs_G5.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 45.3,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側眼眉與嘴形較連續可辨、鼻影清晰分明，膚色均勻且無明顯抖色雜點蓋臉，整體比左側清晰。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側眼眉與嘴形較連續可辨、鼻影清晰分明，膚色均勻且無明顯抖色雜點蓋臉，整體比左側清晰。"
+  }
+}

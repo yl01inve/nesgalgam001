@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__G5_vs_G5p",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_yizhen_smile__G5_vs_G5p.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 6.0,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左臉膚色均勻無白塊斑駁、眼眉嘴形線條連續可辨，右臉頰與下顎有多處白塊雜點蓋臉遮擋細節。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左臉膚色均勻無白塊斑駁、眼眉嘴形線條連續可辨，右臉頰與下顎有多處白塊雜點蓋臉遮擋細節。"
+  }
+}

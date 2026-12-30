@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__A_vs_As",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_yizhen_smile__A_vs_As.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 25.7,
+    "text": "{\"clearer\":\"RIGHT\",\"reason\":\"右側膚色較平滑、抖色雜點較少，眼嘴輪廓較連續可辨。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側膚色較平滑、抖色雜點較少，眼嘴輪廓較連續可辨。"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "model": "deepseek",
+  "kind": "rank",
+  "key": "ch_yizhen_smile__strip_line",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/strips/ch_yizhen_smile__strip_line.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 26.2,
+    "text": "{\"ranking\":[\"G5c\",\"G5p\",\"G5\",\"A\",\"As\"],\"worst\":\"As\",\"defects\":{\"A\":{\"eyes_broken\":true,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"眼睛呈塊狀且眉毛消失，但嘴形與鼻影仍可辨，膚色平順。\"},\"As\":{\"eyes_broken\":true,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"臉部有白色區塊與黃色雜點，嘴形尚可但受干擾，眉毛不明顯。\"},\"G5\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"五官連續可辨，嘴形清楚，鼻影可見，膚色乾淨。\"},\"G5p\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"五官連續，嘴形清楚，鼻影可見，膚色乾淨無雜點。\"},\"G5c\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"臉部放大後五官仍連續可辨，嘴形清楚，鼻影可見，膚色乾淨，僅嘴下偶有輕微雜色。\"}}}",
+    "attempt": 1
+  },
+  "parsed": {
+    "ranking": [
+      "G5c",
+      "G5p",
+      "G5",
+      "A",
+      "As"
+    ],
+    "worst": "As",
+    "defects": {
+      "A": {
+        "eyes_broken": true,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "眼睛呈塊狀且眉毛消失，但嘴形與鼻影仍可辨，膚色平順。"
+      },
+      "As": {
+        "eyes_broken": true,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "臉部有白色區塊與黃色雜點，嘴形尚可但受干擾，眉毛不明顯。"
+      },
+      "G5": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "五官連續可辨，嘴形清楚，鼻影可見，膚色乾淨。"
+      },
+      "G5p": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "五官連續，嘴形清楚，鼻影可見，膚色乾淨無雜點。"
+      },
+      "G5c": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "臉部放大後五官仍連續可辨，嘴形清楚，鼻影可見，膚色乾淨，僅嘴下偶有輕微雜色。"
+      }
+    }
+  }
+}

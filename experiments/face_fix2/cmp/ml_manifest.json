@@ -1,0 +1,606 @@
+{
+  "pairs": {
+    "ch_xiaozhu_smile__A_vs_G1": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__A_vs_G1.png",
+      "left": "G1",
+      "right": "A",
+      "pair": [
+        "A",
+        "G1"
+      ],
+      "image": "ch_xiaozhu_smile"
+    },
+    "ch_xiaozhu_smile__A_vs_G2": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__A_vs_G2.png",
+      "left": "A",
+      "right": "G2",
+      "pair": [
+        "A",
+        "G2"
+      ],
+      "image": "ch_xiaozhu_smile"
+    },
+    "ch_xiaozhu_smile__G1_vs_G3": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__G1_vs_G3.png",
+      "left": "G3",
+      "right": "G1",
+      "pair": [
+        "G1",
+        "G3"
+      ],
+      "image": "ch_xiaozhu_smile"
+    },
+    "ch_xiaozhu_smile__G1_vs_G4": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__G1_vs_G4.png",
+      "left": "G1",
+      "right": "G4",
+      "pair": [
+        "G1",
+        "G4"
+      ],
+      "image": "ch_xiaozhu_smile"
+    },
+    "ch_xiaozhu_smile__A_vs_G5": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__A_vs_G5.png",
+      "left": "G5",
+      "right": "A",
+      "pair": [
+        "A",
+        "G5"
+      ],
+      "image": "ch_xiaozhu_smile"
+    },
+    "ch_xiaozhu_smile__G5_vs_G5p": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__G5_vs_G5p.png",
+      "left": "G5",
+      "right": "G5p",
+      "pair": [
+        "G5",
+        "G5p"
+      ],
+      "image": "ch_xiaozhu_smile"
+    },
+    "ch_xiaozhu_smile__A_vs_As": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__A_vs_As.png",
+      "left": "As",
+      "right": "A",
+      "pair": [
+        "A",
+        "As"
+      ],
+      "image": "ch_xiaozhu_smile"
+    },
+    "ch_xiaozhu_smile__G5_vs_G1": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__G5_vs_G1.png",
+      "left": "G5",
+      "right": "G1",
+      "pair": [
+        "G5",
+        "G1"
+      ],
+      "image": "ch_xiaozhu_smile"
+    },
+    "ch_xiaozhu_smile__G5p_vs_A": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__G5p_vs_A.png",
+      "left": "A",
+      "right": "G5p",
+      "pair": [
+        "G5p",
+        "A"
+      ],
+      "image": "ch_xiaozhu_smile"
+    },
+    "ch_xiaozhu_smile__As_vs_G5p": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__As_vs_G5p.png",
+      "left": "G5p",
+      "right": "As",
+      "pair": [
+        "As",
+        "G5p"
+      ],
+      "image": "ch_xiaozhu_smile"
+    },
+    "ch_xiaozhu_smile__G5c_vs_A": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__G5c_vs_A.png",
+      "left": "G5c",
+      "right": "A",
+      "pair": [
+        "G5c",
+        "A"
+      ],
+      "image": "ch_xiaozhu_smile"
+    },
+    "ch_xiaozhu_smile__G5c_vs_G1": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__G5c_vs_G1.png",
+      "left": "G1",
+      "right": "G5c",
+      "pair": [
+        "G5c",
+        "G1"
+      ],
+      "image": "ch_xiaozhu_smile"
+    },
+    "ch_xiaozhu_smile__G5c_vs_G5p": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__G5c_vs_G5p.png",
+      "left": "G5p",
+      "right": "G5c",
+      "pair": [
+        "G5c",
+        "G5p"
+      ],
+      "image": "ch_xiaozhu_smile"
+    },
+    "ch_xinyan_smile__A_vs_G1": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__A_vs_G1.png",
+      "left": "G1",
+      "right": "A",
+      "pair": [
+        "A",
+        "G1"
+      ],
+      "image": "ch_xinyan_smile"
+    },
+    "ch_xinyan_smile__A_vs_G2": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__A_vs_G2.png",
+      "left": "A",
+      "right": "G2",
+      "pair": [
+        "A",
+        "G2"
+      ],
+      "image": "ch_xinyan_smile"
+    },
+    "ch_xinyan_smile__G1_vs_G3": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__G1_vs_G3.png",
+      "left": "G1",
+      "right": "G3",
+      "pair": [
+        "G1",
+        "G3"
+      ],
+      "image": "ch_xinyan_smile"
+    },
+    "ch_xinyan_smile__G1_vs_G4": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__G1_vs_G4.png",
+      "left": "G4",
+      "right": "G1",
+      "pair": [
+        "G1",
+        "G4"
+      ],
+      "image": "ch_xinyan_smile"
+    },
+    "ch_xinyan_smile__A_vs_G5": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__A_vs_G5.png",
+      "left": "A",
+      "right": "G5",
+      "pair": [
+        "A",
+        "G5"
+      ],
+      "image": "ch_xinyan_smile"
+    },
+    "ch_xinyan_smile__G5_vs_G5p": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__G5_vs_G5p.png",
+      "left": "G5p",
+      "right": "G5",
+      "pair": [
+        "G5",
+        "G5p"
+      ],
+      "image": "ch_xinyan_smile"
+    },
+    "ch_xinyan_smile__A_vs_As": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__A_vs_As.png",
+      "left": "A",
+      "right": "As",
+      "pair": [
+        "A",
+        "As"
+      ],
+      "image": "ch_xinyan_smile"
+    },
+    "ch_xinyan_smile__G5_vs_G1": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__G5_vs_G1.png",
+      "left": "G5",
+      "right": "G1",
+      "pair": [
+        "G5",
+        "G1"
+      ],
+      "image": "ch_xinyan_smile"
+    },
+    "ch_xinyan_smile__G5p_vs_A": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__G5p_vs_A.png",
+      "left": "A",
+      "right": "G5p",
+      "pair": [
+        "G5p",
+        "A"
+      ],
+      "image": "ch_xinyan_smile"
+    },
+    "ch_xinyan_smile__As_vs_G5p": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__As_vs_G5p.png",
+      "left": "As",
+      "right": "G5p",
+      "pair": [
+        "As",
+        "G5p"
+      ],
+      "image": "ch_xinyan_smile"
+    },
+    "ch_xinyan_smile__G5c_vs_A": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__G5c_vs_A.png",
+      "left": "A",
+      "right": "G5c",
+      "pair": [
+        "G5c",
+        "A"
+      ],
+      "image": "ch_xinyan_smile"
+    },
+    "ch_xinyan_smile__G5c_vs_G1": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__G5c_vs_G1.png",
+      "left": "G5c",
+      "right": "G1",
+      "pair": [
+        "G5c",
+        "G1"
+      ],
+      "image": "ch_xinyan_smile"
+    },
+    "ch_xinyan_smile__G5c_vs_G5p": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__G5c_vs_G5p.png",
+      "left": "G5p",
+      "right": "G5c",
+      "pair": [
+        "G5c",
+        "G5p"
+      ],
+      "image": "ch_xinyan_smile"
+    },
+    "ch_zhihan_smile__A_vs_G1": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__A_vs_G1.png",
+      "left": "G1",
+      "right": "A",
+      "pair": [
+        "A",
+        "G1"
+      ],
+      "image": "ch_zhihan_smile"
+    },
+    "ch_zhihan_smile__A_vs_G2": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__A_vs_G2.png",
+      "left": "A",
+      "right": "G2",
+      "pair": [
+        "A",
+        "G2"
+      ],
+      "image": "ch_zhihan_smile"
+    },
+    "ch_zhihan_smile__G1_vs_G3": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__G1_vs_G3.png",
+      "left": "G3",
+      "right": "G1",
+      "pair": [
+        "G1",
+        "G3"
+      ],
+      "image": "ch_zhihan_smile"
+    },
+    "ch_zhihan_smile__G1_vs_G4": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__G1_vs_G4.png",
+      "left": "G4",
+      "right": "G1",
+      "pair": [
+        "G1",
+        "G4"
+      ],
+      "image": "ch_zhihan_smile"
+    },
+    "ch_zhihan_smile__A_vs_G5": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__A_vs_G5.png",
+      "left": "G5",
+      "right": "A",
+      "pair": [
+        "A",
+        "G5"
+      ],
+      "image": "ch_zhihan_smile"
+    },
+    "ch_zhihan_smile__G5_vs_G5p": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__G5_vs_G5p.png",
+      "left": "G5p",
+      "right": "G5",
+      "pair": [
+        "G5",
+        "G5p"
+      ],
+      "image": "ch_zhihan_smile"
+    },
+    "ch_zhihan_smile__A_vs_As": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__A_vs_As.png",
+      "left": "As",
+      "right": "A",
+      "pair": [
+        "A",
+        "As"
+      ],
+      "image": "ch_zhihan_smile"
+    },
+    "ch_zhihan_smile__G5_vs_G1": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__G5_vs_G1.png",
+      "left": "G5",
+      "right": "G1",
+      "pair": [
+        "G5",
+        "G1"
+      ],
+      "image": "ch_zhihan_smile"
+    },
+    "ch_zhihan_smile__G5p_vs_A": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__G5p_vs_A.png",
+      "left": "G5p",
+      "right": "A",
+      "pair": [
+        "G5p",
+        "A"
+      ],
+      "image": "ch_zhihan_smile"
+    },
+    "ch_zhihan_smile__As_vs_G5p": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__As_vs_G5p.png",
+      "left": "As",
+      "right": "G5p",
+      "pair": [
+        "As",
+        "G5p"
+      ],
+      "image": "ch_zhihan_smile"
+    },
+    "ch_zhihan_smile__G5c_vs_A": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__G5c_vs_A.png",
+      "left": "G5c",
+      "right": "A",
+      "pair": [
+        "G5c",
+        "A"
+      ],
+      "image": "ch_zhihan_smile"
+    },
+    "ch_zhihan_smile__G5c_vs_G1": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__G5c_vs_G1.png",
+      "left": "G1",
+      "right": "G5c",
+      "pair": [
+        "G5c",
+        "G1"
+      ],
+      "image": "ch_zhihan_smile"
+    },
+    "ch_zhihan_smile__G5c_vs_G5p": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__G5c_vs_G5p.png",
+      "left": "G5p",
+      "right": "G5c",
+      "pair": [
+        "G5c",
+        "G5p"
+      ],
+      "image": "ch_zhihan_smile"
+    },
+    "ch_yizhen_smile__A_vs_G1": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_yizhen_smile__A_vs_G1.png",
+      "left": "A",
+      "right": "G1",
+      "pair": [
+        "A",
+        "G1"
+      ],
+      "image": "ch_yizhen_smile"
+    },
+    "ch_yizhen_smile__A_vs_G2": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_yizhen_smile__A_vs_G2.png",
+      "left": "G2",
+      "right": "A",
+      "pair": [
+        "A",
+        "G2"
+      ],
+      "image": "ch_yizhen_smile"
+    },
+    "ch_yizhen_smile__G1_vs_G3": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_yizhen_smile__G1_vs_G3.png",
+      "left": "G3",
+      "right": "G1",
+      "pair": [
+        "G1",
+        "G3"
+      ],
+      "image": "ch_yizhen_smile"
+    },
+    "ch_yizhen_smile__G1_vs_G4": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_yizhen_smile__G1_vs_G4.png",
+      "left": "G1",
+      "right": "G4",
+      "pair": [
+        "G1",
+        "G4"
+      ],
+      "image": "ch_yizhen_smile"
+    },
+    "ch_yizhen_smile__A_vs_G5": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_yizhen_smile__A_vs_G5.png",
+      "left": "G5",
+      "right": "A",
+      "pair": [
+        "A",
+        "G5"
+      ],
+      "image": "ch_yizhen_smile"
+    },
+    "ch_yizhen_smile__G5_vs_G5p": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_yizhen_smile__G5_vs_G5p.png",
+      "left": "G5p",
+      "right": "G5",
+      "pair": [
+        "G5",
+        "G5p"
+      ],
+      "image": "ch_yizhen_smile"
+    },
+    "ch_yizhen_smile__A_vs_As": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_yizhen_smile__A_vs_As.png",
+      "left": "A",
+      "right": "As",
+      "pair": [
+        "A",
+        "As"
+      ],
+      "image": "ch_yizhen_smile"
+    },
+    "ch_yizhen_smile__G5_vs_G1": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_yizhen_smile__G5_vs_G1.png",
+      "left": "G1",
+      "right": "G5",
+      "pair": [
+        "G5",
+        "G1"
+      ],
+      "image": "ch_yizhen_smile"
+    },
+    "ch_yizhen_smile__G5p_vs_A": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_yizhen_smile__G5p_vs_A.png",
+      "left": "G5p",
+      "right": "A",
+      "pair": [
+        "G5p",
+        "A"
+      ],
+      "image": "ch_yizhen_smile"
+    },
+    "ch_yizhen_smile__As_vs_G5p": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_yizhen_smile__As_vs_G5p.png",
+      "left": "G5p",
+      "right": "As",
+      "pair": [
+        "As",
+        "G5p"
+      ],
+      "image": "ch_yizhen_smile"
+    },
+    "ch_yizhen_smile__G5c_vs_A": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_yizhen_smile__G5c_vs_A.png",
+      "left": "A",
+      "right": "G5c",
+      "pair": [
+        "G5c",
+        "A"
+      ],
+      "image": "ch_yizhen_smile"
+    },
+    "ch_yizhen_smile__G5c_vs_G1": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_yizhen_smile__G5c_vs_G1.png",
+      "left": "G1",
+      "right": "G5c",
+      "pair": [
+        "G5c",
+        "G1"
+      ],
+      "image": "ch_yizhen_smile"
+    },
+    "ch_yizhen_smile__G5c_vs_G5p": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_yizhen_smile__G5c_vs_G5p.png",
+      "left": "G5p",
+      "right": "G5c",
+      "pair": [
+        "G5c",
+        "G5p"
+      ],
+      "image": "ch_yizhen_smile"
+    }
+  },
+  "rankstrips": {
+    "ch_xiaozhu_smile__strip_core": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/strips/ch_xiaozhu_smile__strip_core.png",
+      "groups": [
+        "A",
+        "G1",
+        "G2",
+        "G3",
+        "G4"
+      ]
+    },
+    "ch_xiaozhu_smile__strip_line": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/strips/ch_xiaozhu_smile__strip_line.png",
+      "groups": [
+        "A",
+        "As",
+        "G5",
+        "G5p",
+        "G5c"
+      ]
+    },
+    "ch_xinyan_smile__strip_core": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/strips/ch_xinyan_smile__strip_core.png",
+      "groups": [
+        "A",
+        "G1",
+        "G2",
+        "G3",
+        "G4"
+      ]
+    },
+    "ch_xinyan_smile__strip_line": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/strips/ch_xinyan_smile__strip_line.png",
+      "groups": [
+        "A",
+        "As",
+        "G5",
+        "G5p",
+        "G5c"
+      ]
+    },
+    "ch_zhihan_smile__strip_core": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/strips/ch_zhihan_smile__strip_core.png",
+      "groups": [
+        "A",
+        "G1",
+        "G2",
+        "G3",
+        "G4"
+      ]
+    },
+    "ch_zhihan_smile__strip_line": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/strips/ch_zhihan_smile__strip_line.png",
+      "groups": [
+        "A",
+        "As",
+        "G5",
+        "G5p",
+        "G5c"
+      ]
+    },
+    "ch_yizhen_smile__strip_core": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/strips/ch_yizhen_smile__strip_core.png",
+      "groups": [
+        "A",
+        "G1",
+        "G2",
+        "G3",
+        "G4"
+      ]
+    },
+    "ch_yizhen_smile__strip_line": {
+      "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/strips/ch_yizhen_smile__strip_line.png",
+      "groups": [
+        "A",
+        "As",
+        "G5",
+        "G5p",
+        "G5c"
+      ]
+    }
+  }
+}

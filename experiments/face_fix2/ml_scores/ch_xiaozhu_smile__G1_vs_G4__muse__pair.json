@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__G1_vs_G4",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__G1_vs_G4.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 3.3,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側眼眉連續、嘴形清晰、鼻影乾淨且膚色平整，左側全臉佈滿抖色雜點與斑駁導致五官較糊。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側眼眉連續、嘴形清晰、鼻影乾淨且膚色平整，左側全臉佈滿抖色雜點與斑駁導致五官較糊。"
+  }
+}

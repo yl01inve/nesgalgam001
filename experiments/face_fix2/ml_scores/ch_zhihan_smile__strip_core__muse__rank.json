@@ -1,0 +1,64 @@
+{
+  "model": "muse",
+  "kind": "rank",
+  "key": "ch_zhihan_smile__strip_core",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/strips/ch_zhihan_smile__strip_core.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 36.7,
+    "text": "{\"ranking\":[\"G3\",\"G1\",\"G4\",\"A\",\"G2\"],\"worst\":\"G2\",\"defects\":{\"A\":{\"eyes_broken\":true,\"mouth_unclear\":true,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":false,\"comment\":\"腮紅頸部為大塊平色斑駁缺塊，眉毛被白塊切斷，鼻點糊掉，下唇被粉色塊覆蓋\"},\"G1\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"放大後眼眉連續、嘴形鼻影清晰，膚色均勻，僅腮紅邊緣輕微鋸齒\"},\"G2\":{\"eyes_broken\":true,\"mouth_unclear\":true,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":false,\"comment\":\"腮紅階梯狀大色塊貼近下眼瞼，鼻影呈L形方塊，嘴下被實色粉塊遮蓋，左眼外角缺口\"},\"G3\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"臉部最乾淨，眼眉連續可辨，嘴鼻清晰，膚色白淨無斑駁無抖色\"},\"G4\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"全臉覆蓋細黑抖色雜點致膚色斑駁，但眼眉嘴輪廓仍連續可辨\"}}}",
+    "attempt": 1
+  },
+  "parsed": {
+    "ranking": [
+      "G3",
+      "G1",
+      "G4",
+      "A",
+      "G2"
+    ],
+    "worst": "G2",
+    "defects": {
+      "A": {
+        "eyes_broken": true,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "腮紅頸部為大塊平色斑駁缺塊，眉毛被白塊切斷，鼻點糊掉，下唇被粉色塊覆蓋"
+      },
+      "G1": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "放大後眼眉連續、嘴形鼻影清晰，膚色均勻，僅腮紅邊緣輕微鋸齒"
+      },
+      "G2": {
+        "eyes_broken": true,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "腮紅階梯狀大色塊貼近下眼瞼，鼻影呈L形方塊，嘴下被實色粉塊遮蓋，左眼外角缺口"
+      },
+      "G3": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "臉部最乾淨，眼眉連續可辨，嘴鼻清晰，膚色白淨無斑駁無抖色"
+      },
+      "G4": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "全臉覆蓋細黑抖色雜點致膚色斑駁，但眼眉嘴輪廓仍連續可辨"
+      }
+    }
+  }
+}

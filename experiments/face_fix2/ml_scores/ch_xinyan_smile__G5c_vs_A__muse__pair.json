@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__G5c_vs_A",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__G5c_vs_A.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 11.6,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左側眼眉輪廓連續清晰、膚色均勻無斑駁抖色雜點且口鼻可辨，右側眼部大塊糊黑、膚色分塊斑駁且邊緣鋸齒更重。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左側眼眉輪廓連續清晰、膚色均勻無斑駁抖色雜點且口鼻可辨，右側眼部大塊糊黑、膚色分塊斑駁且邊緣鋸齒更重。"
+  }
+}

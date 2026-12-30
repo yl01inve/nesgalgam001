@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__G5p_vs_A",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__G5p_vs_A.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 17.7,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左側眼內高光與瞳孔對比強、嘴線黑且連續、鼻影清晰，右側嘴線淡糊、眼部對比弱，整體可辨識度左側較高。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左側眼內高光與瞳孔對比強、嘴線黑且連續、鼻影清晰，右側嘴線淡糊、眼部對比弱，整體可辨識度左側較高。"
+  }
+}

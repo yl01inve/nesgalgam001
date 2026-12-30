@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__G5_vs_G5p",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__G5_vs_G5p.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 23.3,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左側膚色均勻、眼眉與嘴形連續可辨，右側臉頰與鼻部被大塊粉色屬性塊斑駁遮蓋且輪廓較糊。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左側膚色均勻、眼眉與嘴形連續可辨，右側臉頰與鼻部被大塊粉色屬性塊斑駁遮蓋且輪廓較糊。"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__G5_vs_G5p",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__G5_vs_G5p.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 5.5,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側臉部膚色均勻無白塊斑駁、眼眉嘴線連續清晰，左側有明顯抖色白斑與色塊覆蓋臉部而較糊。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側臉部膚色均勻無白塊斑駁、眼眉嘴線連續清晰，左側有明顯抖色白斑與色塊覆蓋臉部而較糊。"
+  }
+}

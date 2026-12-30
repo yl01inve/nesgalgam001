@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__G1_vs_G4",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__G1_vs_G4.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 21.2,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左側臉部膚色平整無抖色雜點、眼眉嘴形連續清晰，右側臉頰下巴佈滿褐色抖色斑點造成斑駁遮蓋。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左側臉部膚色平整無抖色雜點、眼眉嘴形連續清晰，右側臉頰下巴佈滿褐色抖色斑點造成斑駁遮蓋。"
+  }
+}

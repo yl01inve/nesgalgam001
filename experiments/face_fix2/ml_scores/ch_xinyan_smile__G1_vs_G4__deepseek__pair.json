@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__G1_vs_G4",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__G1_vs_G4.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 22.3,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左圖膚色為平塗無明顯抖色雜點，眼眉線條與嘴形輪廓連續清楚，鼻影也較乾淨；右圖佈滿網點抖色，臉部細節被雜點干擾。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左圖膚色為平塗無明顯抖色雜點，眼眉線條與嘴形輪廓連續清楚，鼻影也較乾淨；右圖佈滿網點抖色，臉部細節被雜點干擾。"
+  }
+}

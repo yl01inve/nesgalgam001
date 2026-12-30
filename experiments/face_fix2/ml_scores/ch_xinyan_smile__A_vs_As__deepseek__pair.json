@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__A_vs_As",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__A_vs_As.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 1.3,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左臉膚色較均勻且眼眉、嘴形與鼻影較連續清楚，右臉有明顯抖色雜點造成斑駁干擾。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左臉膚色較均勻且眼眉、嘴形與鼻影較連續清楚，右臉有明顯抖色雜點造成斑駁干擾。"
+  }
+}

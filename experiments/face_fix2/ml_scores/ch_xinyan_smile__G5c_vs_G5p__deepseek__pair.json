@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__G5c_vs_G5p",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__G5c_vs_G5p.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 19.4,
+    "text": "{\"clearer\":\"RIGHT\",\"reason\":\"右側臉部線條連續、嘴形與鼻影可辨，膚色較乾淨且較少抖色雜點蓋臉。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側臉部線條連續、嘴形與鼻影可辨，膚色較乾淨且較少抖色雜點蓋臉。"
+  }
+}

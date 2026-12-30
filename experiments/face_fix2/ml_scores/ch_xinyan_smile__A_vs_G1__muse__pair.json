@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xinyan_smile__A_vs_G1",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xinyan_smile__A_vs_G1.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 1.3,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左側眼眉睫毛連續可辨、嘴形完整清晰、鼻影乾淨且膚色均勻無抖色雜點，右側臉部縮小導致五官模糊對比較低。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左側眼眉睫毛連續可辨、嘴形完整清晰、鼻影乾淨且膚色均勻無抖色雜點，右側臉部縮小導致五官模糊對比較低。"
+  }
+}

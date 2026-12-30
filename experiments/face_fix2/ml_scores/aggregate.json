@@ -1,0 +1,2702 @@
+{
+  "rankstrips": {
+    "ch_xiaozhu_smile__strip_core__deepseek": {
+      "model": "deepseek",
+      "image": "ch_xiaozhu_smile__strip_core",
+      "parsed": {
+        "ranking": [
+          "G3",
+          "G1",
+          "G2",
+          "G4",
+          "A"
+        ],
+        "worst": "A",
+        "defects": {
+          "A": {
+            "eyes_broken": true,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "大塊色塊切碎五官，嘴與鼻影幾乎不可辨。"
+          },
+          "G1": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "細點雜訊覆蓋膚色，但眼眉嘴仍清楚可辨。"
+          },
+          "G2": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "五官輪廓粗大尚可辨，但膚色大塊斑駁、鼻影糊掉。"
+          },
+          "G3": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "五官連續、嘴鼻可辨，膚色平滑無明顯雜點。"
+          },
+          "G4": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "密集彩色抖色覆蓋全臉，五官可辨但膚色嚴重斑駁。"
+          }
+        }
+      },
+      "ok": true,
+      "elapsed": 22.6
+    },
+    "ch_xiaozhu_smile__strip_core__muse": {
+      "model": "muse",
+      "image": "ch_xiaozhu_smile__strip_core",
+      "parsed": {
+        "ranking": [
+          "G1",
+          "G3",
+          "G4",
+          "G2",
+          "A"
+        ],
+        "worst": "A",
+        "defects": {
+          "A": {
+            "eyes_broken": false,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "大塊白方塊覆蓋額頭鼻樑與下巴，膚色被切成斑駁色塊且嘴內帶黃灰雜色，眼口雖可辨但最糊"
+          },
+          "G1": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": true,
+            "comment": "臉部放大最清晰，眼睫眉毛與嘴唇線條連續完整，僅兩頰鼻側有輕微點狀抖色"
+          },
+          "G2": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "額頭與鼻中被大面積白方塊遮蓋，膚色斑駁且鼻影模糊，但眼眉與嘴形仍連續"
+          },
+          "G3": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": true,
+            "comment": "整體乾淨白皙，眼眉口清晰，僅兩頰有淡粉色輕微抖色，鼻影稍淡但可辨"
+          },
+          "G4": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": false,
+            "dither_noise_on_face": true,
+            "comment": "全臉覆蓋濃密棕色有序抖色點，眼口清晰但鼻影與膚色被雜點蓋住而糊掉"
+          }
+        }
+      },
+      "ok": true,
+      "elapsed": 48.5
+    },
+    "ch_xiaozhu_smile__strip_line__deepseek": {
+      "model": "deepseek",
+      "image": "ch_xiaozhu_smile__strip_line",
+      "parsed": {
+        "ranking": [
+          "G5c",
+          "G5p",
+          "As",
+          "G5",
+          "A"
+        ],
+        "worst": "A",
+        "defects": {
+          "A": {
+            "eyes_broken": false,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "大量白色抖色與斑塊遮住嘴鼻，臉部最不清楚。"
+          },
+          "As": {
+            "eyes_broken": false,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "抖色較少但嘴鼻仍被白點糊住，膚色斑駁。"
+          },
+          "G5": {
+            "eyes_broken": false,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "大塊白斑與高對比造成嘴鼻模糊，膚色斑駁。"
+          },
+          "G5p": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "五官較清楚，但臉頰仍有白斑與抖色。"
+          },
+          "G5c": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "五官最大最清楚，但臉部仍有明顯抖色斑塊。"
+          }
+        }
+      },
+      "ok": true,
+      "elapsed": 23.1
+    },
+    "ch_xiaozhu_smile__strip_line__muse": {
+      "model": "muse",
+      "image": "ch_xiaozhu_smile__strip_line",
+      "parsed": {
+        "ranking": [
+          "As",
+          "G5p",
+          "G5c",
+          "G5",
+          "A"
+        ],
+        "worst": "A",
+        "defects": {
+          "A": {
+            "eyes_broken": true,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "白塊與藍黃雜色大面積蓋臉，眼嘴鼻皆糊最嚴重。"
+          },
+          "As": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "眼眉嘴線連續清晰，膚色均勻僅零星白點。"
+          },
+          "G5": {
+            "eyes_broken": true,
+            "mouth_unclear": true,
+            "nose_mushy": false,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "灰階抖色滲入臉側，下顎白塊致膚色斑駁嘴形泛黃。"
+          },
+          "G5p": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "整體乾淨眼嘴可辨，僅額頭下顎有輕微白塊斑駁。"
+          },
+          "G5c": {
+            "eyes_broken": true,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "放大下眉眼被白像素切斷鼻影縮成單點，但中央膚色相對平整。"
+          }
+        }
+      },
+      "ok": true,
+      "elapsed": 35.5
+    },
+    "ch_xinyan_smile__strip_core__deepseek": {
+      "model": "deepseek",
+      "image": "ch_xinyan_smile__strip_core",
+      "parsed": {
+        "ranking": [
+          "G1",
+          "G3",
+          "G2",
+          "A",
+          "G4"
+        ],
+        "worst": "G4",
+        "defects": {
+          "A": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "整體平滑但細節偏淡，鼻影模糊，嘴形勉強可辨。"
+          },
+          "G1": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "五官大而連續，嘴鼻清楚，膚色乾淨無雜點。"
+          },
+          "G2": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "眼睛與眼鏡很清楚，但嘴鼻偏小，臉頰有少量色塊雜點。"
+          },
+          "G3": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "五官平衡清楚，無明顯斑駁或抖色。"
+          },
+          "G4": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "臉部佈滿抖色雜點，膚色斑駁，五官被雜點干擾。"
+          }
+        }
+      },
+      "ok": true,
+      "elapsed": 29.8
+    },
+    "ch_xinyan_smile__strip_core__muse": {
+      "model": "muse",
+      "image": "ch_xinyan_smile__strip_core",
+      "parsed": {
+        "ranking": [
+          "G1",
+          "G3",
+          "A",
+          "G2",
+          "G4"
+        ],
+        "worst": "G4",
+        "defects": {
+          "A": {
+            "eyes_broken": false,
+            "mouth_unclear": true,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "尺寸雖小但眼眉鏡框連續，膚色均勻無抖色，僅嘴線淡灰較細但仍可辨為微笑。"
+          },
+          "G1": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "放大後眼睫毛、嘴形與鼻影皆連續清晰，膚色平整無斑駁無抖色。"
+          },
+          "G2": {
+            "eyes_broken": true,
+            "mouth_unclear": true,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "眼白上緣有大塊白色裁切導致眼眉斷線，嘴中段轉灰斷開，清晰度不如G1/G3。"
+          },
+          "G3": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "臉部乾淨無抖色，眼鏡與笑嘴完整連續，鼻影較淡但未糊掉。"
+          },
+          "G4": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "全臉頰下巴布滿褐色抖色雜點，膚色斑駁嚴重，雜點直接蓋住臉部平坦區。"
+          }
+        }
+      },
+      "ok": true,
+      "elapsed": 23.3
+    },
+    "ch_xinyan_smile__strip_line__deepseek": {
+      "model": "deepseek",
+      "image": "ch_xinyan_smile__strip_line",
+      "parsed": {
+        "ranking": [
+          "G5",
+          "A",
+          "G5p",
+          "As",
+          "G5c"
+        ],
+        "worst": "G5c",
+        "defects": {
+          "A": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "眼與嘴形可辨，鼻影偏淡，膚色均勻。"
+          },
+          "As": {
+            "eyes_broken": false,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "大量抖色白點干擾，嘴形與鼻影不清楚。"
+          },
+          "G5": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "眼眉、嘴形、鼻影清楚，膚色平滑。"
+          },
+          "G5p": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": true,
+            "comment": "五官可辨，但臉上有輕微抖色點。"
+          },
+          "G5c": {
+            "eyes_broken": false,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "抖色雜點嚴重，嘴鼻幾乎被蓋住，清晰度最差。"
+          }
+        }
+      },
+      "ok": true,
+      "elapsed": 26.8
+    },
+    "ch_xinyan_smile__strip_line__muse": {
+      "model": "muse",
+      "image": "ch_xinyan_smile__strip_line",
+      "parsed": {
+        "ranking": [
+          "A",
+          "As",
+          "G5",
+          "G5p",
+          "G5c"
+        ],
+        "worst": "G5c",
+        "defects": {
+          "A": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": true,
+            "comment": "整體最乾淨五官連續，僅額頭髮際有少量抖色雜點"
+          },
+          "As": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "清晰度佳但雙頰腮紅呈方塊狀斑駁"
+          },
+          "G5": {
+            "eyes_broken": true,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "眼鏡與眼線鋸齒斷裂、鼻影糊成粗黑豎線"
+          },
+          "G5p": {
+            "eyes_broken": true,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "同G5的鋸齒與糊鼻，額外增加腮紅方塊斑駁"
+          },
+          "G5c": {
+            "eyes_broken": true,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "大幅放大導致眼嘴鼻皆像素化破碎、膚色方塊斑駁最嚴重"
+          }
+        }
+      },
+      "ok": true,
+      "elapsed": 15.2
+    },
+    "ch_zhihan_smile__strip_core__deepseek": {
+      "model": "deepseek",
+      "image": "ch_zhihan_smile__strip_core",
+      "parsed": {
+        "ranking": [
+          "G3",
+          "G1",
+          "G2",
+          "A",
+          "G4"
+        ],
+        "worst": "G4",
+        "defects": {
+          "A": {
+            "eyes_broken": true,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "塊狀明顯，無眉，嘴鼻不清，膚色大塊斑駁。"
+          },
+          "G1": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "五官大而清晰，無明顯缺陷。"
+          },
+          "G2": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "五官清晰，但臉頰色塊較明顯。"
+          },
+          "G3": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "五官清晰自然，膚色乾淨。"
+          },
+          "G4": {
+            "eyes_broken": true,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "整臉佈滿抖色雜點，膚色斑駁，嘴鼻不清。"
+          }
+        }
+      },
+      "ok": true,
+      "elapsed": 27.7
+    },
+    "ch_zhihan_smile__strip_core__muse": {
+      "model": "muse",
+      "image": "ch_zhihan_smile__strip_core",
+      "parsed": {
+        "ranking": [
+          "G3",
+          "G1",
+          "G4",
+          "A",
+          "G2"
+        ],
+        "worst": "G2",
+        "defects": {
+          "A": {
+            "eyes_broken": true,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "腮紅頸部為大塊平色斑駁缺塊，眉毛被白塊切斷，鼻點糊掉，下唇被粉色塊覆蓋"
+          },
+          "G1": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "放大後眼眉連續、嘴形鼻影清晰，膚色均勻，僅腮紅邊緣輕微鋸齒"
+          },
+          "G2": {
+            "eyes_broken": true,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "腮紅階梯狀大色塊貼近下眼瞼，鼻影呈L形方塊，嘴下被實色粉塊遮蓋，左眼外角缺口"
+          },
+          "G3": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "臉部最乾淨，眼眉連續可辨，嘴鼻清晰，膚色白淨無斑駁無抖色"
+          },
+          "G4": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "全臉覆蓋細黑抖色雜點致膚色斑駁，但眼眉嘴輪廓仍連續可辨"
+          }
+        }
+      },
+      "ok": true,
+      "elapsed": 36.7
+    },
+    "ch_zhihan_smile__strip_line__deepseek": {
+      "model": "deepseek",
+      "image": "ch_zhihan_smile__strip_line",
+      "parsed": {
+        "ranking": [
+          "G5p",
+          "G5c",
+          "G5",
+          "A",
+          "As"
+        ],
+        "worst": "As",
+        "defects": {
+          "A": {
+            "eyes_broken": true,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "眼可辨但眉缺失，嘴形極淡，鼻影糊，膚色白塊斑駁，無明顯抖色"
+          },
+          "As": {
+            "eyes_broken": true,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "抖色雜點佈滿臉部，嘴鼻模糊，膚色斑駁"
+          },
+          "G5": {
+            "eyes_broken": true,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "眼可辨但眉缺，嘴形小且不清，鼻影塊狀，膚色白塊斑駁，無明顯抖色"
+          },
+          "G5p": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "眉眼嘴較可辨，鼻影尚可，但膚色斑駁且臉上有抖色雜點"
+          },
+          "G5c": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "五官大而可辨，但塊狀嚴重且抖色雜點/膚色斑駁"
+          }
+        }
+      },
+      "ok": true,
+      "elapsed": 36.5
+    },
+    "ch_zhihan_smile__strip_line__muse": {
+      "model": "muse",
+      "image": "ch_zhihan_smile__strip_line",
+      "parsed": {
+        "ranking": [
+          "G5c",
+          "As",
+          "G5p",
+          "A",
+          "G5"
+        ],
+        "worst": "G5",
+        "defects": {
+          "A": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "大塊白底矩形漏失導致膚色斑駁但眼與嘴線條仍可辨識"
+          },
+          "As": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "膚色基本均勻粉色僅眼周有白塊，眼嘴清晰度高"
+          },
+          "G5": {
+            "eyes_broken": true,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "右眼糊成黑塊、嘴形重影且白粉交錯最嚴重"
+          },
+          "G5p": {
+            "eyes_broken": true,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "臉面多為實色粉膚但眉眼頂部被切且嘴下有重影塊"
+          },
+          "G5c": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "近景裁切下眼眉嘴形完整、膚色平整無雜點最清晰"
+          }
+        }
+      },
+      "ok": true,
+      "elapsed": 29.5
+    },
+    "ch_yizhen_smile__strip_core__deepseek": {
+      "model": "deepseek",
+      "image": "ch_yizhen_smile__strip_core",
+      "parsed": {
+        "ranking": [
+          "G1",
+          "G2",
+          "A",
+          "G3",
+          "G4"
+        ],
+        "worst": "G4",
+        "defects": {
+          "A": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "五官清晰可辨，膚色平坦無雜點，但下半臉被白底裁切。"
+          },
+          "G1": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "眼眉嘴鼻連續清晰，膚色均勻，無抖色雜點。"
+          },
+          "G2": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "與 G1 相近，五官清晰，無明顯雜點。"
+          },
+          "G3": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "五官可辨，膚色平坦，但下半臉被白底裁切，細節略少。"
+          },
+          "G4": {
+            "eyes_broken": true,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "全臉佈滿抖色雜點，膚色斑駁，五官被雜訊干擾。"
+          }
+        }
+      },
+      "ok": true,
+      "elapsed": 24.4
+    },
+    "ch_yizhen_smile__strip_core__muse": {
+      "model": "muse",
+      "image": "ch_yizhen_smile__strip_core",
+      "parsed": {
+        "ranking": [
+          "G1",
+          "G2",
+          "G3",
+          "A",
+          "G4"
+        ],
+        "worst": "G4",
+        "defects": {
+          "A": {
+            "eyes_broken": true,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "無抖色但眼線上緣有缺口且輪廓鋸齒，嘴形可辨但眼部連續性受損。"
+          },
+          "G1": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "眼瞼眼珠輪廓最連續完整，膚色平坦均勻無斑駁，嘴鼻皆清晰。"
+          },
+          "G2": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "眼睛嘴形皆清晰連續，膚色均勻僅下唇陰影略淡，整體清晰度次高。"
+          },
+          "G3": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "小圖中眼嘴尚可辨識但眼部細節與線條比G1/G2糊，膚色無抖色。"
+          },
+          "G4": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "全臉頰與鼻周佈滿棕色抖色雜點，膚色斑駁鼻影糊掉最嚴重。"
+          }
+        }
+      },
+      "ok": true,
+      "elapsed": 19.3
+    },
+    "ch_yizhen_smile__strip_line__deepseek": {
+      "model": "deepseek",
+      "image": "ch_yizhen_smile__strip_line",
+      "parsed": {
+        "ranking": [
+          "G5c",
+          "G5p",
+          "G5",
+          "A",
+          "As"
+        ],
+        "worst": "As",
+        "defects": {
+          "A": {
+            "eyes_broken": true,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "眼睛呈塊狀且眉毛消失，但嘴形與鼻影仍可辨，膚色平順。"
+          },
+          "As": {
+            "eyes_broken": true,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": true,
+            "dither_noise_on_face": true,
+            "comment": "臉部有白色區塊與黃色雜點，嘴形尚可但受干擾，眉毛不明顯。"
+          },
+          "G5": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "五官連續可辨，嘴形清楚，鼻影可見，膚色乾淨。"
+          },
+          "G5p": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "五官連續，嘴形清楚，鼻影可見，膚色乾淨無雜點。"
+          },
+          "G5c": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "臉部放大後五官仍連續可辨，嘴形清楚，鼻影可見，膚色乾淨，僅嘴下偶有輕微雜色。"
+          }
+        }
+      },
+      "ok": true,
+      "elapsed": 26.2
+    },
+    "ch_yizhen_smile__strip_line__muse": {
+      "model": "muse",
+      "image": "ch_yizhen_smile__strip_line",
+      "parsed": {
+        "ranking": [
+          "G5",
+          "G5p",
+          "G5c",
+          "A",
+          "As"
+        ],
+        "worst": "As",
+        "defects": {
+          "A": {
+            "eyes_broken": true,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "眉毛被額頭白塊截斷，鼻影淡至消失，臉頰下顎多處實色白塊導致膚色斑駁"
+          },
+          "As": {
+            "eyes_broken": true,
+            "mouth_unclear": true,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "白塊最大且侵入眼周與嘴角，眉眼不連續、嘴下顎發黃糊化遮蓋最嚴重"
+          },
+          "G5": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": false,
+            "dither_noise_on_face": false,
+            "comment": "五官線條連續清晰，膚色均勻無白塊雜點，為五者中最乾淨"
+          },
+          "G5p": {
+            "eyes_broken": false,
+            "mouth_unclear": false,
+            "nose_mushy": false,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "整體清晰眼嘴可辨，僅髮緣與臉頰邊緣有小白塊輕微斑駁"
+          },
+          "G5c": {
+            "eyes_broken": true,
+            "mouth_unclear": false,
+            "nose_mushy": true,
+            "skin_blotchy": true,
+            "dither_noise_on_face": false,
+            "comment": "放大導致眼部塊化暈黃、鼻影拉長糊掉，邊緣殘留白塊影響清晰度"
+          }
+        }
+      },
+      "ok": true,
+      "elapsed": 29.8
+    }
+  },
+  "pairs": {
+    "ch_xiaozhu_smile__A_vs_G1__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xiaozhu_smile__A_vs_G1",
+      "left": "G1",
+      "right": "A",
+      "pair": [
+        "A",
+        "G1"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右圖眼/眉/嘴輪廓清晰且無抖色雜點蓋臉，整體五官較易辨識。"
+      },
+      "ok": true,
+      "elapsed": 35.4
+    },
+    "ch_xiaozhu_smile__A_vs_G1__muse": {
+      "model": "muse",
+      "key": "ch_xiaozhu_smile__A_vs_G1",
+      "left": "G1",
+      "right": "A",
+      "pair": [
+        "A",
+        "G1"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側眼眉嘴形鼻影皆連續可辨且膚色雖有抖色但無遮擋，右側則被大塊白斑與粗馬賽克切斷五官、嘴鼻難辨。"
+      },
+      "ok": true,
+      "elapsed": 7.6
+    },
+    "ch_xiaozhu_smile__A_vs_G2__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xiaozhu_smile__A_vs_G2",
+      "left": "A",
+      "right": "G2",
+      "pair": [
+        "A",
+        "G2"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉與嘴形較連續可辨，鼻影較清楚且臉部抖色雜點較少。"
+      },
+      "ok": true,
+      "elapsed": 0.1
+    },
+    "ch_xiaozhu_smile__A_vs_G2__muse": {
+      "model": "muse",
+      "key": "ch_xiaozhu_smile__A_vs_G2",
+      "left": "A",
+      "right": "G2",
+      "pair": [
+        "A",
+        "G2"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側臉部在相同顯示尺寸下眼眉更連續、眼珠與嘴形放大後更易辨識，膚色均勻且無抖色雜點蓋臉，整體比左側更清楚。"
+      },
+      "ok": true,
+      "elapsed": 0.1
+    },
+    "ch_xiaozhu_smile__G1_vs_G3__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xiaozhu_smile__G1_vs_G3",
+      "left": "G3",
+      "right": "G1",
+      "pair": [
+        "G1",
+        "G3"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左臉眼眉與嘴形較連續可辨，膚色較均勻且鼻影未被大量抖色雜點遮蓋。"
+      },
+      "ok": true,
+      "elapsed": 0.1
+    },
+    "ch_xiaozhu_smile__G1_vs_G3__muse": {
+      "model": "muse",
+      "key": "ch_xiaozhu_smile__G1_vs_G3",
+      "left": "G3",
+      "right": "G1",
+      "pair": [
+        "G1",
+        "G3"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉與睫毛線條更連續，眼珠與嘴形更大可辨，鼻影與膚色抖色雜點對臉部的遮蓋較少。"
+      },
+      "ok": true,
+      "elapsed": 2.1
+    },
+    "ch_xiaozhu_smile__G1_vs_G4__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xiaozhu_smile__G1_vs_G4",
+      "left": "G4",
+      "right": "G1",
+      "pair": [
+        "G1",
+        "G4"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右圖膚色乾淨、眼眉與嘴形連續清楚，左圖抖色雜點較多且膚色斑駁。"
+      },
+      "ok": true,
+      "elapsed": 3.6
+    },
+    "ch_xiaozhu_smile__G1_vs_G4__muse": {
+      "model": "muse",
+      "key": "ch_xiaozhu_smile__G1_vs_G4",
+      "left": "G4",
+      "right": "G1",
+      "pair": [
+        "G1",
+        "G4"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉連續、嘴形清晰、鼻影乾淨且膚色平整，左側全臉佈滿抖色雜點與斑駁導致五官較糊。"
+      },
+      "ok": true,
+      "elapsed": 3.3
+    },
+    "ch_xiaozhu_smile__A_vs_G5__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xiaozhu_smile__A_vs_G5",
+      "left": "A",
+      "right": "G5",
+      "pair": [
+        "A",
+        "G5"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左臉膚色較平順少斑駁，眼眉與嘴形連續可辨，右臉眼周與臉頰出現明顯抖色雜點。"
+      },
+      "ok": true,
+      "elapsed": 1.2
+    },
+    "ch_xiaozhu_smile__A_vs_G5__muse": {
+      "model": "muse",
+      "key": "ch_xiaozhu_smile__A_vs_G5",
+      "left": "A",
+      "right": "G5",
+      "pair": [
+        "A",
+        "G5"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側嘴形與下唇清晰可辨、鼻部無大塊白斑遮蓋，眼眉連續性整體優於左側。"
+      },
+      "ok": true,
+      "elapsed": 9.2
+    },
+    "ch_xiaozhu_smile__G5_vs_G5p__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xiaozhu_smile__G5_vs_G5p",
+      "left": "G5",
+      "right": "G5p",
+      "pair": [
+        "G5",
+        "G5p"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右臉膚色較均勻、眼眉與嘴形連續可辨，左臉則有明顯白色斑駁與抖色雜點蓋臉。"
+      },
+      "ok": true,
+      "elapsed": 2.2
+    },
+    "ch_xiaozhu_smile__G5_vs_G5p__muse": {
+      "model": "muse",
+      "key": "ch_xiaozhu_smile__G5_vs_G5p",
+      "left": "G5",
+      "right": "G5p",
+      "pair": [
+        "G5",
+        "G5p"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側臉部膚色均勻無白塊斑駁、眼眉嘴線連續清晰，左側有明顯抖色白斑與色塊覆蓋臉部而較糊。"
+      },
+      "ok": true,
+      "elapsed": 5.5
+    },
+    "ch_xiaozhu_smile__A_vs_As__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xiaozhu_smile__A_vs_As",
+      "left": "As",
+      "right": "A",
+      "pair": [
+        "A",
+        "As"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左臉的眼球虹膜/瞳孔與眉眼線條連續可辨、嘴形清晰，右臉眼睛成黑塊且嘴形淡薄、色塊過大。"
+      },
+      "ok": true,
+      "elapsed": 1.8
+    },
+    "ch_xiaozhu_smile__A_vs_As__muse": {
+      "model": "muse",
+      "key": "ch_xiaozhu_smile__A_vs_As",
+      "left": "As",
+      "right": "A",
+      "pair": [
+        "A",
+        "As"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側眼眉與眼球輪廓連續可辨、嘴鼻細節清晰且膚色均勻，右側額頭與下巴被大塊白色雜點覆蓋導致五官解析度下降。"
+      },
+      "ok": true,
+      "elapsed": 27.0
+    },
+    "ch_xiaozhu_smile__G5_vs_G1__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xiaozhu_smile__G5_vs_G1",
+      "left": "G1",
+      "right": "G5",
+      "pair": [
+        "G5",
+        "G1"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側臉部沒有抖色雜點遮蓋，眼眉與嘴形輪廓較乾淨可辨。"
+      },
+      "ok": true,
+      "elapsed": 5.4
+    },
+    "ch_xiaozhu_smile__G5_vs_G1__muse": {
+      "model": "muse",
+      "key": "ch_xiaozhu_smile__G5_vs_G1",
+      "left": "G1",
+      "right": "G5",
+      "pair": [
+        "G5",
+        "G1"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側眼眉與嘴形連續可辨、膚色過渡自然，右側則被大塊白斑與抖色雜點切割遮蓋導致五官模糊。"
+      },
+      "ok": true,
+      "elapsed": 13.1
+    },
+    "ch_xiaozhu_smile__G5p_vs_A__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xiaozhu_smile__G5p_vs_A",
+      "left": "A",
+      "right": "G5p",
+      "pair": [
+        "G5p",
+        "A"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右臉眼眉與嘴形輪廓連續可辨、鼻影較清楚，左臉膚色白斑與雜點較蓋臉。"
+      },
+      "ok": true,
+      "elapsed": 14.5
+    },
+    "ch_xiaozhu_smile__G5p_vs_A__muse": {
+      "model": "muse",
+      "key": "ch_xiaozhu_smile__G5p_vs_A",
+      "left": "A",
+      "right": "G5p",
+      "pair": [
+        "G5p",
+        "A"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉連續、嘴形可辨且膚色均勻無抖色雜點，左側被大塊白斑與馬賽克覆蓋導致五官模糊。"
+      },
+      "ok": true,
+      "elapsed": 4.2
+    },
+    "ch_xiaozhu_smile__As_vs_G5p__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xiaozhu_smile__As_vs_G5p",
+      "left": "G5p",
+      "right": "As",
+      "pair": [
+        "As",
+        "G5p"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左臉膚色與眼眉嘴形較連續且少雜點，右臉抖色白點使膚色斑駁、遮蓋細節。"
+      },
+      "ok": true,
+      "elapsed": 12.0
+    },
+    "ch_xiaozhu_smile__As_vs_G5p__muse": {
+      "model": "muse",
+      "key": "ch_xiaozhu_smile__As_vs_G5p",
+      "left": "G5p",
+      "right": "As",
+      "pair": [
+        "As",
+        "G5p"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側眼眉嘴線連續完整、膚色均勻，右側嘴形斷裂模糊且臉部有明顯抖色雜點斑駁。"
+      },
+      "ok": true,
+      "elapsed": 18.6
+    },
+    "ch_xiaozhu_smile__G5c_vs_A__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xiaozhu_smile__G5c_vs_A",
+      "left": "A",
+      "right": "G5c",
+      "pair": [
+        "G5c",
+        "A"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉、嘴形與鼻影連續可辨，膚色均勻；左側臉部白色斑駁與抖色遮蓋細節。"
+      },
+      "ok": true,
+      "elapsed": 7.1
+    },
+    "ch_xiaozhu_smile__G5c_vs_A__muse": {
+      "model": "muse",
+      "key": "ch_xiaozhu_smile__G5c_vs_A",
+      "left": "A",
+      "right": "G5c",
+      "pair": [
+        "G5c",
+        "A"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉與嘴形線條連續清晰、膚色均勻無白塊斑駁及抖色雜點遮蓋，整體比左側更清楚可辨。"
+      },
+      "ok": true,
+      "elapsed": 20.9
+    },
+    "ch_xiaozhu_smile__G5c_vs_G1__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xiaozhu_smile__G5c_vs_G1",
+      "left": "G5c",
+      "right": "G1",
+      "pair": [
+        "G5c",
+        "G1"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左臉膚色為乾淨的平塗色塊、眼眉與嘴形線條連續可辨，右臉則被大量抖色雜點覆蓋、鼻影與臉頰顯得斑駁模糊。"
+      },
+      "ok": true,
+      "elapsed": 3.8
+    },
+    "ch_xiaozhu_smile__G5c_vs_G1__muse": {
+      "model": "muse",
+      "key": "ch_xiaozhu_smile__G5c_vs_G1",
+      "left": "G5c",
+      "right": "G1",
+      "pair": [
+        "G5c",
+        "G1"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左臉膚色平整無雜點抖色、眼眉嘴線條連續清晰，右臉被大量抖色斑點覆蓋且鼻影糊化。"
+      },
+      "ok": true,
+      "elapsed": 15.0
+    },
+    "ch_xiaozhu_smile__G5c_vs_G5p__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xiaozhu_smile__G5c_vs_G5p",
+      "left": "G5c",
+      "right": "G5p",
+      "pair": [
+        "G5c",
+        "G5p"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉與嘴形較連續可辨，鼻影較明確，雖有少量雜點但整體臉部五官較清楚。"
+      },
+      "ok": true,
+      "elapsed": 42.9
+    },
+    "ch_xiaozhu_smile__G5c_vs_G5p__muse": {
+      "model": "muse",
+      "key": "ch_xiaozhu_smile__G5c_vs_G5p",
+      "left": "G5c",
+      "right": "G5p",
+      "pair": [
+        "G5c",
+        "G5p"
+      ],
+      "image": "ch_xiaozhu_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "同等顯示尺寸下LEFT臉部佔比更大，眼眉連續完整、嘴形與鼻影可辨且膚色無斑駁抖色雜點，整體辨識度明顯優於RIGHT。"
+      },
+      "ok": true,
+      "elapsed": 16.4
+    },
+    "ch_xinyan_smile__A_vs_G1__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xinyan_smile__A_vs_G1",
+      "left": "G1",
+      "right": "A",
+      "pair": [
+        "A",
+        "G1"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右邊眼眉、鼻影與嘴形較連續可辨，左邊眉毛被粗框遮蔽且鼻影較糊。"
+      },
+      "ok": true,
+      "elapsed": 2.4
+    },
+    "ch_xinyan_smile__A_vs_G1__muse": {
+      "model": "muse",
+      "key": "ch_xinyan_smile__A_vs_G1",
+      "left": "G1",
+      "right": "A",
+      "pair": [
+        "A",
+        "G1"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側眼眉睫毛連續可辨、嘴形完整清晰、鼻影乾淨且膚色均勻無抖色雜點，右側臉部縮小導致五官模糊對比較低。"
+      },
+      "ok": true,
+      "elapsed": 1.3
+    },
+    "ch_xinyan_smile__A_vs_G2__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xinyan_smile__A_vs_G2",
+      "left": "G2",
+      "right": "A",
+      "pair": [
+        "A",
+        "G2"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右圖膚色較均勻、無明顯抖色雜點蓋臉，眼、嘴、鼻仍可辨識。"
+      },
+      "ok": true,
+      "elapsed": 7.4
+    },
+    "ch_xinyan_smile__A_vs_G2__muse": {
+      "model": "muse",
+      "key": "ch_xinyan_smile__A_vs_G2",
+      "left": "G2",
+      "right": "A",
+      "pair": [
+        "A",
+        "G2"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側臉部放大比例較大，眼眉睫毛與嘴形線條連續可辨且膚色均勻無抖色斑駁雜點覆蓋。"
+      },
+      "ok": true,
+      "elapsed": 33.0
+    },
+    "ch_xinyan_smile__G1_vs_G3__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xinyan_smile__G1_vs_G3",
+      "left": "G1",
+      "right": "G3",
+      "pair": [
+        "G1",
+        "G3"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側眼、嘴與鼻影線條連續可辨，膚色較少斑駁且無明顯抖色雜點蓋臉。"
+      },
+      "ok": true,
+      "elapsed": 37.1
+    },
+    "ch_xinyan_smile__G1_vs_G3__muse": {
+      "model": "muse",
+      "key": "ch_xinyan_smile__G1_vs_G3",
+      "left": "G1",
+      "right": "G3",
+      "pair": [
+        "G1",
+        "G3"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側臉部佔比更大致使眼睫、瞳孔高光與嘴形更連續可辨且膚色均勻無斑駁抖色，右側臉部縮小導致五官細節較小難辨。"
+      },
+      "ok": true,
+      "elapsed": 16.4
+    },
+    "ch_xinyan_smile__G1_vs_G4__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xinyan_smile__G1_vs_G4",
+      "left": "G1",
+      "right": "G4",
+      "pair": [
+        "G1",
+        "G4"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左圖膚色為平塗無明顯抖色雜點，眼眉線條與嘴形輪廓連續清楚，鼻影也較乾淨；右圖佈滿網點抖色，臉部細節被雜點干擾。"
+      },
+      "ok": true,
+      "elapsed": 22.3
+    },
+    "ch_xinyan_smile__G1_vs_G4__muse": {
+      "model": "muse",
+      "key": "ch_xinyan_smile__G1_vs_G4",
+      "left": "G1",
+      "right": "G4",
+      "pair": [
+        "G1",
+        "G4"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側臉部膚色平整無抖色雜點、眼眉嘴形連續清晰，右側臉頰下巴佈滿褐色抖色斑點造成斑駁遮蓋。"
+      },
+      "ok": true,
+      "elapsed": 21.2
+    },
+    "ch_xinyan_smile__A_vs_G5__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xinyan_smile__A_vs_G5",
+      "left": "G5",
+      "right": "A",
+      "pair": [
+        "A",
+        "G5"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側五官線條較連續、嘴形可辨且鼻影清楚，膚色均勻無抖色雜點蓋臉。"
+      },
+      "ok": true,
+      "elapsed": 32.4
+    },
+    "ch_xinyan_smile__A_vs_G5__muse": {
+      "model": "muse",
+      "key": "ch_xinyan_smile__A_vs_G5",
+      "left": "G5",
+      "right": "A",
+      "pair": [
+        "A",
+        "G5"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側眼瞳、眉眼輪廓與嘴線清晰連續可辨，右側眼線淡化、嘴形對比不足且面部細節被模糊抹平。"
+      },
+      "ok": true,
+      "elapsed": 23.1
+    },
+    "ch_xinyan_smile__G5_vs_G5p__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xinyan_smile__G5_vs_G5p",
+      "left": "G5",
+      "right": "G5p",
+      "pair": [
+        "G5",
+        "G5p"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左臉膚色較均勻、眼睛與眼鏡線條連續且鼻嘴清晰，右臉膚色斑駁且抖色色塊較遮臉。"
+      },
+      "ok": true,
+      "elapsed": 16.7
+    },
+    "ch_xinyan_smile__G5_vs_G5p__muse": {
+      "model": "muse",
+      "key": "ch_xinyan_smile__G5_vs_G5p",
+      "left": "G5",
+      "right": "G5p",
+      "pair": [
+        "G5",
+        "G5p"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側臉部膚色均勻無斑駁、眼眉嘴形清晰可辨，右側臉頰與頸部有明顯粉色斑駁色塊與抖色雜點覆蓋臉部。"
+      },
+      "ok": true,
+      "elapsed": 7.8
+    },
+    "ch_xinyan_smile__A_vs_As__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xinyan_smile__A_vs_As",
+      "left": "A",
+      "right": "As",
+      "pair": [
+        "A",
+        "As"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左臉膚色較均勻且眼眉、嘴形與鼻影較連續清楚，右臉有明顯抖色雜點造成斑駁干擾。"
+      },
+      "ok": true,
+      "elapsed": 1.3
+    },
+    "ch_xinyan_smile__A_vs_As__muse": {
+      "model": "muse",
+      "key": "ch_xinyan_smile__A_vs_As",
+      "left": "A",
+      "right": "As",
+      "pair": [
+        "A",
+        "As"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側膚色均勻無斑駁、眼眉鼻嘴線條連續可辨，右側膚色有明顯色塊斑駁與抖色雜點蓋臉。"
+      },
+      "ok": true,
+      "elapsed": 14.3
+    },
+    "ch_xinyan_smile__G5_vs_G1__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xinyan_smile__G5_vs_G1",
+      "left": "G1",
+      "right": "G5",
+      "pair": [
+        "G5",
+        "G1"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左邊臉部較大且眼、嘴、鼻線條連續平滑，膚色均勻無明顯抖色雜點。"
+      },
+      "ok": true,
+      "elapsed": 32.9
+    },
+    "ch_xinyan_smile__G5_vs_G1__muse": {
+      "model": "muse",
+      "key": "ch_xinyan_smile__G5_vs_G1",
+      "left": "G1",
+      "right": "G5",
+      "pair": [
+        "G5",
+        "G1"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側眼眉睫毛與嘴線連續可辨、膚色均勻無抖色斑駁，右側臉部像素化明顯且細節較糊。"
+      },
+      "ok": true,
+      "elapsed": 5.5
+    },
+    "ch_xinyan_smile__G5p_vs_A__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xinyan_smile__G5p_vs_A",
+      "left": "G5p",
+      "right": "A",
+      "pair": [
+        "G5p",
+        "A"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左邊的眼睛/眉毛/嘴形與眼鏡線條連續可辨、膚色平整，右邊眼睛泛白、五官與嘴形明顯模糊。"
+      },
+      "ok": true,
+      "elapsed": 1.4
+    },
+    "ch_xinyan_smile__G5p_vs_A__muse": {
+      "model": "muse",
+      "key": "ch_xinyan_smile__G5p_vs_A",
+      "left": "G5p",
+      "right": "A",
+      "pair": [
+        "G5p",
+        "A"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側眼內高光與瞳孔對比強、嘴線黑且連續、鼻影清晰，右側嘴線淡糊、眼部對比弱，整體可辨識度左側較高。"
+      },
+      "ok": true,
+      "elapsed": 17.7
+    },
+    "ch_xinyan_smile__As_vs_G5p__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xinyan_smile__As_vs_G5p",
+      "left": "As",
+      "right": "G5p",
+      "pair": [
+        "As",
+        "G5p"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右邊膚色較均勻、眼眉與嘴形較連續清楚，左邊臉部有明顯抖色雜點與斑駁。"
+      },
+      "ok": true,
+      "elapsed": 5.1
+    },
+    "ch_xinyan_smile__As_vs_G5p__muse": {
+      "model": "muse",
+      "key": "ch_xinyan_smile__As_vs_G5p",
+      "left": "As",
+      "right": "G5p",
+      "pair": [
+        "As",
+        "G5p"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側嘴形與鼻影對比清晰可辨、膚色平整無抖色雜點覆蓋，眼鏡與輪廓線條連續度亦優於左側淡糊。"
+      },
+      "ok": true,
+      "elapsed": 44.1
+    },
+    "ch_xinyan_smile__G5c_vs_A__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xinyan_smile__G5c_vs_A",
+      "left": "A",
+      "right": "G5c",
+      "pair": [
+        "G5c",
+        "A"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側五官線條較粗且連續，眼、嘴與鼻影都可辨，雖有膚色色塊但未遮蔽臉部特徵。"
+      },
+      "ok": true,
+      "elapsed": 28.4
+    },
+    "ch_xinyan_smile__G5c_vs_A__muse": {
+      "model": "muse",
+      "key": "ch_xinyan_smile__G5c_vs_A",
+      "left": "A",
+      "right": "G5c",
+      "pair": [
+        "G5c",
+        "A"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側眼眉輪廓連續清晰、膚色均勻無斑駁抖色雜點且口鼻可辨，右側眼部大塊糊黑、膚色分塊斑駁且邊緣鋸齒更重。"
+      },
+      "ok": true,
+      "elapsed": 11.6
+    },
+    "ch_xinyan_smile__G5c_vs_G1__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xinyan_smile__G5c_vs_G1",
+      "left": "G5c",
+      "right": "G1",
+      "pair": [
+        "G5c",
+        "G1"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右臉膚色較均勻、眼鏡與嘴形輪廓較平滑，且沒有明顯抖色雜點蓋臉。"
+      },
+      "ok": true,
+      "elapsed": 12.1
+    },
+    "ch_xinyan_smile__G5c_vs_G1__muse": {
+      "model": "muse",
+      "key": "ch_xinyan_smile__G5c_vs_G1",
+      "left": "G5c",
+      "right": "G1",
+      "pair": [
+        "G5c",
+        "G1"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側膚色均勻平滑無斑駁抖色，眼眉嘴鼻線條連續清晰，左側色塊破碎且雜點明顯。"
+      },
+      "ok": true,
+      "elapsed": 22.7
+    },
+    "ch_xinyan_smile__G5c_vs_G5p__deepseek": {
+      "model": "deepseek",
+      "key": "ch_xinyan_smile__G5c_vs_G5p",
+      "left": "G5c",
+      "right": "G5p",
+      "pair": [
+        "G5c",
+        "G5p"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側臉部線條連續、嘴形與鼻影可辨，膚色較乾淨且較少抖色雜點蓋臉。"
+      },
+      "ok": true,
+      "elapsed": 19.4
+    },
+    "ch_xinyan_smile__G5c_vs_G5p__muse": {
+      "model": "muse",
+      "key": "ch_xinyan_smile__G5c_vs_G5p",
+      "left": "G5c",
+      "right": "G5p",
+      "pair": [
+        "G5c",
+        "G5p"
+      ],
+      "image": "ch_xinyan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側臉部眼眉嘴形線條較連續平滑、膚色平整且無明顯斑駁抖色雜點覆蓋臉部，清晰度優於左側放大後的鋸齒與色塊感。"
+      },
+      "ok": true,
+      "elapsed": 13.0
+    },
+    "ch_zhihan_smile__A_vs_G1__deepseek": {
+      "model": "deepseek",
+      "key": "ch_zhihan_smile__A_vs_G1",
+      "left": "A",
+      "right": "G1",
+      "pair": [
+        "A",
+        "G1"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右邊臉部眼眉與嘴形較連續可辨，鼻影清楚且膚色較不斑駁。"
+      },
+      "ok": true,
+      "elapsed": 2.3
+    },
+    "ch_zhihan_smile__A_vs_G1__muse": {
+      "model": "muse",
+      "key": "ch_zhihan_smile__A_vs_G1",
+      "left": "A",
+      "right": "G1",
+      "pair": [
+        "A",
+        "G1"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉完整連續、嘴形清晰且膚色平順無抖色雜點，左側則有大塊色塊斑駁並遮蓋口鼻。"
+      },
+      "ok": true,
+      "elapsed": 3.9
+    },
+    "ch_zhihan_smile__A_vs_G2__deepseek": {
+      "model": "deepseek",
+      "key": "ch_zhihan_smile__A_vs_G2",
+      "left": "A",
+      "right": "G2",
+      "pair": [
+        "A",
+        "G2"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右圖的眼眉與嘴形更大且線條連續可辨，鼻影清楚，膚色色塊較實且無明顯抖色雜點蓋臉。"
+      },
+      "ok": true,
+      "elapsed": 18.4
+    },
+    "ch_zhihan_smile__A_vs_G2__muse": {
+      "model": "muse",
+      "key": "ch_zhihan_smile__A_vs_G2",
+      "left": "A",
+      "right": "G2",
+      "pair": [
+        "A",
+        "G2"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉與瞳孔連續可辨、嘴形完整清晰，鼻影未被色塊遮蓋且無抖色雜點蓋臉，整體比左側清楚。"
+      },
+      "ok": true,
+      "elapsed": 42.3
+    },
+    "ch_zhihan_smile__G1_vs_G3__deepseek": {
+      "model": "deepseek",
+      "key": "ch_zhihan_smile__G1_vs_G3",
+      "left": "G3",
+      "right": "G1",
+      "pair": [
+        "G1",
+        "G3"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右邊眼眉與嘴形較連續可辨，鼻點清楚且臉部無明顯抖色雜點，左邊膚色較斑駁。"
+      },
+      "ok": true,
+      "elapsed": 38.5
+    },
+    "ch_zhihan_smile__G1_vs_G3__muse": {
+      "model": "muse",
+      "key": "ch_zhihan_smile__G1_vs_G3",
+      "left": "G3",
+      "right": "G1",
+      "pair": [
+        "G1",
+        "G3"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側眼眉線條連續完整、嘴形鼻影清晰可辨且膚色乾淨無抖色雜點，右側雖放大但眉眼被裁切截斷且輪廓像素塊感更重。"
+      },
+      "ok": true,
+      "elapsed": 34.1
+    },
+    "ch_zhihan_smile__G1_vs_G4__deepseek": {
+      "model": "deepseek",
+      "key": "ch_zhihan_smile__G1_vs_G4",
+      "left": "G4",
+      "right": "G1",
+      "pair": [
+        "G1",
+        "G4"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右圖臉部膚色平滑無抖色雜點，相對左圖的棋盤格網點遮蓋，五官邊緣更乾淨可辨。"
+      },
+      "ok": true,
+      "elapsed": 0.3
+    },
+    "ch_zhihan_smile__G1_vs_G4__muse": {
+      "model": "muse",
+      "key": "ch_zhihan_smile__G1_vs_G4",
+      "left": "G4",
+      "right": "G1",
+      "pair": [
+        "G1",
+        "G4"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉線條連續、嘴形與鼻影清晰且膚色平整，左側有明顯抖色雜點與斑駁使五官模糊。"
+      },
+      "ok": true,
+      "elapsed": 25.3
+    },
+    "ch_zhihan_smile__A_vs_G5__deepseek": {
+      "model": "deepseek",
+      "key": "ch_zhihan_smile__A_vs_G5",
+      "left": "G5",
+      "right": "A",
+      "pair": [
+        "A",
+        "G5"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左圖眼眉、嘴形與鼻影輪廓較連續明確，右圖五官邊緣偏糊。"
+      },
+      "ok": true,
+      "elapsed": 14.7
+    },
+    "ch_zhihan_smile__A_vs_G5__muse": {
+      "model": "muse",
+      "key": "ch_zhihan_smile__A_vs_G5",
+      "left": "G5",
+      "right": "A",
+      "pair": [
+        "A",
+        "G5"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側眼/眉線條連續、嘴形與鼻影清晰可辨，右側嘴形淡化模糊且鼻影與腮紅連染糊成一片，故左側較清楚。"
+      },
+      "ok": true,
+      "elapsed": 37.9
+    },
+    "ch_zhihan_smile__G5_vs_G5p__deepseek": {
+      "model": "deepseek",
+      "key": "ch_zhihan_smile__G5_vs_G5p",
+      "left": "G5p",
+      "right": "G5",
+      "pair": [
+        "G5",
+        "G5p"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左臉保留膚色與陰影漸層，眼眉連續、嘴形與鼻影清楚可辨；右臉大面積過曝成白色，五官對比減弱。"
+      },
+      "ok": true,
+      "elapsed": 19.1
+    },
+    "ch_zhihan_smile__G5_vs_G5p__muse": {
+      "model": "muse",
+      "key": "ch_zhihan_smile__G5_vs_G5p",
+      "left": "G5p",
+      "right": "G5",
+      "pair": [
+        "G5",
+        "G5p"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側膚色均勻、眼眉與嘴形連續可辨，右側臉頰與鼻部被大塊粉色屬性塊斑駁遮蓋且輪廓較糊。"
+      },
+      "ok": true,
+      "elapsed": 23.3
+    },
+    "ch_zhihan_smile__A_vs_As__deepseek": {
+      "model": "deepseek",
+      "key": "ch_zhihan_smile__A_vs_As",
+      "left": "A",
+      "right": "As",
+      "pair": [
+        "A",
+        "As"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左邊眼睛／眉毛與嘴形連續可辨識，鼻影與膚色雖有塊狀色帶但無雜點；右邊臉上布滿抖色雜點，使眼眉、嘴形與鼻影被雜點干擾而顯模糊。"
+      },
+      "ok": true,
+      "elapsed": 13.7
+    },
+    "ch_zhihan_smile__A_vs_As__muse": {
+      "model": "muse",
+      "key": "ch_zhihan_smile__A_vs_As",
+      "left": "A",
+      "right": "As",
+      "pair": [
+        "A",
+        "As"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側臉部底色乾淨、無抖色白點覆蓋，眼眉嘴形輪廓清晰；右側全臉佈滿粉白抖色雜點造成膚色斑駁、鼻影嘴形被噪點模糊。"
+      },
+      "ok": true,
+      "elapsed": 9.2
+    },
+    "ch_zhihan_smile__G5_vs_G1__deepseek": {
+      "model": "deepseek",
+      "key": "ch_zhihan_smile__G5_vs_G1",
+      "left": "G1",
+      "right": "G5",
+      "pair": [
+        "G5",
+        "G1"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左圖眼眉與嘴形連續可辨、膚色乾淨；右圖眼部與臉部有明顯抖色雜點，五官較破碎。"
+      },
+      "ok": true,
+      "elapsed": 3.1
+    },
+    "ch_zhihan_smile__G5_vs_G1__muse": {
+      "model": "muse",
+      "key": "ch_zhihan_smile__G5_vs_G1",
+      "left": "G1",
+      "right": "G5",
+      "pair": [
+        "G5",
+        "G1"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側眼眉連續、嘴形清晰、鼻影膚色均勻無斑駁，右側則有明顯色塊、抖色雜點蓋臉導致五官糊化。"
+      },
+      "ok": true,
+      "elapsed": 2.3
+    },
+    "ch_zhihan_smile__G5p_vs_A__deepseek": {
+      "model": "deepseek",
+      "key": "ch_zhihan_smile__G5p_vs_A",
+      "left": "A",
+      "right": "G5p",
+      "pair": [
+        "G5p",
+        "A"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左臉五官線條連續、嘴形與眼型清晰且膚色平整無抖色雜點，右臉則被棋盤式抖色覆蓋使嘴形破碎、膚色斑駁。"
+      },
+      "ok": true,
+      "elapsed": 1.2
+    },
+    "ch_zhihan_smile__G5p_vs_A__muse": {
+      "model": "muse",
+      "key": "ch_zhihan_smile__G5p_vs_A",
+      "left": "A",
+      "right": "G5p",
+      "pair": [
+        "G5p",
+        "A"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側膚色均勻且眼眉嘴線條連續可辨，左側有大面積方塊狀色斑與糊化導致五官斷裂斑駁。"
+      },
+      "ok": true,
+      "elapsed": 4.5
+    },
+    "ch_zhihan_smile__As_vs_G5p__deepseek": {
+      "model": "deepseek",
+      "key": "ch_zhihan_smile__As_vs_G5p",
+      "left": "As",
+      "right": "G5p",
+      "pair": [
+        "As",
+        "G5p"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉與嘴形較連續可辨、鼻影較清楚，雖有膚色抖色雜點但五官辨識度較高。"
+      },
+      "ok": true,
+      "elapsed": 10.9
+    },
+    "ch_zhihan_smile__As_vs_G5p__muse": {
+      "model": "muse",
+      "key": "ch_zhihan_smile__As_vs_G5p",
+      "left": "As",
+      "right": "G5p",
+      "pair": [
+        "As",
+        "G5p"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左臉眼/眉與嘴形較完整連續、膚色均勻少斑駁，右臉白點抖色雜訊蓋臉且鼻影模糊。"
+      },
+      "ok": true,
+      "elapsed": 13.9
+    },
+    "ch_zhihan_smile__G5c_vs_A__deepseek": {
+      "model": "deepseek",
+      "key": "ch_zhihan_smile__G5c_vs_A",
+      "left": "A",
+      "right": "G5c",
+      "pair": [
+        "G5c",
+        "A"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼睛、嘴形與鼻影較連續清楚，膚色較一致且雜點較少。"
+      },
+      "ok": true,
+      "elapsed": 2.6
+    },
+    "ch_zhihan_smile__G5c_vs_A__muse": {
+      "model": "muse",
+      "key": "ch_zhihan_smile__G5c_vs_A",
+      "left": "A",
+      "right": "G5c",
+      "pair": [
+        "G5c",
+        "A"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側膚色均勻無斑駁塊狀，眼眉嘴形線條連續清晰，左側膚色白底粉塊斑駁且五官被雜點切割。"
+      },
+      "ok": true,
+      "elapsed": 24.8
+    },
+    "ch_zhihan_smile__G5c_vs_G1__deepseek": {
+      "model": "deepseek",
+      "key": "ch_zhihan_smile__G5c_vs_G1",
+      "left": "G5c",
+      "right": "G1",
+      "pair": [
+        "G5c",
+        "G1"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右邊眼眉與嘴形較連續可辨，膚色均勻且無抖色雜點蓋臉，鼻影也較清楚。"
+      },
+      "ok": true,
+      "elapsed": 12.3
+    },
+    "ch_zhihan_smile__G5c_vs_G1__muse": {
+      "model": "muse",
+      "key": "ch_zhihan_smile__G5c_vs_G1",
+      "left": "G5c",
+      "right": "G1",
+      "pair": [
+        "G5c",
+        "G1"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉連續可辨、嘴形清晰、鼻影柔和且膚色乾淨無斑駁抖色雜點，左側則眼部斷線、嘴形破碎且臉部佈滿白點雜訊。"
+      },
+      "ok": true,
+      "elapsed": 17.9
+    },
+    "ch_zhihan_smile__G5c_vs_G5p__deepseek": {
+      "model": "deepseek",
+      "key": "ch_zhihan_smile__G5c_vs_G5p",
+      "left": "G5p",
+      "right": "G5c",
+      "pair": [
+        "G5c",
+        "G5p"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉與嘴形較連續可辨，鼻影較明確且膚色雜點較少。"
+      },
+      "ok": true,
+      "elapsed": 8.5
+    },
+    "ch_zhihan_smile__G5c_vs_G5p__muse": {
+      "model": "muse",
+      "key": "ch_zhihan_smile__G5c_vs_G5p",
+      "left": "G5p",
+      "right": "G5c",
+      "pair": [
+        "G5c",
+        "G5p"
+      ],
+      "image": "ch_zhihan_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側臉部佔幅更大、眼眉嘴形線條更連續完整，膚色均勻且無抖色雜點蓋臉，整體可辨識度高於左側。"
+      },
+      "ok": true,
+      "elapsed": 17.0
+    },
+    "ch_yizhen_smile__A_vs_G1__deepseek": {
+      "model": "deepseek",
+      "key": "ch_yizhen_smile__A_vs_G1",
+      "left": "A",
+      "right": "G1",
+      "pair": [
+        "A",
+        "G1"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉與嘴形輪廓較連續、膚色較均勻，左側臉部斑駁與抖色雜點較多。"
+      },
+      "ok": true,
+      "elapsed": 24.4
+    },
+    "ch_yizhen_smile__A_vs_G1__muse": {
+      "model": "muse",
+      "key": "ch_yizhen_smile__A_vs_G1",
+      "left": "A",
+      "right": "G1",
+      "pair": [
+        "A",
+        "G1"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉嘴形線條連續清晰、膚色均勻無雜點，左側臉部有明顯抖色、斑駁與邊緣破碎。"
+      },
+      "ok": true,
+      "elapsed": 14.4
+    },
+    "ch_yizhen_smile__A_vs_G2__deepseek": {
+      "model": "deepseek",
+      "key": "ch_yizhen_smile__A_vs_G2",
+      "left": "A",
+      "right": "G2",
+      "pair": [
+        "A",
+        "G2"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉與嘴形較連續可辨、膚色較均勻且較少抖色雜點。"
+      },
+      "ok": true,
+      "elapsed": 42.7
+    },
+    "ch_yizhen_smile__A_vs_G2__muse": {
+      "model": "muse",
+      "key": "ch_yizhen_smile__A_vs_G2",
+      "left": "A",
+      "right": "G2",
+      "pair": [
+        "A",
+        "G2"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉線條連續、嘴形清晰可辨且膚色均勻，左側則有白塊缺損與藍灰雜點蓋臉較糊。"
+      },
+      "ok": true,
+      "elapsed": 6.1
+    },
+    "ch_yizhen_smile__G1_vs_G3__deepseek": {
+      "model": "deepseek",
+      "key": "ch_yizhen_smile__G1_vs_G3",
+      "left": "G3",
+      "right": "G1",
+      "pair": [
+        "G1",
+        "G3"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右邊膚色均勻、眼眉嘴輪廓連續且無抖色雜點遮蓋，整體較清楚。"
+      },
+      "ok": true,
+      "elapsed": 3.3
+    },
+    "ch_yizhen_smile__G1_vs_G3__muse": {
+      "model": "muse",
+      "key": "ch_yizhen_smile__G1_vs_G3",
+      "left": "G3",
+      "right": "G1",
+      "pair": [
+        "G1",
+        "G3"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉嘴形輪廓較連續清晰，鼻影精簡不糊，膚色均勻無斑駁與抖色雜點覆蓋。"
+      },
+      "ok": true,
+      "elapsed": 38.6
+    },
+    "ch_yizhen_smile__G1_vs_G4__deepseek": {
+      "model": "deepseek",
+      "key": "ch_yizhen_smile__G1_vs_G4",
+      "left": "G1",
+      "right": "G4",
+      "pair": [
+        "G1",
+        "G4"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左圖膚色為大片乾淨色塊，眼眉與嘴形輪廓連續銳利；右圖佈滿抖色雜點，臉部與嘴部被雜訊蓋住而顯得斑駁模糊。"
+      },
+      "ok": true,
+      "elapsed": 33.6
+    },
+    "ch_yizhen_smile__G1_vs_G4__muse": {
+      "model": "muse",
+      "key": "ch_yizhen_smile__G1_vs_G4",
+      "left": "G1",
+      "right": "G4",
+      "pair": [
+        "G1",
+        "G4"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側膚色平實無抖色雜點、眼眉嘴線條連續清晰，右側臉部佈滿抖色斑點導致膚色斑駁模糊。"
+      },
+      "ok": true,
+      "elapsed": 3.1
+    },
+    "ch_yizhen_smile__A_vs_G5__deepseek": {
+      "model": "deepseek",
+      "key": "ch_yizhen_smile__A_vs_G5",
+      "left": "A",
+      "right": "G5",
+      "pair": [
+        "A",
+        "G5"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左邊眼眉與嘴形邊緣較連續清楚，膚色較均勻且較少抖色雜點。"
+      },
+      "ok": true,
+      "elapsed": 7.8
+    },
+    "ch_yizhen_smile__A_vs_G5__muse": {
+      "model": "muse",
+      "key": "ch_yizhen_smile__A_vs_G5",
+      "left": "A",
+      "right": "G5",
+      "pair": [
+        "A",
+        "G5"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉與嘴形較連續可辨、鼻影清晰分明，膚色均勻且無明顯抖色雜點蓋臉，整體比左側清晰。"
+      },
+      "ok": true,
+      "elapsed": 45.3
+    },
+    "ch_yizhen_smile__G5_vs_G5p__deepseek": {
+      "model": "deepseek",
+      "key": "ch_yizhen_smile__G5_vs_G5p",
+      "left": "G5",
+      "right": "G5p",
+      "pair": [
+        "G5",
+        "G5p"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左臉的眼眉與嘴形線條較連續、膚色較均勻，右臉有大片白斑與雜點影響辨識。"
+      },
+      "ok": true,
+      "elapsed": 4.8
+    },
+    "ch_yizhen_smile__G5_vs_G5p__muse": {
+      "model": "muse",
+      "key": "ch_yizhen_smile__G5_vs_G5p",
+      "left": "G5",
+      "right": "G5p",
+      "pair": [
+        "G5",
+        "G5p"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左臉膚色均勻無白塊斑駁、眼眉嘴形線條連續可辨，右臉頰與下顎有多處白塊雜點蓋臉遮擋細節。"
+      },
+      "ok": true,
+      "elapsed": 6.0
+    },
+    "ch_yizhen_smile__A_vs_As__deepseek": {
+      "model": "deepseek",
+      "key": "ch_yizhen_smile__A_vs_As",
+      "left": "As",
+      "right": "A",
+      "pair": [
+        "A",
+        "As"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側膚色較平滑、抖色雜點較少，眼嘴輪廓較連續可辨。"
+      },
+      "ok": true,
+      "elapsed": 25.7
+    },
+    "ch_yizhen_smile__A_vs_As__muse": {
+      "model": "muse",
+      "key": "ch_yizhen_smile__A_vs_As",
+      "left": "As",
+      "right": "A",
+      "pair": [
+        "A",
+        "As"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側臉部眼眉嘴形完整連續、膚色均勻無白塊抖色雜點，左側則有大塊白塊缺損與膚色斑駁遮蓋臉部。"
+      },
+      "ok": true,
+      "elapsed": 25.5
+    },
+    "ch_yizhen_smile__G5_vs_G1__deepseek": {
+      "model": "deepseek",
+      "key": "ch_yizhen_smile__G5_vs_G1",
+      "left": "G1",
+      "right": "G5",
+      "pair": [
+        "G5",
+        "G1"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左圖眼眉線條與嘴形較連續可辨，膚色平滑且無明顯抖色雜點遮蓋臉部。"
+      },
+      "ok": true,
+      "elapsed": 23.2
+    },
+    "ch_yizhen_smile__G5_vs_G1__muse": {
+      "model": "muse",
+      "key": "ch_yizhen_smile__G5_vs_G1",
+      "left": "G1",
+      "right": "G5",
+      "pair": [
+        "G5",
+        "G1"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側眼眉連續、嘴形完整清晰且膚色均勻無雜點，右側眼部糊成黑塊、嘴部有灰階抖色雜訊遮蓋。"
+      },
+      "ok": true,
+      "elapsed": 24.6
+    },
+    "ch_yizhen_smile__G5p_vs_A__deepseek": {
+      "model": "deepseek",
+      "key": "ch_yizhen_smile__G5p_vs_A",
+      "left": "A",
+      "right": "G5p",
+      "pair": [
+        "G5p",
+        "A"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左邊眼眉與嘴形較連續可辨，膚色較少白斑與抖色雜點蓋臉。"
+      },
+      "ok": true,
+      "elapsed": 8.8
+    },
+    "ch_yizhen_smile__G5p_vs_A__muse": {
+      "model": "muse",
+      "key": "ch_yizhen_smile__G5p_vs_A",
+      "left": "A",
+      "right": "G5p",
+      "pair": [
+        "G5p",
+        "A"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉連續瞳孔與嘴形牙齒清晰可辨、鼻影不糊，左側眼眉斷裂、口鼻糊化且細節平淡。"
+      },
+      "ok": true,
+      "elapsed": 15.4
+    },
+    "ch_yizhen_smile__As_vs_G5p__deepseek": {
+      "model": "deepseek",
+      "key": "ch_yizhen_smile__As_vs_G5p",
+      "left": "G5p",
+      "right": "As",
+      "pair": [
+        "As",
+        "G5p"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左邊的眼眉與嘴形線條較連續可辨，鼻影較清楚，右邊膚色塊狀且五官細節較糊。"
+      },
+      "ok": true,
+      "elapsed": 5.3
+    },
+    "ch_yizhen_smile__As_vs_G5p__muse": {
+      "model": "muse",
+      "key": "ch_yizhen_smile__As_vs_G5p",
+      "left": "G5p",
+      "right": "As",
+      "pair": [
+        "As",
+        "G5p"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左側眼眉與嘴形輪廓較連續清晰，膚色較均勻且雜點抖色較少。"
+      },
+      "ok": true,
+      "elapsed": 11.3
+    },
+    "ch_yizhen_smile__G5c_vs_A__deepseek": {
+      "model": "deepseek",
+      "key": "ch_yizhen_smile__G5c_vs_A",
+      "left": "G5c",
+      "right": "A",
+      "pair": [
+        "G5c",
+        "A"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "LEFT",
+        "reason": "左邊眼眉與嘴形輪廓較連續可辨，膚色雜點較少；右邊白色斑駁與抖色較多，蓋住臉部細節。"
+      },
+      "ok": true,
+      "elapsed": 4.9
+    },
+    "ch_yizhen_smile__G5c_vs_A__muse": {
+      "model": "muse",
+      "key": "ch_yizhen_smile__G5c_vs_A",
+      "left": "G5c",
+      "right": "A",
+      "pair": [
+        "G5c",
+        "A"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側膚色均勻無斑駁、眼與嘴形輪廓連續乾淨，左側額頭與鼻周有明顯黃白抖色雜點蓋住臉部。"
+      },
+      "ok": true,
+      "elapsed": 8.4
+    },
+    "ch_yizhen_smile__G5c_vs_G1__deepseek": {
+      "model": "deepseek",
+      "key": "ch_yizhen_smile__G5c_vs_G1",
+      "left": "G5c",
+      "right": "G1",
+      "pair": [
+        "G5c",
+        "G1"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右邊眼眉線條連續、嘴形清楚、膚色較均勻且無明顯抖色雜點蓋臉。"
+      },
+      "ok": true,
+      "elapsed": 12.7
+    },
+    "ch_yizhen_smile__G5c_vs_G1__muse": {
+      "model": "muse",
+      "key": "ch_yizhen_smile__G5c_vs_G1",
+      "left": "G5c",
+      "right": "G1",
+      "pair": [
+        "G5c",
+        "G1"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側眼眉與嘴形輪廓連續清晰、膚色均勻無白塊缺口或雜色抖點覆蓋，左側臉頰下顎與嘴部有明顯白塊斷線與斑駁雜點。"
+      },
+      "ok": true,
+      "elapsed": 9.8
+    },
+    "ch_yizhen_smile__G5c_vs_G5p__deepseek": {
+      "model": "deepseek",
+      "key": "ch_yizhen_smile__G5c_vs_G5p",
+      "left": "G5p",
+      "right": "G5c",
+      "pair": [
+        "G5c",
+        "G5p"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側臉部膚色較連續、眼嘴輪廓較完整，左側有較多白色抖色雜點遮蓋臉部。"
+      },
+      "ok": true,
+      "elapsed": 14.7
+    },
+    "ch_yizhen_smile__G5c_vs_G5p__muse": {
+      "model": "muse",
+      "key": "ch_yizhen_smile__G5c_vs_G5p",
+      "left": "G5p",
+      "right": "G5c",
+      "pair": [
+        "G5c",
+        "G5p"
+      ],
+      "image": "ch_yizhen_smile",
+      "parsed": {
+        "clearer": "RIGHT",
+        "reason": "右側臉部膚色均勻無斑駁雜點，眼眉與嘴形輪廓更連續清晰，鼻影乾淨無糊塊。"
+      },
+      "ok": true,
+      "elapsed": 6.0
+    }
+  }
+}

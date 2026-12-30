@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__A_vs_G2",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__A_vs_G2.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 0.1,
+    "text": "{\"clearer\":\"RIGHT\",\"reason\":\"右側臉部在相同顯示尺寸下眼眉更連續、眼珠與嘴形放大後更易辨識，膚色均勻且無抖色雜點蓋臉，整體比左側更清楚。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側臉部在相同顯示尺寸下眼眉更連續、眼珠與嘴形放大後更易辨識，膚色均勻且無抖色雜點蓋臉，整體比左側更清楚。"
+  }
+}

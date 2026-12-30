@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__G5c_vs_G1",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__G5c_vs_G1.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 3.8,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左臉膚色為乾淨的平塗色塊、眼眉與嘴形線條連續可辨，右臉則被大量抖色雜點覆蓋、鼻影與臉頰顯得斑駁模糊。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左臉膚色為乾淨的平塗色塊、眼眉與嘴形線條連續可辨，右臉則被大量抖色雜點覆蓋、鼻影與臉頰顯得斑駁模糊。"
+  }
+}

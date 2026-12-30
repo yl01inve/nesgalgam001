@@ -1,0 +1,64 @@
+{
+  "model": "deepseek",
+  "kind": "rank",
+  "key": "ch_xinyan_smile__strip_line",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/strips/ch_xinyan_smile__strip_line.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 26.8,
+    "text": "{\"ranking\":[\"G5\",\"A\",\"G5p\",\"As\",\"G5c\"],\"worst\":\"G5c\",\"defects\":{\"A\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":true,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"眼與嘴形可辨，鼻影偏淡，膚色均勻。\"},\"As\":{\"eyes_broken\":false,\"mouth_unclear\":true,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"大量抖色白點干擾，嘴形與鼻影不清楚。\"},\"G5\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"眼眉、嘴形、鼻影清楚，膚色平滑。\"},\"G5p\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":true,\"comment\":\"五官可辨，但臉上有輕微抖色點。\"},\"G5c\":{\"eyes_broken\":false,\"mouth_unclear\":true,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"抖色雜點嚴重，嘴鼻幾乎被蓋住，清晰度最差。\"}}}",
+    "attempt": 1
+  },
+  "parsed": {
+    "ranking": [
+      "G5",
+      "A",
+      "G5p",
+      "As",
+      "G5c"
+    ],
+    "worst": "G5c",
+    "defects": {
+      "A": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": true,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "眼與嘴形可辨，鼻影偏淡，膚色均勻。"
+      },
+      "As": {
+        "eyes_broken": false,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "大量抖色白點干擾，嘴形與鼻影不清楚。"
+      },
+      "G5": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "眼眉、嘴形、鼻影清楚，膚色平滑。"
+      },
+      "G5p": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": true,
+        "comment": "五官可辨，但臉上有輕微抖色點。"
+      },
+      "G5c": {
+        "eyes_broken": false,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "抖色雜點嚴重，嘴鼻幾乎被蓋住，清晰度最差。"
+      }
+    }
+  }
+}

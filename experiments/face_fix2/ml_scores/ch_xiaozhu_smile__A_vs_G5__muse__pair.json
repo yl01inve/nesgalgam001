@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__A_vs_G5",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__A_vs_G5.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 9.2,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側嘴形與下唇清晰可辨、鼻部無大塊白斑遮蓋，眼眉連續性整體優於左側。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側嘴形與下唇清晰可辨、鼻部無大塊白斑遮蓋，眼眉連續性整體優於左側。"
+  }
+}

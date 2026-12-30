@@ -1,0 +1,64 @@
+{
+  "model": "deepseek",
+  "kind": "rank",
+  "key": "ch_xiaozhu_smile__strip_core",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/strips/ch_xiaozhu_smile__strip_core.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 22.6,
+    "text": "{\"ranking\":[\"G3\",\"G1\",\"G2\",\"G4\",\"A\"],\"worst\":\"A\",\"defects\":{\"A\":{\"eyes_broken\":true,\"mouth_unclear\":true,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":false,\"comment\":\"大塊色塊切碎五官，嘴與鼻影幾乎不可辨。\"},\"G1\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"細點雜訊覆蓋膚色，但眼眉嘴仍清楚可辨。\"},\"G2\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":false,\"comment\":\"五官輪廓粗大尚可辨，但膚色大塊斑駁、鼻影糊掉。\"},\"G3\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":false,\"comment\":\"五官連續、嘴鼻可辨，膚色平滑無明顯雜點。\"},\"G4\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":true,\"comment\":\"密集彩色抖色覆蓋全臉，五官可辨但膚色嚴重斑駁。\"}}}",
+    "attempt": 1
+  },
+  "parsed": {
+    "ranking": [
+      "G3",
+      "G1",
+      "G2",
+      "G4",
+      "A"
+    ],
+    "worst": "A",
+    "defects": {
+      "A": {
+        "eyes_broken": true,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "大塊色塊切碎五官，嘴與鼻影幾乎不可辨。"
+      },
+      "G1": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "細點雜訊覆蓋膚色，但眼眉嘴仍清楚可辨。"
+      },
+      "G2": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "五官輪廓粗大尚可辨，但膚色大塊斑駁、鼻影糊掉。"
+      },
+      "G3": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": false,
+        "comment": "五官連續、嘴鼻可辨，膚色平滑無明顯雜點。"
+      },
+      "G4": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": true,
+        "comment": "密集彩色抖色覆蓋全臉，五官可辨但膚色嚴重斑駁。"
+      }
+    }
+  }
+}

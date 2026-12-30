@@ -1,0 +1,64 @@
+{
+  "model": "muse",
+  "kind": "rank",
+  "key": "ch_xiaozhu_smile__strip_core",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/strips/ch_xiaozhu_smile__strip_core.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 48.5,
+    "text": "{\"ranking\":[\"G1\",\"G3\",\"G4\",\"G2\",\"A\"],\"worst\":\"A\",\"defects\":{\"A\":{\"eyes_broken\":false,\"mouth_unclear\":true,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":false,\"comment\":\"大塊白方塊覆蓋額頭鼻樑與下巴，膚色被切成斑駁色塊且嘴內帶黃灰雜色，眼口雖可辨但最糊\"},\"G1\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":true,\"comment\":\"臉部放大最清晰，眼睫眉毛與嘴唇線條連續完整，僅兩頰鼻側有輕微點狀抖色\"},\"G2\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":true,\"skin_blotchy\":true,\"dither_noise_on_face\":false,\"comment\":\"額頭與鼻中被大面積白方塊遮蓋，膚色斑駁且鼻影模糊，但眼眉與嘴形仍連續\"},\"G3\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":false,\"skin_blotchy\":false,\"dither_noise_on_face\":true,\"comment\":\"整體乾淨白皙，眼眉口清晰，僅兩頰有淡粉色輕微抖色，鼻影稍淡但可辨\"},\"G4\":{\"eyes_broken\":false,\"mouth_unclear\":false,\"nose_mushy\":true,\"skin_blotchy\":false,\"dither_noise_on_face\":true,\"comment\":\"全臉覆蓋濃密棕色有序抖色點，眼口清晰但鼻影與膚色被雜點蓋住而糊掉\"}}}",
+    "attempt": 1
+  },
+  "parsed": {
+    "ranking": [
+      "G1",
+      "G3",
+      "G4",
+      "G2",
+      "A"
+    ],
+    "worst": "A",
+    "defects": {
+      "A": {
+        "eyes_broken": false,
+        "mouth_unclear": true,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "大塊白方塊覆蓋額頭鼻樑與下巴，膚色被切成斑駁色塊且嘴內帶黃灰雜色，眼口雖可辨但最糊"
+      },
+      "G1": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": true,
+        "comment": "臉部放大最清晰，眼睫眉毛與嘴唇線條連續完整，僅兩頰鼻側有輕微點狀抖色"
+      },
+      "G2": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": true,
+        "skin_blotchy": true,
+        "dither_noise_on_face": false,
+        "comment": "額頭與鼻中被大面積白方塊遮蓋，膚色斑駁且鼻影模糊，但眼眉與嘴形仍連續"
+      },
+      "G3": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": false,
+        "skin_blotchy": false,
+        "dither_noise_on_face": true,
+        "comment": "整體乾淨白皙，眼眉口清晰，僅兩頰有淡粉色輕微抖色，鼻影稍淡但可辨"
+      },
+      "G4": {
+        "eyes_broken": false,
+        "mouth_unclear": false,
+        "nose_mushy": true,
+        "skin_blotchy": false,
+        "dither_noise_on_face": true,
+        "comment": "全臉覆蓋濃密棕色有序抖色點，眼口清晰但鼻影與膚色被雜點蓋住而糊掉"
+      }
+    }
+  }
+}

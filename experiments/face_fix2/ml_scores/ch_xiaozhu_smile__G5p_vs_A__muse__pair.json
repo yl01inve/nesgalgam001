@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__G5p_vs_A",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__G5p_vs_A.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 4.2,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側眼眉連續、嘴形可辨且膚色均勻無抖色雜點，左側被大塊白斑與馬賽克覆蓋導致五官模糊。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側眼眉連續、嘴形可辨且膚色均勻無抖色雜點，左側被大塊白斑與馬賽克覆蓋導致五官模糊。"
+  }
+}

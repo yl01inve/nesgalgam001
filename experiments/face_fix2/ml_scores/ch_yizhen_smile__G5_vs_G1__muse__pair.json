@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__G5_vs_G1",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_yizhen_smile__G5_vs_G1.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 24.6,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左側眼眉連續、嘴形完整清晰且膚色均勻無雜點，右側眼部糊成黑塊、嘴部有灰階抖色雜訊遮蓋。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左側眼眉連續、嘴形完整清晰且膚色均勻無雜點，右側眼部糊成黑塊、嘴部有灰階抖色雜訊遮蓋。"
+  }
+}

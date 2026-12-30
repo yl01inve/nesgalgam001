@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__A_vs_G1",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__A_vs_G1.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 3.9,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側眼眉完整連續、嘴形清晰且膚色平順無抖色雜點，左側則有大塊色塊斑駁並遮蓋口鼻。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側眼眉完整連續、嘴形清晰且膚色平順無抖色雜點，左側則有大塊色塊斑駁並遮蓋口鼻。"
+  }
+}

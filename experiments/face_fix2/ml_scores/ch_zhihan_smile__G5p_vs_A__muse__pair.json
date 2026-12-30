@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__G5p_vs_A",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__G5p_vs_A.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 4.5,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側膚色均勻且眼眉嘴線條連續可辨，左側有大面積方塊狀色斑與糊化導致五官斷裂斑駁。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側膚色均勻且眼眉嘴線條連續可辨，左側有大面積方塊狀色斑與糊化導致五官斷裂斑駁。"
+  }
+}

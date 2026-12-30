@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_zhihan_smile__A_vs_As",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_zhihan_smile__A_vs_As.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 9.2,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左側臉部底色乾淨、無抖色白點覆蓋，眼眉嘴形輪廓清晰；右側全臉佈滿粉白抖色雜點造成膚色斑駁、鼻影嘴形被噪點模糊。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左側臉部底色乾淨、無抖色白點覆蓋，眼眉嘴形輪廓清晰；右側全臉佈滿粉白抖色雜點造成膚色斑駁、鼻影嘴形被噪點模糊。"
+  }
+}

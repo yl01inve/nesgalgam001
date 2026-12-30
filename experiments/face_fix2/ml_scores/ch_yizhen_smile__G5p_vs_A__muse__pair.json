@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__G5p_vs_A",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_yizhen_smile__G5p_vs_A.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 15.4,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側眼眉連續瞳孔與嘴形牙齒清晰可辨、鼻影不糊，左側眼眉斷裂、口鼻糊化且細節平淡。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側眼眉連續瞳孔與嘴形牙齒清晰可辨、鼻影不糊，左側眼眉斷裂、口鼻糊化且細節平淡。"
+  }
+}

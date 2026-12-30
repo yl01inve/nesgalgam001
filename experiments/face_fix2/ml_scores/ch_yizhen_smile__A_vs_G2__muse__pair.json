@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_yizhen_smile__A_vs_G2",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_yizhen_smile__A_vs_G2.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 6.1,
+    "text": "{\"clearer\": \"RIGHT\", \"reason\": \"右側眼眉線條連續、嘴形清晰可辨且膚色均勻，左側則有白塊缺損與藍灰雜點蓋臉較糊。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "RIGHT",
+    "reason": "右側眼眉線條連續、嘴形清晰可辨且膚色均勻，左側則有白塊缺損與藍灰雜點蓋臉較糊。"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "muse",
+  "kind": "pair",
+  "key": "ch_xiaozhu_smile__G5c_vs_G1",
+  "path": "/root/.hermes/cache/scratch/face_fix2_work/experiments/face_fix2/cmp/pairs/ch_xiaozhu_smile__G5c_vs_G1.png",
+  "raw": {
+    "ok": true,
+    "elapsed": 15.0,
+    "text": "{\"clearer\": \"LEFT\", \"reason\": \"左臉膚色平整無雜點抖色、眼眉嘴線條連續清晰，右臉被大量抖色斑點覆蓋且鼻影糊化。\"}",
+    "attempt": 1
+  },
+  "parsed": {
+    "clearer": "LEFT",
+    "reason": "左臉膚色平整無雜點抖色、眼眉嘴線條連續清晰，右臉被大量抖色斑點覆蓋且鼻影糊化。"
+  }
+}
