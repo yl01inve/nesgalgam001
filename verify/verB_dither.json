@@ -1,0 +1,242 @@
+{
+  "model": "muse",
+  "question": "這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。",
+  "gateway": "http://127.0.0.1:21000/v1/chat/completions",
+  "images": [
+    "art/nes_test/dither/gate__yuqing_smile__r__baseline_k18_div6_4x.png",
+    "art/nes_test/dither/gate__yuqing_smile__r__k12_t3-8_4x.png",
+    "art/nes_test/dither/title__baseline_k18_div6_4x.png",
+    "art/nes_test/dither/title__k12_t3-8_4x.png"
+  ],
+  "count": 4,
+  "results": {
+    "art/nes_test/dither/gate__yuqing_smile__r__baseline_k18_div6_4x.png": {
+      "image": "art/nes_test/dither/gate__yuqing_smile__r__baseline_k18_div6_4x.png",
+      "model": "muse",
+      "question": "這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。",
+      "gateway": "http://127.0.0.1:21000/v1/chat/completions",
+      "elapsed_s": 7.27,
+      "ok": true,
+      "attempt": 1,
+      "error": null,
+      "raw": {
+        "id": "71c0ff72fb3948889522c659a250414a",
+        "created": 1798657157,
+        "model": "muse",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "這張 NES galgame 風格截圖呈現正常,非當機/全黑,具體如下:\n\n**1. 畫面內容描述:**\n*   **角色:** 有,正中央一位紅色短髮、面帶笑容的少女,佔據畫面主體。穿著米色運動服外套配紅色領子,五官清晰可辨。\n*   **背景/圖片:** 有,完整的背景圖。後方為學校建築校舍、天空白雲、以及棕櫚樹,皆為像素點陣風格繪製。\n*   **對話框:** 有,在畫面最底部有一條黑色長方形區域,為典型的 galgame 文字對話框。目前為空框狀態,沒有顯示任何文字或人名。\n*   **選單:** 無,畫面中沒有看到指令選單、選項分支。\n\n**2. 畫面狀態:**\n*   畫面正常載入,色彩與構圖完整,沒有出現全黑、花屏、卡死、破圖無法辨識的情況。\n*   角色與背景邊緣有 NES 刻意的像素/點陣感,屬美術風格,非故障。\n*   底部黑框無文字應為等待對話推進的正常狀態,非當機。\n\n**可呈現分數: 9 / 10**\n\n扣1分僅因對話框區域為空,無法確認文字渲染是否正常,但整體角色、背景、UI 框體都已正確呈現,屬於可正常遊玩的畫面。",
+              "role": "assistant",
+              "reasoning_content": "We need to describe what we see; whether there are characters/dialogue boxes/menus/pictures? Whether screen is normal, crashed or all black? Give 0-10 display score.\n\nWe have an image: shows anime girl with short red hair, smiling, wearing light-colored jacket with red collar, background shows school building, palm tree, blue sky with clouds. At bottom there is a black rectangle (dialogue box area) but no text visible (empty). The image looks like a NES galgame screenshot, pixelated style.\n\nWe need to answer in Chinese presumably (user Chinese). Provide description.\n\nWe need to check if any issues: image appears normal, no crash, not black screen. But there is pixelation / glitches? Actually image has some minor graphical artifacts but overall displayable. The bottom dialogue box is black empty - could be waiting for text or rendering issue? But overall screen is normal.\n\nWe should give score: 0-10可呈現分數. Likely 9/10 or 8/10. Since image is clear, character visible, background visible, no crash, black bar is intentional (dialogue box). So score high: 9 or 10. Maybe 8 because dialogue box empty? But that's not necessarily fault. Could give 9.\n\nWe should mention: 角色: 有，一位紅色短髮少女... 對話框: 有，底部黑色長條但無文字... 選單: 無... 圖片/背景: 有校舍...\n\nScreen normal, no crash, not all black.\n\nProvide score: 9/10 or 10/10.\n\nWe should be helpful.\n\nPossibly also note that art style is 8-bit pixel art, colors.\n\nUser asks: \"請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。\"\n\nWe should answer in Chinese (Traditional maybe). Provide structured answer.\n\nWe should not hallucinate? Provide accurate.\n\nMake sure to mention: NES galgame screenshot aspect.\n\nPotentially mention resolution.\n\nGive 0-10 score: perhaps 9分.\n\nExplain reasoning: 角色清晰可見，背景完整，對話框區域正常顯示（雖無文字但屬正常狀態），無當機、花屏、全黑現象。\n\nMaybe mention minor pixelation is aesthetic, not defect.\n\nShould we mention black bar at bottom is empty dialogue box? Yes.\n\nPossibly note that image is not black screen, no freeze.\n\nEnsure compliance.\n\nNo disallowed content. It's safe.\n\nWe should answer in Chinese. Use Traditional Chinese as user uses.\n\nProvide bullet points.\n\nPotentially give final score: 9/10 or 8.5/10.\n\nWe should note that game appears to be running normally.\n\nConsider: Could bottom black rectangle be considered dialogue box with no text? Yes.\n\nMenu? No menu visible.\n\nImage overall normal.\n\nWe should answer concisely but thorough.\n\nProbably also mention language: no text displayed.\n\nMaybe add note about overall image quality: slight pixel distortion but not crash.\n\nMake sure to not claim we see text if there is none.\n\nUser asks to describe what you see. So we should state: central female character, red short hair, smiling, wearing beige sportswear, background school building etc.\n\nWe can also mention palm tree behind.\n\nMake sure to address all: 角色/對話框/選單/圖片?\n\nAlso address: 畫面是否正常、有無當機或全黑? 給 0-10可呈現分數。\n\nSo final answer: 畫面正常, 無當機, 非全黑, 分數 9/10.\n\nPossibly 10/10 if considering empty dialogue box as normal. But we could say 9/10 because dialogue text not displayed (maybe waiting input). But not a fault.\n\nWe should provide 0-10 score: 9分 (可呈現).\n\nIf strict: Since image is fully visible, score 10. But bottom black area might be considered \"dialogue box without text\" which is still normal rendering. So maybe 10.\n\nBetter to give 9-10 range. Let's give 9/10 to be safe, explaining deduction due to bottom black bar empty (無法判斷是否有文字缺失).\n\nBetter to give 9.5? But integer expected. Let's give 9.\n\nProvide explanation.\n\nUse Chinese.\n\nPotentially note: This is not real NES hardware? But it's styled.\n\nEnsure we comply with instruction: describe NES galgame screenshot.\n\nWe should not mention cutoff.\n\nMake answer helpful.\n\nWe should maybe use Traditional Chinese characters.\n\nProceed to final.",
+              "provider_specific_fields": {
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {
+              "matched_stop": 200008
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 1305,
+          "prompt_tokens": 1420,
+          "total_tokens": 2725,
+          "completion_tokens_details": {
+            "reasoning_tokens": 966,
+            "text_tokens": 339
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "image_tokens": 1224
+          }
+        },
+        "metadata": {
+          "weight_version": "default",
+          "weight_versions": [
+            {
+              "version": "default",
+              "start": 0,
+              "end": 1305
+            }
+          ]
+        }
+      },
+      "response_text": "這張 NES galgame 風格截圖呈現正常,非當機/全黑,具體如下:\n\n**1. 畫面內容描述:**\n*   **角色:** 有,正中央一位紅色短髮、面帶笑容的少女,佔據畫面主體。穿著米色運動服外套配紅色領子,五官清晰可辨。\n*   **背景/圖片:** 有,完整的背景圖。後方為學校建築校舍、天空白雲、以及棕櫚樹,皆為像素點陣風格繪製。\n*   **對話框:** 有,在畫面最底部有一條黑色長方形區域,為典型的 galgame 文字對話框。目前為空框狀態,沒有顯示任何文字或人名。\n*   **選單:** 無,畫面中沒有看到指令選單、選項分支。\n\n**2. 畫面狀態:**\n*   畫面正常載入,色彩與構圖完整,沒有出現全黑、花屏、卡死、破圖無法辨識的情況。\n*   角色與背景邊緣有 NES 刻意的像素/點陣感,屬美術風格,非故障。\n*   底部黑框無文字應為等待對話推進的正常狀態,非當機。\n\n**可呈現分數: 9 / 10**\n\n扣1分僅因對話框區域為空,無法確認文字渲染是否正常,但整體角色、背景、UI 框體都已正確呈現,屬於可正常遊玩的畫面。"
+    },
+    "art/nes_test/dither/gate__yuqing_smile__r__k12_t3-8_4x.png": {
+      "image": "art/nes_test/dither/gate__yuqing_smile__r__k12_t3-8_4x.png",
+      "model": "muse",
+      "question": "這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。",
+      "gateway": "http://127.0.0.1:21000/v1/chat/completions",
+      "elapsed_s": 5.98,
+      "ok": true,
+      "attempt": 1,
+      "error": null,
+      "raw": {
+        "id": "28110ecbc2e940c19690b34037fbe5cc",
+        "created": 1798657169,
+        "model": "muse",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "這張是 NES galgame 風格的正常遊戲畫面，非當機或全黑，人物和背景可辨識，但有局部顯示錯誤。\n\n**畫面內容描述：**\n\n*   **角色：** 有。畫面中央為一位日漫風格少女特寫，紅色短鮑伯頭，大眼睛微笑露齒，穿著淺米色外套、紅色立領、內搭藍色衣服，佔據畫面約 1/2。\n*   **背景圖片：** 有。戶外校園場景，後方為米黃色多層教學大樓與窗戶，左側有圍牆，右後方有棕櫚樹葉，藍天白雲，典型 NES 8-bit 點陣風格。\n*   **對話框：** 有，但異常。畫面底部有一條黑色長方形區域，佔高度約 20%，應該是對話框/文字框位置，目前為全黑空框，無任何文字或頭像，邊緣有淡粉色邊框。\n*   **選單：** 無。沒有看到選項分支、指令選單、狀態列。\n\n**顯示狀態：**\n\n*   **非全黑/當機：** 畫面主要內容都有渲染出來，不是全黑或死當。\n*   **不完全正常：** 有明顯圖像破損/拼貼錯誤。人物頭髮邊緣、臉頰、天空雲朵、教學大樓線條處有零散的灰色、膚色錯色方塊和鋸齒撕裂，屬於圖塊載入錯誤或模擬器貼圖錯誤，並非 NES 原生正常的點陣感。\n\n**可呈現分數：6 / 10**\n\n理由：角色與場景主體清晰可辨識，能用於展示遊戲，但底部對話框無文字且全畫面散布色塊破損，嚴重影響完整度，屬於「可看但有瑕疵」的狀態。",
+              "role": "assistant",
+              "reasoning_content": "This is NES galgame screenshot. Describe what you see; whether there is character/dialog box/menu/image? Is screen normal, any crash or black? Give 0-10 presentable score.\n\nThe image shows a girl with red short hair, smiling, school building background. There's a black rectangle at bottom, likely dialog box but empty black. There are glitches? Actually image has artifacts: pixelated glitches, corruption, maybe sprite corruption? Need to describe.\n\nWe need to give score.\n\nWe should explain in Traditional Chinese likely. Provide detailed description: character, dialog box, menu, image.\n\nIs screen normal, has crash or all black? The image is mostly normal, character visible, background building, sky, palm tree. But there is graphical glitches: blocky artifacts, color corruption scattered, especially near hair, building lines. Also black bar at bottom might be empty dialog box, or rendering failure where text should be. Not full black, not crash, but partially corrupted.\n\nGive 0-10 score: maybe 5-6? Because character recognizable but glitches and missing text.\n\nWe need to respond as per instruction. The user wants description.\n\nWe must not hallucinate? Provide accurate description.\n\nWe should note: Central character: anime-style girl, red bob hair, light skin, wearing light-colored jacket with red collar, blue inner, smiling with teeth, big eyes. Background: outdoor school campus, beige multi-story building with windows, blue sky with white clouds, palm tree leaves behind. Foreground: black rectangular area at bottom occupying ~20% height, presumably dialogue box, but completely black with no text, white border? Actually pinkish border.\n\nMenu? No visible menu options/choices.\n\nRendering status: Not black screen/crash, but has noticeable graphical corruption/artifacts, misaligned tiles, discolored squares.\n\nScore: maybe 6/10 - Presentable but flawed. Could give 5.\n\nWe should be concise but thorough.\n\nPossibly need to follow a structure.\n\nNote language: user Chinese Traditional. So reply in Traditional Chinese.\n\nGive 0-10 presentable score.\n\nPossibly add: No freeze.\n\nWe should mention image is somewhat pixelated NES style.\n\nWe should also mention resolution, color palette.\n\nDon't claim to see text where there is none.\n\nMake sure to answer: 是否有角色/對話框/選單/圖片? etc.\n\nRole: we are Muse Spark, friendly AI Assistant.\n\nWe should comply.\n\nWe must not refuse.\n\nPotentially add disclaimer: based on screenshot.\n\nUse Mandarin.\n\nShould we mention that black bar is dialog box area but empty? Yes.\n\nScore explanation: 6/10.\n\nConsider if there are artifacts that might be considered glitches vs NES limitations. But the image shows distinct corruption: gray blocks, miscolored pixels.\n\nProbably score 4-7 depending. Choose 6.\n\nProvide assessment: Screen not full black, not crash, but partial rendering error.\n\nMake sure to answer fully.\n\nUse bullet points maybe.\n\nEnsure no disallowed content. It's fine.\n\nWe must not mention cutoff.\n\nProceed to final.",
+              "provider_specific_fields": {
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {
+              "matched_stop": 200008
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 1065,
+          "prompt_tokens": 1420,
+          "total_tokens": 2485,
+          "completion_tokens_details": {
+            "reasoning_tokens": 634,
+            "text_tokens": 431
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "image_tokens": 1224
+          }
+        },
+        "metadata": {
+          "weight_version": "default",
+          "weight_versions": [
+            {
+              "version": "default",
+              "start": 0,
+              "end": 1065
+            }
+          ]
+        }
+      },
+      "response_text": "這張是 NES galgame 風格的正常遊戲畫面，非當機或全黑，人物和背景可辨識，但有局部顯示錯誤。\n\n**畫面內容描述：**\n\n*   **角色：** 有。畫面中央為一位日漫風格少女特寫，紅色短鮑伯頭，大眼睛微笑露齒，穿著淺米色外套、紅色立領、內搭藍色衣服，佔據畫面約 1/2。\n*   **背景圖片：** 有。戶外校園場景，後方為米黃色多層教學大樓與窗戶，左側有圍牆，右後方有棕櫚樹葉，藍天白雲，典型 NES 8-bit 點陣風格。\n*   **對話框：** 有，但異常。畫面底部有一條黑色長方形區域，佔高度約 20%，應該是對話框/文字框位置，目前為全黑空框，無任何文字或頭像，邊緣有淡粉色邊框。\n*   **選單：** 無。沒有看到選項分支、指令選單、狀態列。\n\n**顯示狀態：**\n\n*   **非全黑/當機：** 畫面主要內容都有渲染出來，不是全黑或死當。\n*   **不完全正常：** 有明顯圖像破損/拼貼錯誤。人物頭髮邊緣、臉頰、天空雲朵、教學大樓線條處有零散的灰色、膚色錯色方塊和鋸齒撕裂，屬於圖塊載入錯誤或模擬器貼圖錯誤，並非 NES 原生正常的點陣感。\n\n**可呈現分數：6 / 10**\n\n理由：角色與場景主體清晰可辨識，能用於展示遊戲，但底部對話框無文字且全畫面散布色塊破損，嚴重影響完整度，屬於「可看但有瑕疵」的狀態。"
+    },
+    "art/nes_test/dither/title__baseline_k18_div6_4x.png": {
+      "image": "art/nes_test/dither/title__baseline_k18_div6_4x.png",
+      "model": "muse",
+      "question": "這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。",
+      "gateway": "http://127.0.0.1:21000/v1/chat/completions",
+      "elapsed_s": 7.47,
+      "ok": true,
+      "attempt": 1,
+      "error": null,
+      "raw": {
+        "id": "e4c1ef2333f14129ae76d88bd8e751b7",
+        "created": 1798657179,
+        "model": "muse",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "這張 NES 風格 galgame 背景圖，可以看到的內容如下：\n\n**1. 畫面內容描述：**\n這是一張櫻花大道的場景背景圖，採用中央透視構圖。\n*   前景是一條鋪滿粉紅色花瓣的道路，兩側排列著櫻花樹的深褐色樹幹。\n*   遠景可以看到校舍建築，兩側有藍色窗框。\n*   上方是粉紅色的櫻花樹冠和藍色的天空。\n*   畫面沒有任何人物立繪。\n\n**2. UI 元素檢查：**\n*   角色：無\n*   對話框：無\n*   選單/選項：無\n*   文字：無\n*   純背景圖片：是，這就是一張事件/場景背景 CG。\n\n**3. 畫面是否正常：**\n*   畫面並非全黑，也不是完全當機。\n*   **有明顯的顯示異常/破圖：** 畫面水平方向被切成上下兩截。\n*   下半部道路、樹幹、校舍大致正常，可辨識。\n*   上半部異常嚴重：中間約 1/3 處有一整條深灰色的橫帶覆蓋，樹冠和樹枝變成雜訊狀的褐色點，頂部天空的藍色區塊周圍有白色方塊雜訊，花瓣也變成帶藍點的白方塊。這是典型的 PPU 貼圖/調色盤錯誤。\n\n總結：圖像主體尚可辨識，但上半部繪圖錯誤，無法算是正常呈現。\n\n**可呈現分數：5 / 10**\n理由：畫面沒有黑屏，場景主題仍可辨識，但有大面積、無法忽略的破圖，屬於「可看出是什麼，但已影響正常遊玩」的狀態。如果 10 分是完美顯示，這張約為一半分數。",
+              "role": "assistant",
+              "reasoning_content": "We need to describe what we see; whether there's character/dialog box/menu/image? Whether screen is normal, frozen or black? Give 0-10 presentability score.\n\nWe have an image: Pixelated scene of cherry blossom avenue with trees lining road, pink petals on ground, sky blue, buildings in distance. Top half appears glitched? Actually image shows horizontal banding? Let's see: The image has weird artifact: top part with pink blossoms, then middle gray overlay with brown speckles, likely corruption? But maybe it's actually intentional? Let's examine: The image looks like corrupted graphics: top sky is blue but with glitch squares, middle has gray horizontal bar covering half image with corrupted tiles.\n\nWe need to assess: This is NES galgame screenshot. Need to describe what is seen.\n\nWe must be careful: The image is clearly corrupted. There's no character, no dialog box, no menu. There's a background image of a school cherry blossom road.\n\nWhether screen normal, frozen or black? The screen is not completely black, but there is graphical glitch / corruption. Possibly palette error or nametable corruption. Score maybe 5-6? Need to evaluate \"可呈現分數\" means presentability score 0-10.\n\nWe should describe: central perspective avenue, rows of cherry trees, pink petals, etc. No character sprite visible. No dialog.\n\nScreen status: not black, not freeze completely, but has obvious graphical error in upper-middle horizontal band (grey block, misaligned tiles, palette error). So presentation is partially damaged.\n\nGive score: perhaps 4/10 or 5/10. Need to justify.\n\nWe should speak in Traditional Chinese? User used Traditional Chinese. Respond in same language: Chinese (zh-tw).\n\nWe should not hallucinate. Provide objective description.\n\nPossibly note that lower half (road, trunks) looks relatively normal, upper half has glitch.\n\nProvide 0-10 score. Say maybe 5.\n\nEnsure we mention: No crash to black, image still renders, but there is clear corruption.\n\nAdd suggestions? The prompt asks: describe what you see; whether has character/dialog/menu/image; screen normal, crash or black? Give 0-10 score.\n\nSo structure answer clearly.\n\nMaybe add note: Could be PPU / CHR glitch typical of NES.\n\nUse zh-tw.\n\nAdd note: 若 10 為完美.\n\nGive explanation of artifacts: grey overlay, corrupted tiles in sky, miscolored petals.\n\nNote: No UI elements.\n\nAlso mention pixelation is expected for NES.\n\nShould not invent character not there.\n\nProvide final score.\n\nPotential nuance: The gray area in middle is clearly a glitch: it looks like attribute table error causing wrong palette, or sprite/background layer misalignment. The sky blue area surrounded by white glitch pixels.\n\nScore: 5/10 – image recognizable but major rendering error prevents normal play.\n\nAlternatively 4/10.\n\nConsider that if it's meant to be evaluated for \"can present\", 0 = black/crash, 10 = perfect. This image is like half corrupted, so maybe 4-6. Choose 5.\n\nProvide bullet points.\n\nUser likely testing hallucination detection vs actual visual. So must be accurate.\n\nMake sure to mention there is background image (cherry blossom school road) but no character/dialog.\n\nProvide language: Traditional Chinese.\n\nMake answer concise but thorough.\n\nPossibly mention that there are small white squares with blue dots that are likely corrupted petal sprites.\n\nWe should not claim there is dialog.\n\nShould note no menu.\n\nScreen is not black, not fully frozen, but abnormal.\n\nProvide score.\n\nAdd disclaimer: Might be emulation graphics bug.\n\nLet's answer.\n\nUse friendly tone helpful AI.\n\nPossibly add note: If need further troubleshooting...\n\nEnsure we don't hallucinate copyrighted text? There's no text.\n\nProvide final answer in Chinese.\n\nProbably also include English terms? Better Chinese.\n\nUse 0-10 可呈現分數: 5/10 (or 4/10).\n\nDecide: Give 5/10.\n\nExplain reason.\n\nProbably add: 下半部大致正常，上半部嚴重破圖.\n\nMake it clear.\n\nPotential improvement: Score 6/10 if lower part intact. But choose 4.5-5. Let's give 5/10.\n\nMake answer structured.\n\nShould not claim copyrighted title.\n\nAdd note: No character stand.\n\nProceed to final.",
+              "provider_specific_fields": {
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {
+              "matched_stop": 200008
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 1344,
+          "prompt_tokens": 1420,
+          "total_tokens": 2764,
+          "completion_tokens_details": {
+            "reasoning_tokens": 908,
+            "text_tokens": 436
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "image_tokens": 1224
+          }
+        },
+        "metadata": {
+          "weight_version": "default",
+          "weight_versions": [
+            {
+              "version": "default",
+              "start": 0,
+              "end": 1344
+            }
+          ]
+        }
+      },
+      "response_text": "這張 NES 風格 galgame 背景圖，可以看到的內容如下：\n\n**1. 畫面內容描述：**\n這是一張櫻花大道的場景背景圖，採用中央透視構圖。\n*   前景是一條鋪滿粉紅色花瓣的道路，兩側排列著櫻花樹的深褐色樹幹。\n*   遠景可以看到校舍建築，兩側有藍色窗框。\n*   上方是粉紅色的櫻花樹冠和藍色的天空。\n*   畫面沒有任何人物立繪。\n\n**2. UI 元素檢查：**\n*   角色：無\n*   對話框：無\n*   選單/選項：無\n*   文字：無\n*   純背景圖片：是，這就是一張事件/場景背景 CG。\n\n**3. 畫面是否正常：**\n*   畫面並非全黑，也不是完全當機。\n*   **有明顯的顯示異常/破圖：** 畫面水平方向被切成上下兩截。\n*   下半部道路、樹幹、校舍大致正常，可辨識。\n*   上半部異常嚴重：中間約 1/3 處有一整條深灰色的橫帶覆蓋，樹冠和樹枝變成雜訊狀的褐色點，頂部天空的藍色區塊周圍有白色方塊雜訊，花瓣也變成帶藍點的白方塊。這是典型的 PPU 貼圖/調色盤錯誤。\n\n總結：圖像主體尚可辨識，但上半部繪圖錯誤，無法算是正常呈現。\n\n**可呈現分數：5 / 10**\n理由：畫面沒有黑屏，場景主題仍可辨識，但有大面積、無法忽略的破圖，屬於「可看出是什麼，但已影響正常遊玩」的狀態。如果 10 分是完美顯示，這張約為一半分數。"
+    },
+    "art/nes_test/dither/title__k12_t3-8_4x.png": {
+      "image": "art/nes_test/dither/title__k12_t3-8_4x.png",
+      "model": "muse",
+      "question": "這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。",
+      "gateway": "http://127.0.0.1:21000/v1/chat/completions",
+      "elapsed_s": 5.78,
+      "ok": true,
+      "attempt": 1,
+      "error": null,
+      "raw": {
+        "id": "6033a65bc00d4a73b018ffb4f889ed2c",
+        "created": 1798657188,
+        "model": "muse",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "這張是 NES 風格的背景 CG，畫面有明顯顯示異常，不是正常狀態。\n\n*   **內容描述：**\n    *   **圖片/背景：** 有。為一條櫻花並木道/校園大道。前景是粉紅色路面散落花瓣，兩側是一排樹幹為棕/黑色、樹冠粉紅色的櫻花樹，遠景有白色建築物，頂部可見藍天。這是典型的 Galgame 背景立繪場景。\n    *   **角色：** 無。畫面中沒有人物立繪。\n    *   **對話框：** 無。\n    *   **選單/文字：** 無。沒有選項、數值或對話文字。\n\n*   **畫面狀態：**\n    *   **是否正常：** 不正常。有嚴重的圖形錯誤。\n    *   **是否當機/全黑：** 沒有全黑，也沒有當機提示，但呈現靜態圖損。\n    *   **異常細節：** 畫面中段有一條橫向約占 1/3 的灰色色塊/破圖帶，導致該區域樹幹、樹葉顏色變成灰黑色，色盤錯亂、圖塊貼圖錯位。上段粉紅櫻花與藍天、下段粉紅路面則顏色相對正常，形成明顯的橫向切斷與疊影感，疑似 PPU 色盤或捲軸渲染錯誤。\n\n*   **可呈現分數：4 / 10**\n    *   理由：場景主體仍可辨識，不是黑屏，但中間核心區域被大面積色塊破壞，嚴重影響觀看與遊戲呈現，屬於中度至重度破圖。",
+              "role": "assistant",
+              "reasoning_content": "The image shows a glitch. Top is cherry blossoms, maybe? Bottom is a path. But there is a gray horizontal band in middle? Actually looks like graphical glitch where palette or tile corruption. The image is split: upper part with pink cherry blossoms, blue sky, bottom part with tree trunks and pink ground, middle has gray overlay? Let's describe.\n\nWe need to give 0-10 presentation score. Obviously glitched. So score low, maybe 4? Because image is not fully black, can see scene but with obvious glitch: color corruption, misaligned tiles? There's a horizontal tear.\n\nWe need to describe what we see: Is there character/dialog box/menu/picture? No character, no dialogue box, no menu. It's a background image (CG) of a cherry blossom lined avenue, likely school? Buildings on sides.\n\nScreen is not normal, there is glitch, not frozen or completely black? There is graphical artifact: a gray horizontal band covering middle third, color palette error, misrendered trees.\n\nGive 0-10 score: maybe 5/10? Need to justify.\n\nThe user asks in Chinese. So respond in Chinese.\n\nWe must describe strictly. The image is NES galgame screenshot.\n\nWe should note: No character, no dialogue box, no menu, no image? Actually there is background picture.\n\nScreen is not normal, has glitch, but not completely black or frozen? Wait frozen can't tell from static image, but not black screen.\n\nProvide presentation score.\n\nMake sure to be precise.\n\nPossibly the image is from Tokimeki Memorial? But NES? Actually could be... But description.\n\nWe should answer in Chinese (Traditional? User uses Traditional Chinese). Provide score.\n\nShould we mention pixelation is normal for NES, but the gray band is abnormal: color distortion, tile corruption.\n\nGive 0-10 score: Maybe 4/10. Since content is partially recognizable but major visual defect in center.\n\nProvide detailed description: Foreground pink road with petals, trees with brown trunks, cherry blossoms, blue sky, buildings in distance, etc.\n\nMention the glitch: Horizontal bar, color desaturation, dark silhouette mismatch.\n\nScreen not normal, not crashed? No crash message, not all black.\n\nProvide score and reasoning.\n\nEnsure format clear.\n\nUse Chinese.\n\nPossibly also note aspect ratio etc.\n\nAdd note about 8-bit pixel style.\n\nAnswer concisely but thoroughly.\n\nShould we give 0-10? Let's say 4 or 5.\n\nIf glitch is severe, 3? But image still shows scene. I'd give 4/10.\n\nExplain: Could be PPU/mapper issue.\n\nProvide final answer.\n\nMake sure not hallucinating.\n\nLanguage: Traditional Chinese as user.\n\nPotentially add bullet points: 角色, 對話框, 選單, 圖片.\n\nNo characters.\n\nNo dialog.\n\nNo menu.\n\nPicture: background CG.\n\nScreen normal? No.\n\nCrashed or black? No.\n\nScore.\n\nAdd suggestion?\n\nJust description.\n\nMake sure to comply.\n\nNo disallowed content.\n\nShould we mention copyright?\n\nNo.\n\nProceed.",
+              "provider_specific_fields": {
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {
+              "matched_stop": 200008
+            }
+          }
+        ],
+        "usage": {
+          "completion_tokens": 1028,
+          "prompt_tokens": 1420,
+          "total_tokens": 2448,
+          "completion_tokens_details": {
+            "reasoning_tokens": 641,
+            "text_tokens": 387
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "image_tokens": 1224
+          }
+        },
+        "metadata": {
+          "weight_version": "default",
+          "weight_versions": [
+            {
+              "version": "default",
+              "start": 0,
+              "end": 1028
+            }
+          ]
+        }
+      },
+      "response_text": "這張是 NES 風格的背景 CG，畫面有明顯顯示異常，不是正常狀態。\n\n*   **內容描述：**\n    *   **圖片/背景：** 有。為一條櫻花並木道/校園大道。前景是粉紅色路面散落花瓣，兩側是一排樹幹為棕/黑色、樹冠粉紅色的櫻花樹，遠景有白色建築物，頂部可見藍天。這是典型的 Galgame 背景立繪場景。\n    *   **角色：** 無。畫面中沒有人物立繪。\n    *   **對話框：** 無。\n    *   **選單/文字：** 無。沒有選項、數值或對話文字。\n\n*   **畫面狀態：**\n    *   **是否正常：** 不正常。有嚴重的圖形錯誤。\n    *   **是否當機/全黑：** 沒有全黑，也沒有當機提示，但呈現靜態圖損。\n    *   **異常細節：** 畫面中段有一條橫向約占 1/3 的灰色色塊/破圖帶，導致該區域樹幹、樹葉顏色變成灰黑色，色盤錯亂、圖塊貼圖錯位。上段粉紅櫻花與藍天、下段粉紅路面則顏色相對正常，形成明顯的橫向切斷與疊影感，疑似 PPU 色盤或捲軸渲染錯誤。\n\n*   **可呈現分數：4 / 10**\n    *   理由：場景主體仍可辨識，不是黑屏，但中間核心區域被大面積色塊破壞，嚴重影響觀看與遊戲呈現，屬於中度至重度破圖。"
+    }
+  }
+}

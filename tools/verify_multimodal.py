@@ -86,6 +86,9 @@ def call_model(gateway, model, img_b64, question, timeout):
 def extract_score(text):
     if not text:
         return None
+    if any(u in text for u in ("無法直接查看", "無法查看或分析", "無法分析圖片",
+                               "無法看到圖片", "看不到圖片", "無法讀取圖片")):
+        return None
     # look for patterns like 9/10, 9 / 10, 8分, 分數 9, 评分 9
     # priority: X/10
     m = re.search(r'(\d+)\s*/\s*10', text)
@@ -121,13 +124,24 @@ def extract_score(text):
 
 _BAD_KWS = ("全黑", "黑屏", "當機", "死機", "崩潰", "花屏", "破圖")
 _NEG = ("沒", "無", "非", "不", "未")
+# the model restating the question (是否全黑/有無當機) is not a finding
+_QUESTION = ("是否", "有無")
+# model never actually received/reasoned about the image -> invalid, not a defect
+_UNABLE = ("無法直接查看", "無法查看或分析", "無法分析圖片",
+           "無法看到圖片", "看不到圖片", "無法讀取圖片")
 # words that mean the model is describing the (expected) dialogue/UI black box,
 # not a black screen
 _REGION = ("對話框", "文字框", "文字欄", "區域", "區塊", "底部", "上方",
            "留白", "預留", "黑邊", "邊框", "遮住", "裁切", "被裁", "UI")
 
 
+def _is_unable(text):
+    return any(u in text for u in _UNABLE)
+
+
 def _clause_bad(c):
+    if any(q in c for q in _QUESTION):
+        return False  # question restatement, e.g. 「是否全黑/花屏」
     for kw in _BAD_KWS:
         idx = c.find(kw)
         if idx < 0:
@@ -147,6 +161,8 @@ def judge_normal(text):
     """
     if not text:
         return "未知"
+    if _is_unable(text):
+        return "無效(模型未收到圖)"
     import re as _re
     bad = []
     for sent in _re.split(r"[。\n;；!?！？]", text):

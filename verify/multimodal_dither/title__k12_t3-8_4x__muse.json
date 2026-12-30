@@ -1,0 +1,57 @@
+{
+  "image": "art/nes_test/dither/title__k12_t3-8_4x.png",
+  "model": "muse",
+  "question": "這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。",
+  "gateway": "http://127.0.0.1:21000/v1/chat/completions",
+  "elapsed_s": 5.78,
+  "ok": true,
+  "attempt": 1,
+  "error": null,
+  "raw": {
+    "id": "6033a65bc00d4a73b018ffb4f889ed2c",
+    "created": 1798657188,
+    "model": "muse",
+    "object": "chat.completion",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "content": "這張是 NES 風格的背景 CG，畫面有明顯顯示異常，不是正常狀態。\n\n*   **內容描述：**\n    *   **圖片/背景：** 有。為一條櫻花並木道/校園大道。前景是粉紅色路面散落花瓣，兩側是一排樹幹為棕/黑色、樹冠粉紅色的櫻花樹，遠景有白色建築物，頂部可見藍天。這是典型的 Galgame 背景立繪場景。\n    *   **角色：** 無。畫面中沒有人物立繪。\n    *   **對話框：** 無。\n    *   **選單/文字：** 無。沒有選項、數值或對話文字。\n\n*   **畫面狀態：**\n    *   **是否正常：** 不正常。有嚴重的圖形錯誤。\n    *   **是否當機/全黑：** 沒有全黑，也沒有當機提示，但呈現靜態圖損。\n    *   **異常細節：** 畫面中段有一條橫向約占 1/3 的灰色色塊/破圖帶，導致該區域樹幹、樹葉顏色變成灰黑色，色盤錯亂、圖塊貼圖錯位。上段粉紅櫻花與藍天、下段粉紅路面則顏色相對正常，形成明顯的橫向切斷與疊影感，疑似 PPU 色盤或捲軸渲染錯誤。\n\n*   **可呈現分數：4 / 10**\n    *   理由：場景主體仍可辨識，不是黑屏，但中間核心區域被大面積色塊破壞，嚴重影響觀看與遊戲呈現，屬於中度至重度破圖。",
+          "role": "assistant",
+          "reasoning_content": "The image shows a glitch. Top is cherry blossoms, maybe? Bottom is a path. But there is a gray horizontal band in middle? Actually looks like graphical glitch where palette or tile corruption. The image is split: upper part with pink cherry blossoms, blue sky, bottom part with tree trunks and pink ground, middle has gray overlay? Let's describe.\n\nWe need to give 0-10 presentation score. Obviously glitched. So score low, maybe 4? Because image is not fully black, can see scene but with obvious glitch: color corruption, misaligned tiles? There's a horizontal tear.\n\nWe need to describe what we see: Is there character/dialog box/menu/picture? No character, no dialogue box, no menu. It's a background image (CG) of a cherry blossom lined avenue, likely school? Buildings on sides.\n\nScreen is not normal, there is glitch, not frozen or completely black? There is graphical artifact: a gray horizontal band covering middle third, color palette error, misrendered trees.\n\nGive 0-10 score: maybe 5/10? Need to justify.\n\nThe user asks in Chinese. So respond in Chinese.\n\nWe must describe strictly. The image is NES galgame screenshot.\n\nWe should note: No character, no dialogue box, no menu, no image? Actually there is background picture.\n\nScreen is not normal, has glitch, but not completely black or frozen? Wait frozen can't tell from static image, but not black screen.\n\nProvide presentation score.\n\nMake sure to be precise.\n\nPossibly the image is from Tokimeki Memorial? But NES? Actually could be... But description.\n\nWe should answer in Chinese (Traditional? User uses Traditional Chinese). Provide score.\n\nShould we mention pixelation is normal for NES, but the gray band is abnormal: color distortion, tile corruption.\n\nGive 0-10 score: Maybe 4/10. Since content is partially recognizable but major visual defect in center.\n\nProvide detailed description: Foreground pink road with petals, trees with brown trunks, cherry blossoms, blue sky, buildings in distance, etc.\n\nMention the glitch: Horizontal bar, color desaturation, dark silhouette mismatch.\n\nScreen not normal, not crashed? No crash message, not all black.\n\nProvide score and reasoning.\n\nEnsure format clear.\n\nUse Chinese.\n\nPossibly also note aspect ratio etc.\n\nAdd note about 8-bit pixel style.\n\nAnswer concisely but thoroughly.\n\nShould we give 0-10? Let's say 4 or 5.\n\nIf glitch is severe, 3? But image still shows scene. I'd give 4/10.\n\nExplain: Could be PPU/mapper issue.\n\nProvide final answer.\n\nMake sure not hallucinating.\n\nLanguage: Traditional Chinese as user.\n\nPotentially add bullet points: 角色, 對話框, 選單, 圖片.\n\nNo characters.\n\nNo dialog.\n\nNo menu.\n\nPicture: background CG.\n\nScreen normal? No.\n\nCrashed or black? No.\n\nScore.\n\nAdd suggestion?\n\nJust description.\n\nMake sure to comply.\n\nNo disallowed content.\n\nShould we mention copyright?\n\nNo.\n\nProceed.",
+          "provider_specific_fields": {
+            "refusal": null
+          }
+        },
+        "provider_specific_fields": {
+          "matched_stop": 200008
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 1028,
+      "prompt_tokens": 1420,
+      "total_tokens": 2448,
+      "completion_tokens_details": {
+        "reasoning_tokens": 641,
+        "text_tokens": 387
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "image_tokens": 1224
+      }
+    },
+    "metadata": {
+      "weight_version": "default",
+      "weight_versions": [
+        {
+          "version": "default",
+          "start": 0,
+          "end": 1028
+        }
+      ]
+    }
+  },
+  "response_text": "這張是 NES 風格的背景 CG，畫面有明顯顯示異常，不是正常狀態。\n\n*   **內容描述：**\n    *   **圖片/背景：** 有。為一條櫻花並木道/校園大道。前景是粉紅色路面散落花瓣，兩側是一排樹幹為棕/黑色、樹冠粉紅色的櫻花樹，遠景有白色建築物，頂部可見藍天。這是典型的 Galgame 背景立繪場景。\n    *   **角色：** 無。畫面中沒有人物立繪。\n    *   **對話框：** 無。\n    *   **選單/文字：** 無。沒有選項、數值或對話文字。\n\n*   **畫面狀態：**\n    *   **是否正常：** 不正常。有嚴重的圖形錯誤。\n    *   **是否當機/全黑：** 沒有全黑，也沒有當機提示，但呈現靜態圖損。\n    *   **異常細節：** 畫面中段有一條橫向約占 1/3 的灰色色塊/破圖帶，導致該區域樹幹、樹葉顏色變成灰黑色，色盤錯亂、圖塊貼圖錯位。上段粉紅櫻花與藍天、下段粉紅路面則顏色相對正常，形成明顯的橫向切斷與疊影感，疑似 PPU 色盤或捲軸渲染錯誤。\n\n*   **可呈現分數：4 / 10**\n    *   理由：場景主體仍可辨識，不是黑屏，但中間核心區域被大面積色塊破壞，嚴重影響觀看與遊戲呈現，屬於中度至重度破圖。"
+}

@@ -1,0 +1,2 @@
+SUMMARY frames=108000 errors=0 programs_seen=0,1,2,3,4,5,6,7,8,9,10,11 unique_screens=295
+transitions=1901

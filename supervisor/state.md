@@ -323,3 +323,13 @@ node tools/track_game.mjs build/nesgalgam001.nes 108000 logs/p4_autoplay_30min.l
   - **修好 `tools/verify_multimodal.py` 的判定器**:改為否定語句感知(「沒有全黑」不算異常)+ 黑色 UI 區塊感知(「下方對話框全黑」不算全黑畫面),重跑得到乾淨表(僅 01_title deepseek 異常)。
 - **已 push**:commit 見下。docs `nesgalgam001.nes` md5 = `898a28ec…`。
 - 待辦:最終回歸+30分自play(A6)、Pages 環境限制、抖動品質(B6)、`FINAL_REPORT.md`。
+
+## 更新 (2026-12-30 19:11) — MASTER round 8:收尾(STOPPED,Pages 環境封鎖)
+- **A6** 已 kill(卡在輪詢永不指派的 Actions runner >5 分鐘,違反換路線原則)。它已完成的最有價值產出:**最終 ROM 30 分鐘自動遊玩** `108000 frames errors=0 programs 0..11 unique_screens 295`(`verify/p6/autoplay_30min.log`)。
+- **B6**(muse)已完成:新增 `tools/tune_dither.py`、在 `nesimg.convert` 加可調 dither 參數、`art/nes_test/dither/report.md`;建議 `k=12,t0=3,t1=8`(avg flat_noise 2.135→1.813、de00 不變、tiles -38)。**未套用**(USER_UPDATE 明示為非阻擋)。`nesimg.py` 預設行為未變。
+- **master 本回合具體產出**:
+  1. 6 張 CG 於最終 ROM 全部色偏修正,montage `verify/p6/cg_montage.png`。
+  2. 6 張 CG 逐張多模態:deepseek 全正常;muse 5/6 正常,`cg__festival` muse 回「無法查看圖片」(模型未收到圖),改名重試仍同 → gateway/model 限制,非 ROM(該圖 deepseek 8/10 且 check_render 逐像素正確)。
+  3. 再修 `tools/verify_multimodal.py`:問句重述、模型未收到圖、黑色 UI 區塊判定。
+  4. **Pages 決定性診斷**:建最小 probe repo `pages-probe-nyx`(單一 index.html)→ 同樣卡 `building` + 404;證明本環境 GitHub Pages builder/runner 不可用。已刪 probe,並把本 repo Pages 設回 `legacy main:/docs`、移除壞掉的 workflow。
+- **狀態**:`supervisor/STATUS.md` 第一行 = **STOPPED**,`supervisor/FINAL_REPORT.md` 已寫(6/7 條件通過,唯一未達 Pages 為環境因素)。

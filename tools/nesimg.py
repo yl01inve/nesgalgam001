@@ -410,7 +410,7 @@ def global_palette(srcs, backdrop=0x0F, ui_palette=True, seed=20240607,
 
 
 def convert(img, *, backdrop=0x0F, ui_palette=True, dither=True, max_banks=4,
-            palette=None):
+            palette=None, dither_k=18.0, dither_div=6.0, dither_t0=None, dither_t1=None):
     """Convert a 256x240 RGB PIL image to MMC5 mode-1 tile data.
 
     palette: if given (list of 16 NES colour numbers) use this fixed palette
@@ -439,7 +439,9 @@ def convert(img, *, backdrop=0x0F, ui_palette=True, dither=True, max_banks=4,
         palette = palette[:16]
     pal = RGB[np.array(palette, np.int64)].reshape(4, 4, 3)     # [grp][idx][rgb]
 
-    # 3: adaptive Bayer dither
+    # 3: adaptive Bayer dither (tunable, default preserves original behaviour)
+    #    original: amp=clip(sd/6,0,1), off=BAYER_NORM*18*amp
+    #    threshold variant: amp=clip((sd-t0)/(t1-t0),0,1)
     lum = src @ LUMA
     pad = np.pad(lum, 2, mode="edge")
     win = np.lib.stride_tricks.sliding_window_view(pad, (5, 5))
@@ -447,11 +449,14 @@ def convert(img, *, backdrop=0x0F, ui_palette=True, dither=True, max_banks=4,
     var = (win ** 2).mean(axis=(-1, -2)) - mean ** 2
     var = np.clip(var, 0.0, None)
     sd = np.sqrt(var)
-    amp = np.clip(sd / 6.0, 0.0, 1.0)
+    if dither_t0 is not None and dither_t1 is not None and float(dither_t1) > float(dither_t0):
+        amp = np.clip((sd - float(dither_t0)) / (float(dither_t1) - float(dither_t0)), 0.0, 1.0)
+    else:
+        amp = np.clip(sd / float(dither_div), 0.0, 1.0)
     if dither:
         yy = (np.arange(H) % 8)[:, None]
         xx = (np.arange(W) % 8)[None, :]
-        off = BAYER_NORM[yy, xx] * (18.0 * amp)
+        off = BAYER_NORM[yy, xx] * (float(dither_k) * amp)
     else:
         off = np.zeros((H, W))
     target = np.clip(src + off[..., None], 0.0, 255.0)
