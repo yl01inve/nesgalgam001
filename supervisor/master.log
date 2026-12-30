@@ -66,3 +66,27 @@ worker A3 產出後跑 `tools/build.py`(fails=0)+ jsnes 實測並更新報告;�
 `STATUS.md` 維持 `RUNNING`,回合結束。
 -- MASTER round 3 done 2026-12-30T17:48:56+00:00 status=RUNNING
 ===== MASTER ROUND 4 2026-12-30T17:58:56+00:00 =====
+回合 4 完成。摘要:
+
+## 現況判讀
+- **worker A3(deepseek,PID 3940413)存活且有實際產出**,非空轉:期間持續產生 `verify/frames/p3/text_w0.png`、`build/game_text.*`(M1 中文文字繪製驗證中)。
+- 距上次推進 <2 分鐘,無需換模型。
+
+## 本回合具體產出
+1. **CPU 自動遊玩 30 分鐘達標(重大里程碑)**
+   `node tools/track_game.mjs … 108000` → **frames=108000(=1800s=30min)、errors=0、programs_seen=0..11(6 路線+6 結局全到)、unique_screens=295**。證據凍結 `verify/p3/autoplay_30min.log`(71KB)。
+2. **網頁 demo 完成並實測**:新增 `tools/build_web.py` → `docs/`(`index.html` 自帶虛擬按鍵/自動遊玩/音效/全螢幕/存讀檔 + `nesgalgam001.nes` + `jsnes.min.js`+MIT)。本機 http.server 全部 HTTP 200;以同一份 `jsnes.min.js` 在 node 載入 ROM 跑 1200 frames 成功。
+3. **公開發佈**:建立 public repo `yl01inve/nesgalgam001`,push 1603 檔(4 commits);`README.md`、`.gitignore`、`.nojekyll`、Pages Actions workflow 齊備。token 未落地。
+4. 更新 `supervisor/STATUS.md`(RUNNING)、`state.md`、`deliverables.md`。
+
+## 卡點(交棒)
+- **圖片回顧(gallery)模式尚未實作**——`game.c` 只有 TITLE/TEXT/CHOICE/ENDING,是唯一未達 DONE 的玩法項。
+- **GitHub Pages 部署受阻(環境限制)**:legacy build 立即失敗(`Page build failed`,連 4 次),改 Actions(`build_type=workflow`)後 runner 一直 `queued` 未被撿起;`https://yl01inve.github.io/nesgalgam001/` 目前 404。repo 與 `docs/` 已就緒,待下回合換法(gh-pages 分支 / legacy 重試 / 釐清 runner 限制)。
+- FLUX 真 CG 尚未替換 placeholder;最終 A/B 雙模型多模態驗證待做。
+
+## 下一步
+A3 收尾 → 實作圖片回顧模式 → FLUX 真 CG → 最終多模態驗證 → 解 Pages 部署 → `FINAL_REPORT.md`。
+
+`STATUS.md` 維持 `RUNNING`,回合結束。
+-- MASTER round 4 done 2026-12-30T18:17:40+00:00 status=RUNNING
+===== MASTER ROUND 5 2026-12-30T18:27:40+00:00 =====

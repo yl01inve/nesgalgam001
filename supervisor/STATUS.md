@@ -1,7 +1,7 @@
 RUNNING
-階段:P3 遊戲邏輯(中文對話/標題/選項/好感度/CPU 自動遊玩)已大幅完成;P2 渲染 100%;公開 repo 已 push、Pages 已設定但建置受阻
-已完成:① CPU 自動遊玩 30 分鐘實測 108000 frames=30min、errors=0、12 programs(6 路線+6 結局)全到、295 unique screens(verify/p3/autoplay_30min.log)② GitHub 公開 repo 已 push(commit 3813dc2,含 src/tools/art/docs/README)③ 網頁 demo docs/ 已建置並以 jsnes.min.js 實測載入 ROM 1200 frames OK(tools/build_web.py)④ README.md、.nojekyll、Pages Actions workflow 已建
-卡點:① **圖片回顧(gallery)模式尚未實作**(唯一未達 DONE 的玩法項)② **GitHub Pages 建置受阻**:legacy build 立即失敗(Page build failed),改用 Actions(build_type=workflow)後 runner 一直 queued 未執行,https://yl01inve.github.io/nesgalgam001/ 目前 404 → 疑似此環境無法使用 GitHub Actions runner;repo 與 docs 已就緒,待解 ③ FLUX 真 CG 尚未替換 placeholder ④ 最終雙模型多模態驗證待做
-下一步:worker A3 收尾 → 實作圖片回顧模式 → FLUX 真 CG → 最終 A/B 多模態驗證 → 設法讓 Pages 部署成功(改 legacy 重試 / 修 workflow / 或改用 gh-pages 分支) → FINAL_REPORT.md → STATUS: DONE
-最新產物:README.md、docs/index.html、tools/build_web.py、verify/p3/autoplay_30min.log、.github/workflows/pages.yml、https://github.com/yl01inve/nesgalgam001
+階段:P4 圖片回顧模式實作中(worker A4=deepseek);P4 多模態驗收工具建置中(worker B4=muse);Pages 改走 gh-pages 分支仍受阻
+已完成:① 本回合重啟兩個 worker 且皆有實際產出——A4 已在 `src/game.c` 加入 `ST_GALLERY`(標題按 B 進入,全部 296 張可瀏覽),新 ROM md5 `48b07692a8a02ee23b55356fdbe1ee81` 開機 jsnes `errors=0`;B4 已建多模態截圖並開始寫回應 `verify/frames/p4/p4_*.png`、`verify/multimodal/frame_000030__deepseek.json`/`__muse.json` ② `docs/` 已刷新為最新文字版 ROM(md5 `bc7c02d8…`)並實測 errors=0 ③ 新增 `gh-pages` 分支(純網站檔)並把 Pages source 指到 `gh-pages:/`,重觸發建置
+卡點:① **Pages 仍無法部署**:legacy build 立即 `errored`(duration 0、Page build failed),`gh-pages` 路線亦卡 `building`(duration 0),`https://yl01inve.github.io/nesgalgam001/` 目前 404 → 研判為環境層限制 ② gallery 尚未完成與逐張驗收 ③ FLUX 圖抖動(flat_noise 偏高)品質待改 ④ 最終 A/B 多模態驗收待做
+下一步:A4 完成 gallery(需 build `records=296 fails=0`、逐張 nametable/ExRAM 比對、自動遊玩 errors=0、更新報告)→ 驗收後刷新 docs 並 push → B4 完成多模態工具與原始回應 → 抖動改善 → 最終多模態驗收 → `FINAL_REPORT.md` → STATUS: DONE
+最新產物:src/game.c(ST_GALLERY)、build/nesgalgam001.nes(48b07692)、verify/frames/p4/、verify/multimodal/、gh-pages 分支、docs/、tools/build_web.py
 預估剩餘:數小時(多回合)

@@ -130,3 +130,13 @@
   - 帳號 `yl01inve` 為 free plan、email `doziowhite@gmail.com` **已驗證**、`actions/permissions enabled=true`;故不是 email 未驗證。
 - **下一回合可嘗試的解**:① 再切回 legacy 並重觸發(有時 provisioning 後才成功);② 改 push 到 `gh-pages` 分支並把 Pages source 指到該分支;③ 檢查 Actions runner 是否有區域限制(必要時改 self-hosted,但環境內可能無法對外);④ 若確定為環境限制,把「Pages 可玩」在 `FINAL_REPORT.md` 標明為環境受限並附 repo + `docs/` 檔案與本機 http.server 實測截圖為證。
 - 本回合 worker A3(deepseek,PID 3940413)**仍存活並持續產出**(`verify/frames/p3/text_w0.png`、`build/game_text.*`),未空轉。
+
+## 更新 (2026-12-30 18:31) — MASTER round 5:換模型重啟(P4 gallery + 獨立驗收)
+- **判讀**:worker A3(deepseek)已於 18:03 完成 M1–M3 後結束(非崩潰),此後 ~24 分鐘無新進展。依合約「worker 死/無進展 → 換方法或換模型重啟」,本回合**新開兩個 worker**(皆背景 + log):
+  - **A4 = deepseek**(`logs/workerA4.log`, brief `/tmp/briefA4.txt`):實作**圖片回顧模式**。已見 `src/game.c` 新增 `ST_GALLERY`、`gallery_idx`、`gallery_glyphs`,標題按 B 進入;新 ROM md5 `48b07692a8a02ee23b55356fdbe1ee81`,jsnes 開機 180 frames `errors=0`。進行中。
+  - **B4 = muse**(`logs/workerB4.log`, brief `/tmp/briefB4.txt`):建 `tools/verify_multimodal.py` 並實際跑 deepseek/muse 兩模型。已產出 `verify/frames/p4/p4_title|dialogue|choice|cg_beach|rilu_hall|ending|ending_cg.png` 與 `verify/multimodal/frame_000030__deepseek.json`、`__muse.json`。進行中。
+- **master 本回合具體產出**:
+  1. 確認 `docs/nesgalgam001.nes` = 最新文字版 ROM(`bc7c02d8…`)並以 jsnes 實測 900 frames `errors=0`;重跑 `tools/build_web.py`。
+  2. **Pages 換路線**:建立純網站 `gh-pages` 分支(`.nojekyll, cover.png, index.html, jsnes-LICENSE.txt, jsnes.min.js, nesgalgam001.nes`),`PUT /pages` 指到 `gh-pages:/` 並重觸發 build。
+- **Pages 仍卡住(重要)**:legacy build 一律 `errored`、duration 0、`Page build failed`;`gh-pages` 這條亦卡 `building` duration 0;`https://yl01inve.github.io/nesgalgam001/` = 404。帳號 free、email 已驗證、actions enabled。研判為環境層限制(無法連上 GitHub Pages builder / runner)。repo 與網站檔皆已就緒,待環境恢復即可部署。
+- 待辦不變:gallery 驗收、docs 刷新推送、FLUX 抖動改善、最終 A/B 多模態驗收、FINAL_REPORT。
