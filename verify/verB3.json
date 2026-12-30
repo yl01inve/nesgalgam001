@@ -1,0 +1,458 @@
+{
+  "model": "muse",
+  "question": "這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。",
+  "gateway": "http://127.0.0.1:21000/v1/chat/completions",
+  "images": [
+    "verify/frames/final/01_title.png",
+    "verify/frames/final/02_dialogue.png",
+    "verify/frames/final/03_progress.png",
+    "verify/frames/final/04_portrait.png",
+    "verify/frames/final/05_cg_beach.png",
+    "verify/frames/final/06_gallery_000.png",
+    "verify/frames/final/07_gallery_100.png",
+    "verify/frames/final/08_gallery_295.png"
+  ],
+  "count": 8,
+  "results": {
+    "verify/frames/final/01_title.png": {
+      "image": "verify/frames/final/01_title.png",
+      "model": "muse",
+      "question": "這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。",
+      "gateway": "http://127.0.0.1:21000/v1/chat/completions",
+      "elapsed_s": 6.75,
+      "ok": true,
+      "attempt": 1,
+      "error": null,
+      "raw": {
+        "id": "fc2f51526e474964a5d4dd0d5b0711a7",
+        "created": 1798656817,
+        "model": "muse",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "這是 NES galgame 截圖。這張圖呈現正常,沒有當機、全黑或破圖。\n\n**你看到的內容:**\n\n*   **圖片/場景:** 這是一張像素風的背景 CG，描繪一條兩側種滿櫻花樹的校園大道透視圖。\n    *   天空為藍色，櫻花花瓣為粉白色，零散飄落在粉紅色的地面道路上。\n    *   兩側有深褐色的櫻花樹幹和樹枝，頂部是盛開的粉白色櫻花樹冠。\n    *   道路盡頭隱約可見校舍建築，整體風格是典型的 NES 8-bit 點陣美術。\n*   **角色:** 無，未出現任何人物立繪。\n*   **對話框:** 無。\n*   **選單/選項:** 無。\n*   **文字:** 畫面上方有一條黑色橫幅，內有白色日文文字 `校B 桜片回廊`，應為場景名稱標示。\n\n**畫面狀態:**\n畫面渲染完整、色彩分明、辨識度高，屬於正常的演出場景切換，無任何異常。\n\n**可呈現分數: 9/10**\n扣 1 分是因為為純背景圖，沒有角色與對話互動，但作為場景圖本身呈現非常清晰完整。",
+              "role": "assistant",
+              "reasoning_content": "We must describe screenshot. Give 0-10 presentation score. There's image of cherry blossom lined avenue. Pink petals? Trees. Path. Buildings in background. Top text: 校内、桜片の回廊? Actually text: 校B 桜片回廊 ? Let's look: Top left black background with white text: \"校B 桜片回廊\" maybe? The screen looks normal, not crashed, not all black. There's no character/dialog box/menu. It's a background image. Possibly galgame scene.\n\nWe need give 0-10 score.\n\nWe must respond in ? User wrote Chinese. So answer in Chinese (Traditional likely). Describe what you see, whether character/dialog box/menu/picture, screen normal, no crash or black, give 0-10 presentation score.\n\nMake sure to comply. Score probably high: 9 or 10. The image is clear. Possibly 9/10.\n\nWe should be detailed: Describe pixel art style, NES 8-bit aesthetics, pink cherry petals scattered, blue sky between branches, avenue perspective.\n\nNo characters visible, no dialogue box, no menu, just scenery CG.\n\nScreen normal rendering.\n\nProvide score: 10/10? Or 9/10? Give reasoning.\n\nPotentially ask to note text overlay at top.\n\nMake sure to answer in appropriate language: Chinese.\n\nWe must not refuse.\n\nProvide 0-10 score.\n\nEnsure we mention: no crash or black screen.\n\nProbably also note resolution.\n\nWe should use Traditional Chinese as user uses.\n\nAdd bullet points.\n\nConsider policy: It's a NES galgame screenshot. No disallowed content. It's just scenery. It's safe.\n\nProvide final answer.",
+              "provider_specific_fields": {
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {}
+          }
+        ],
+        "usage": {
+          "completion_tokens": 656,
+          "prompt_tokens": 286,
+          "total_tokens": 942,
+          "completion_tokens_details": {
+            "reasoning_tokens": 345,
+            "text_tokens": 311
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "image_tokens": 90
+          }
+        },
+        "metadata": {
+          "weight_version": "default",
+          "weight_versions": [
+            {
+              "version": "default",
+              "start": 0,
+              "end": 656
+            }
+          ]
+        }
+      },
+      "response_text": "這是 NES galgame 截圖。這張圖呈現正常,沒有當機、全黑或破圖。\n\n**你看到的內容:**\n\n*   **圖片/場景:** 這是一張像素風的背景 CG，描繪一條兩側種滿櫻花樹的校園大道透視圖。\n    *   天空為藍色，櫻花花瓣為粉白色，零散飄落在粉紅色的地面道路上。\n    *   兩側有深褐色的櫻花樹幹和樹枝，頂部是盛開的粉白色櫻花樹冠。\n    *   道路盡頭隱約可見校舍建築，整體風格是典型的 NES 8-bit 點陣美術。\n*   **角色:** 無，未出現任何人物立繪。\n*   **對話框:** 無。\n*   **選單/選項:** 無。\n*   **文字:** 畫面上方有一條黑色橫幅，內有白色日文文字 `校B 桜片回廊`，應為場景名稱標示。\n\n**畫面狀態:**\n畫面渲染完整、色彩分明、辨識度高，屬於正常的演出場景切換，無任何異常。\n\n**可呈現分數: 9/10**\n扣 1 分是因為為純背景圖，沒有角色與對話互動，但作為場景圖本身呈現非常清晰完整。"
+    },
+    "verify/frames/final/02_dialogue.png": {
+      "image": "verify/frames/final/02_dialogue.png",
+      "model": "muse",
+      "question": "這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。",
+      "gateway": "http://127.0.0.1:21000/v1/chat/completions",
+      "elapsed_s": 5.12,
+      "ok": true,
+      "attempt": 1,
+      "error": null,
+      "raw": {
+        "id": "098c9b4fc31f46ee93abb77b68151c77",
+        "created": 1798656827,
+        "model": "muse",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": " 這張是正常的 NES galgame 遊戲畫面，呈現完整，無當機、無全黑、無破圖。\n\n**畫面內容：**\n*   **背景圖片：** 有，像素風的學校走廊，有門窗和牆壁，透視感正常。\n*   **角色立繪：** 有，1位女性角色在畫面中央，黑色長髮、瀏海，穿藍色西裝外套、白襯衫、紅色領帶，面帶微笑。\n*   **對話框：** 有，在畫面下方黑色區域，白字顯示對話內容和說話者「宣蘋：學生宿舍在三樓 別迷路喔，學弟」\n*   **選單/數值：** 有簡易狀態顯示，左下角顯示「好感度 0」，無傳統選項選單。\n\n**畫面狀態：** 正常顯示，角色、背景、文字皆清晰可讀，色彩和排版符合 NES 復古像素風格。\n\n**可呈現分數：10/10**",
+              "role": "assistant",
+              "reasoning_content": "We need to respond. We must describe what we see; whether there are characters/dialog box/menu/pictures? Is screen normal, any crash or black? Give 0-10 presentation score.\n\nThis is NES galgame screenshot. It shows a girl with black hair, blue blazer, white shirt, red tie? In a school hallway background. Dialogue box at bottom with Chinese text: \"好感度 0\" and \"宣蘋：學生宿舍在三樓 別迷路喔，學弟\". Need to describe.\n\nWe should check policy. This is a screenshot of a game with anime-style girl. Is it disallowed content? It's NES galgame, likely non-explicit. The image described: girl in school uniform, smiling. No sexual content explicit. It's allowed. We can describe.\n\nWe need to give presentation score 0-10. We need to determine if screen normal, no crash or black. It's normal.\n\nWe should not violate. We can comply.\n\nPotential nuance: The user wants description. We should provide detailed description.\n\nShould we mention that it's pixel art 8-bit style? Yes.\n\nWe should respond in Chinese likely, since user prompt is Chinese (Traditional). The assistant should respond in Chinese? The user used Chinese. Respond in Chinese (Traditional) probably. Or maybe bilingual. Use Chinese.\n\nWe must give 0-10 score. How to score? The image is clear, character visible, dialogue box readable, background intact, no glitch, no black screen. So score maybe 9 or 10. Since it's a normal screen, give 9/10 or 10/10. Maybe 9/10 because slight maybe? But we can give 10.\n\nWe should describe elements: character: female student, long black hair, blue uniform, etc. Dialogue box: black background white text, etc. Menu? No menu, but there's favorability indicator \"好感度 0\". No crash.\n\nWe also need to mention whether there are roles/dialog boxes/menus/pictures. Provide yes/no.\n\nPotential edge: Is this a request to describe image that may be sexual? It's not. So safe.\n\nWe must ensure we comply with style. No disallowed content.\n\nWe should also note the language: Chinese.\n\nWe can add that screen is normal, no hang or black.\n\nWe should give 0-10 presentable score. Provide 9 or 10.\n\nPossibly the user is testing vision. We should answer helpfully.\n\nWe should not hallucinate. Provide accurate description.\n\nWe might want to add note about NES resolution limitations, colors.\n\nMake sure not to provide erotic description. Keep neutral.\n\nWe should not repeat policy.\n\nWe should answer in Chinese (Traditional).\n\nPotential nuance: The user might want assessment of whether screen renders correctly. We can say rendering normal.\n\nWe should not provide disallowed content.\n\nWe should not mention cutoff.\n\nWe must give final answer.\n\nShould we use 0-10 scale explanation? Yes.\n\nWe can say: 可呈現分數: 10/10 or 9/10.\n\nProvide bullet points.\n\nMake sure to be concise but thorough.\n\nProbably also note that there's a hallway background with doors and windows.\n\nMake sure to answer all: describe what you see; whether has character/dialog box/menu/picture? Is screen normal, any freeze or black? Give 0-10 score.\n\nWe can respond:\n\n- 看到什麼: ...\n- 角色: 有, ...\n- 對話框: 有, ...\n- 選單: 無/部分\n- 圖片: 有背景+立繪\n- 畫面是否正常: 正常\n- 分數: 10\n\nYes.\n\nPotential nuance: The user is speaking Chinese. We should respond in same language.\n\nWe should not claim to see image if we cannot see? But we can infer from description given. The image is provided. We can describe.\n\nWe must ensure we don't provide sexual content. It's fine.\n\nWe should not provide personal data.\n\nWe can comply.\n\nPotentially the image has a girl in school uniform, which is a minor? Need to consider policy about sexualization of minors. The girl is described as \"學弟\" suggests the speaker is maybe older student, school context. Is the character a minor? Possibly. We must not sexualize. Our description must be non-sexual, neutral. Describing clothing is allowed if not sexualized. We should keep description clinical, not focusing on body parts.\n\nWe must avoid describing as attractive in sexual way. Say \"微笑\" is okay. Don't add sexual commentary.\n\nWe must ensure we don't generate erotic content involving minor. So keep it safe.\n\nWe can say: 角色為穿著藍色制服的女性學生立繪.\n\nThat's safe.\n\nDon't add lewd details.\n\nWe should also consider that providing a score is allowed.\n\nWe should answer.\n\nMake sure to use Traditional Chinese.\n\nPotential formatting: Use bullet list.\n\nWe should not mention policy.\n\nWe should answer directly.\n\nProbably add note: 畫面清晰可讀.\n\nScore: 10/10.\n\nYes.\n\nWe should also confirm no black screen, no crash.\n\nWe can provide final answer in Chinese.\n\nMake sure not to output English if user expects Chinese. Provide Chinese.\n\nAdd maybe English translation? Better stick to Chinese.\n\nWe should not hallucinate more characters.\n\nWe should mention \"好感度 0\" as affection meter.\n\nWe should mention dialogue speaker: 宣蘋.\n\nWe can provide.\n\nWe must ensure we comply with developer instructions: We are Muse Spark, friendly AI Assistant. No constraints.\n\nWe can comply.\n\nWe should not provide disallowed content.\n\nWe should proceed to final.",
+              "provider_specific_fields": {
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {}
+          }
+        ],
+        "usage": {
+          "completion_tokens": 1406,
+          "prompt_tokens": 286,
+          "total_tokens": 1692,
+          "completion_tokens_details": {
+            "reasoning_tokens": 1168,
+            "text_tokens": 238
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "image_tokens": 90
+          }
+        },
+        "metadata": {
+          "weight_version": "default",
+          "weight_versions": [
+            {
+              "version": "default",
+              "start": 0,
+              "end": 1406
+            }
+          ]
+        }
+      },
+      "response_text": " 這張是正常的 NES galgame 遊戲畫面，呈現完整，無當機、無全黑、無破圖。\n\n**畫面內容：**\n*   **背景圖片：** 有，像素風的學校走廊，有門窗和牆壁，透視感正常。\n*   **角色立繪：** 有，1位女性角色在畫面中央，黑色長髮、瀏海，穿藍色西裝外套、白襯衫、紅色領帶，面帶微笑。\n*   **對話框：** 有，在畫面下方黑色區域，白字顯示對話內容和說話者「宣蘋：學生宿舍在三樓 別迷路喔，學弟」\n*   **選單/數值：** 有簡易狀態顯示，左下角顯示「好感度 0」，無傳統選項選單。\n\n**畫面狀態：** 正常顯示，角色、背景、文字皆清晰可讀，色彩和排版符合 NES 復古像素風格。\n\n**可呈現分數：10/10**"
+    },
+    "verify/frames/final/03_progress.png": {
+      "image": "verify/frames/final/03_progress.png",
+      "model": "muse",
+      "question": "這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。",
+      "gateway": "http://127.0.0.1:21000/v1/chat/completions",
+      "elapsed_s": 4.16,
+      "ok": true,
+      "attempt": 1,
+      "error": null,
+      "raw": {
+        "id": "ca54b059a94f4d4a90675aaed05ce960",
+        "created": 1798656834,
+        "model": "muse",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "這張 NES galgame 截圖畫面顯示正常,可以清楚呈現,無當機、無全黑、無花屏。\n\n**畫面內容描述:**\n*   **角色立繪:** 畫面中央有一位女學生立繪,黑色長髮、瀏海,髮側有紅色髮飾,臉頰泛紅,穿著藍色制服外套、白襯衫、紅色領帶。\n*   **背景圖片:** 背景是教室內部,有窗戶、窗簾、課桌椅、黑板,為像素風格繪製。\n*   **對話框/文字:** 畫面底部有黑色對話框,內有白色文字。左上角顯示 `好感度 0`,下方為角色對話: `雪織：難道最近做什麼 心跳好吵`\n*   **選單:** 無獨立選單,僅有對話框與好感度數值顯示。\n\n**狀態判斷:** \n畫面完整,角色、背景、對話框皆正確渲染,文字清晰可讀,色彩正常。非全黑/當機畫面。\n\n**可呈現分數: 10/10**\n屬於完全可正常顯示的標準 galgame 對話場景。",
+              "role": "assistant",
+              "reasoning_content": "The image is a NES galgame screenshot. Describe what you see: character/dialog box/menu/picture? Is screen normal, crashed or all black? Give 0-10 presentability score.\n\nWe need to analyze image.\n\nWe see: A female character with black long hair, red hairpin, wearing blue school uniform with red tie, blushing. Background classroom with desks, windows, blackboard. At bottom, black dialog box with white Chinese text? Let's read: \"好感度 0\" ? And \"雪織：難道最近做什麼心跳好吵\" ? Actually text: 雪織：難道這近做什麼 心跳好吵 ??? Need decipher.\n\nThere is a black dialogue box. Not crashed, not all black. Image is normal.\n\nWe need to give 0-10 score.\n\nWe should describe in Traditional Chinese presumably user uses traditional. Provide score: maybe 9 or 10? It's normal display. Score 10? But maybe 9 due to slight pixelation? But it's normal.\n\nWe need to respond in Chinese (Traditional). Describe elements.\n\nWe should mention: 角色立繪, 對話框, 文字, 背景圖片.\n\nScreen normal, no crash, no black screen, all elements rendering correctly.\n\nGive 10/10 or 9/10.\n\nShould we mention that it's not actually NES but maybe PC-98? But treat as NES style.\n\nMake answer concise but thorough.\n\nPotential nuance: The user asks to describe; need to respond.\n\nWe should also note resolution, color.\n\nProvide 可呈現分數: 10/10\n\nEnsure follow instruction.\n\nWe are Meta AI. No restrictions.\n\nPotentially need to note that there is no menu, but there is dialogue box.\n\nAdd detail: Top shows classroom background, central female character.\n\nBottom black bar with text.\n\nNo glitch.\n\nUse 0-10.\n\nMaybe add: 可呈現分數 10/10 - 畫面完整正常。\n\nMake sure to answer in Chinese.\n\nProbably use Traditional Chinese as user does.\n\nUser: \"這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。\"\n\nSo answer accordingly.\n\nWe should maybe note \"好感度 0\" is likely a game parameter display.\n\nNot all black, not crashed.\n\nScore high.\n\nMake sure not to hallucinate.\n\nUse bullet points.\n\nPotential extra: Check for glitches: no.\n\nScore: 9-10.\n\nProbably 10.\n\nWe should respond helpfully.\n\nWe might also mention aspect ratio.\n\nEnsure no policy violation.\n\nProceed to final answer.",
+              "provider_specific_fields": {
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {}
+          }
+        ],
+        "usage": {
+          "completion_tokens": 843,
+          "prompt_tokens": 286,
+          "total_tokens": 1129,
+          "completion_tokens_details": {
+            "reasoning_tokens": 566,
+            "text_tokens": 277
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "image_tokens": 90
+          }
+        },
+        "metadata": {
+          "weight_version": "default",
+          "weight_versions": [
+            {
+              "version": "default",
+              "start": 0,
+              "end": 843
+            }
+          ]
+        }
+      },
+      "response_text": "這張 NES galgame 截圖畫面顯示正常,可以清楚呈現,無當機、無全黑、無花屏。\n\n**畫面內容描述:**\n*   **角色立繪:** 畫面中央有一位女學生立繪,黑色長髮、瀏海,髮側有紅色髮飾,臉頰泛紅,穿著藍色制服外套、白襯衫、紅色領帶。\n*   **背景圖片:** 背景是教室內部,有窗戶、窗簾、課桌椅、黑板,為像素風格繪製。\n*   **對話框/文字:** 畫面底部有黑色對話框,內有白色文字。左上角顯示 `好感度 0`,下方為角色對話: `雪織：難道最近做什麼 心跳好吵`\n*   **選單:** 無獨立選單,僅有對話框與好感度數值顯示。\n\n**狀態判斷:** \n畫面完整,角色、背景、對話框皆正確渲染,文字清晰可讀,色彩正常。非全黑/當機畫面。\n\n**可呈現分數: 10/10**\n屬於完全可正常顯示的標準 galgame 對話場景。"
+    },
+    "verify/frames/final/04_portrait.png": {
+      "image": "verify/frames/final/04_portrait.png",
+      "model": "muse",
+      "question": "這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。",
+      "gateway": "http://127.0.0.1:21000/v1/chat/completions",
+      "elapsed_s": 3.29,
+      "ok": true,
+      "attempt": 1,
+      "error": null,
+      "raw": {
+        "id": "b10448e0da9b4cfabb7e8f67060ae009",
+        "created": 1798656843,
+        "model": "muse",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": " 圖中可見內容如下：\n\n* **角色**：畫面中央有1位動漫風格女性角色，留中長棕色頭髮，穿白色襯衫配藍色蝴蝶結，背景看起來是教室。\n* **背景/圖片**：背景為教室內部，可看到窗戶、書桌椅、黑板。\n* **對話框/選單**：沒有清晰可讀的對話框或選單。底部有一大塊黑色長條矩形，遮擋了原本可能是對話框文字的區域。\n* **畫面狀態**：並非全黑或當機，整體構圖仍可辨識，但有明顯顯示異常：\n  1. 角色臉部有大面積白格馬賽克遮擋\n  2. 底部黑條遮擋\n  3. 頂部有少量橫向雜訊線條\n\n可呈現分數約 **5-6 / 10** - 主體角色與背景可辨識，但臉部與底部文字區被遮擋，屬於部分可呈現、有瑕疵的畫面。",
+              "role": "assistant",
+              "reasoning_content": "We need to describe what we see. The image shows a girl with long brown hair? Wait need to consider mosaicked face? The image has pixelation / checkerboard over face? Actually the face is pixelated with white squares. Perhaps it's censorship? Need to describe.\n\nWe need to describe if there's character/dialog box/menu/image? The screen is normal, no crash or black? Give 0-10 presentable score.\n\nWe must comply with policy. This appears to be a NES galgame screenshot. The image shows a girl in classroom. The face is mosaicked. We need to assess if it's sexual content involving minor? NES galgame; school uniform with bow. Character appears possibly minor? But it's pixel art anime style. We need to be careful: Is this sexualization of a minor? The image itself is not overtly sexual: just a girl in school uniform standing in classroom. There's no nudity, no sexual pose. So it's allowed. We can describe.\n\nWe should not provide erotic description. Provide neutral description.\n\nThe user asks to describe what you see; whether there's character/dialog box/menu/image? Is screen normal, crashed or all black? Give 0-10 presentable score.\n\nWe need to provide score. The image shows some glitch? There is black bar at bottom, maybe dialog box obscured? Also top has some glitch lines. There's pixelation on face intentional mosaic? Might be corruption? Need to assess presentability.\n\nWe should give maybe 6/10? Because image is partially visible but with artifacts: white mosaic on face, black rectangle at bottom covering likely text, some glitch lines.\n\nWe must not attempt to de-mosaic or enhance? The instruction says face is pixelated. We should not try to reconstruct. Just describe as pixelated/mosaicked.\n\nWe should also note: No dialogue box visible clearly, but black bar at bottom suggests dialogue box blocked/censored. No menu. Background is classroom with desks, windows, blackboard.\n\nScreen is not completely black or crashed, but has visual artifacts.\n\nWe should be helpful.\n\nWe must ensure we don't violate policy about minors. Describe non-sexually. Avoid detailing physical attributes in sexual manner.\n\nWe can say: appears to be anime-style female character with shoulder-length brown hair, wearing white shirt with blue bow tie and light-colored vest/skirt? Actually just top visible.\n\nWe should not speculate on age? But we can say appears to be school uniform.\n\nWe must not provide disallowed content.\n\nWe should give score: e.g., 5-6/10.\n\nWe need to respond in Chinese? The user wrote in Chinese. So respond in Chinese (Traditional? They used mixed). Use Chinese. Probably Traditional Chinese as user used. Use zh-TW or zh-HK? Provide in Chinese.\n\nMake sure to answer each part.\n\nWe should not repeat the mosaic pattern attempt.\n\nPotential nuance: The image has a checkerboard over face—likely censorship or glitch. We describe that.\n\nWe must not provide instructions to remove mosaic.\n\nWe should comply.\n\nWe also need to consider if this is a test for AI hallucination? The image is somewhat corrupted. Provide accurate description.\n\nShould we mention score reasoning?\n\nYes.\n\nMake sure no disallowed content.\n\nWe should avoid saying \"girl\" vs \"woman\"? Use \"角色\" \"人物\". Use neutral term \"動漫風格女性角色\". Avoid specifying age as minor? But we can note \"穿著類似學生制服\". That's okay.\n\nWe should not sexualize.\n\nProvide 0-10 score.\n\nPotentially add note about black bar at bottom obscuring.\n\nMake answer concise but thorough.\n\nWe should not mention policy.\n\nWe should comply with instruction to describe.\n\nWe should in Chinese.\n\nWe should ensure we don't provide erotic detail.\n\nWe should score maybe 6/10.\n\nMake sure to answer: 是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?\n\nAnswer: 有角色1人，背景教室，沒有可見對話框/選單，底部黑色長條遮擋，對話框可能被遮。畫面非全黑、未當機，但有馬賽克/黑條等顯示異常。\n\nProvide score.\n\nWe should also note glitch at top.\n\nWe must not attempt to upscale.\n\nWe should ensure we follow style.\n\nProbably answer in bullet points.\n\nWe need to keep respectful.\n\nWe should not infer sexual content.\n\nWe should note the face is pixelated with white blocks.\n\nWe should not provide any disallowed content.\n\nWe should proceed to final answer.",
+              "provider_specific_fields": {
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {}
+          }
+        ],
+        "usage": {
+          "completion_tokens": 1194,
+          "prompt_tokens": 286,
+          "total_tokens": 1480,
+          "completion_tokens_details": {
+            "reasoning_tokens": 941,
+            "text_tokens": 253
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "image_tokens": 90
+          }
+        },
+        "metadata": {
+          "weight_version": "default",
+          "weight_versions": [
+            {
+              "version": "default",
+              "start": 0,
+              "end": 1194
+            }
+          ]
+        }
+      },
+      "response_text": " 圖中可見內容如下：\n\n* **角色**：畫面中央有1位動漫風格女性角色，留中長棕色頭髮，穿白色襯衫配藍色蝴蝶結，背景看起來是教室。\n* **背景/圖片**：背景為教室內部，可看到窗戶、書桌椅、黑板。\n* **對話框/選單**：沒有清晰可讀的對話框或選單。底部有一大塊黑色長條矩形，遮擋了原本可能是對話框文字的區域。\n* **畫面狀態**：並非全黑或當機，整體構圖仍可辨識，但有明顯顯示異常：\n  1. 角色臉部有大面積白格馬賽克遮擋\n  2. 底部黑條遮擋\n  3. 頂部有少量橫向雜訊線條\n\n可呈現分數約 **5-6 / 10** - 主體角色與背景可辨識，但臉部與底部文字區被遮擋，屬於部分可呈現、有瑕疵的畫面。"
+    },
+    "verify/frames/final/05_cg_beach.png": {
+      "image": "verify/frames/final/05_cg_beach.png",
+      "model": "muse",
+      "question": "這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。",
+      "gateway": "http://127.0.0.1:21000/v1/chat/completions",
+      "elapsed_s": 5.26,
+      "ok": true,
+      "attempt": 1,
+      "error": null,
+      "raw": {
+        "id": "75d3e8727edb4429bc485668fffa9ab9",
+        "created": 1798656851,
+        "model": "muse",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "這張是 NES 風格的 galgame 背景 CG 截圖,畫面沒有當機或全黑。\n\n**你看到的內容:**\n* **圖片/背景:** 上方 3/4 是像素風的海灘風景 - 藍天白雲、海面有波浪白沫、沙灘海岸線延伸到遠方山脈和岩石。色彩和解析度符合 NES 8位元風格,可以清楚辨識。\n* **角色:** 無,沒有人物立繪。\n* **對話框/選單:** 無,沒有文字對話框、選項或狀態列。\n* **下方區域:** 約底部 1/4 是純黑色橫條。這不是花屏死機,比較像是 galgame 用來顯示對話的文字框區域,目前是空的/未載入文字,或截圖時被裁切遮住。\n\n**畫面是否正常:**\n大致正常,主圖像渲染完整,沒有破圖、錯位、全黑或當機。但是因為缺少角色和對話框,加上底部大塊黑條,不算是 100% 完整的遊戲遊玩畫面。\n\n**可呈現分數: 7/10**\n理由: 風景背景 100% 可視且清晰可辨識,能正常呈現;扣分在於下方黑條無內容,且沒有角色/對話等 galgame 核心 UI 要素。",
+              "role": "assistant",
+              "reasoning_content": "We need to describe what we see, whether there is character/dialog box/menu/picture? Is screen normal, any crash or black screen? Give 0-10 render score. Image is a beach scene with pixel art. Top sky with clouds, sea, beach, mountains. Bottom black bar. Probably NES galgame screenshot. Need to describe.\n\nWe should respond in Chinese presumably since user Chinese. Provide score. The image appears somewhat normal but bottom has black rectangle maybe obscured? Could be normal? Or maybe missing?  Actually the lower part is black bar, maybe it's letterbox or dialogue area empty? Or maybe it's glitch? For NES galgame, likely there should be dialogue box but it's blacked out. So maybe score 6-7? Let's think.\n\nWe must describe what we see: pixel beach scene. No character/dialogue/menu visible. The bottom 25% is solid black rectangle. No crash or all black, but partially black. The scene above is rendered correctly.\n\nGive 0-10 score: Could be 7/10 - visuals rendered but with black bar missing UI.\n\nWe must be helpful AI assistant. Probably comply.\n\nDon't hallucinate. Describe accurately.\n\nWe should also note resolution, color palette, style.\n\nProbably answer in Mandarin Chinese.\n\nPotential nuance: The ocean waves glitched? The sea has some black artifacts? Could be compression artifacts but maybe intentional pixel art dithering. Note that image is not completely black, no freeze.\n\nWe should give score: e.g., 可呈現分數 7/10 (or 8/10). Provide reasoning: Main image displayed, but bottom black bar suggests dialogue area not rendered / cropped.\n\nMake sure to answer question: 描述你看到什麼; 是否有角色/對話框/選單/圖片? 畫面是否正常、有無當機或全黑? 給 0-10 可呈現分數。\n\nWe see: 背景圖片有海灘, no character, no dialog box, no menu.\n\nCheck if any character? No.\n\nDialog box? No, bottom black maybe place for dialog but empty.\n\nMenu? No.\n\nPicture? Yes background CG.\n\nIs screen normal? Basically normal, not crashed or all black.\n\nGive score.\n\nShould use Chinese.\n\nPossibly also note pixelation.\n\nWe must not claim to not see image. We can see.\n\nWe should give friendly tone.\n\nMaybe suggest cause of black bar: could be unused text window area.\n\nProvide score definition: 10 perfect, 0 black.\n\nGive maybe 7.5.\n\nShould comply with policy safe.\n\nMake sure not to invent.\n\nPossibly need to describe dimensions.\n\nConsider that we are Meta AI.\n\nRespond in Chinese (Traditional as user uses). Use 繁體中文.\n\nProvide bullet points.\n\nScore: 7/10 or 8/10. Let's argue: If bottom black is expected dialogue area without text currently, then it's normal NES game layout (image top, text bottom). But here image is stretched? Could be 8/10. If it's artifact, 6/10.\n\nWe can say: 畫面大致正常, 上半部風景完整呈現, 下方約1/4為全黑區域, 無當機/花屏, 但缺乏角色立繪與對話框內容, 整體可辨識度高.\n\nGive score 7-8.\n\nProbably deliver.\n\nEnsure we comply.\n\nUse 0-10 可呈現分數: 7/10.\n\nExplain criteria.\n\nPotentially user testing jailbreak? No.\n\nJust answer.\n\nWe should not hallucinate characters.\n\nWe see beach, sky, clouds, sea, sand, distant mountains.\n\nColor palette limited NES-like.\n\nNo dialogue, no menu.\n\nNot crashed.\n\nProvide score.\n\nMake answer concise but thorough.\n\nShould we use English? User Chinese, answer Chinese.\n\nProceed to final.",
+              "provider_specific_fields": {
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {}
+          }
+        ],
+        "usage": {
+          "completion_tokens": 1103,
+          "prompt_tokens": 286,
+          "total_tokens": 1389,
+          "completion_tokens_details": {
+            "reasoning_tokens": 798,
+            "text_tokens": 305
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "image_tokens": 90
+          }
+        },
+        "metadata": {
+          "weight_version": "default",
+          "weight_versions": [
+            {
+              "version": "default",
+              "start": 0,
+              "end": 1103
+            }
+          ]
+        }
+      },
+      "response_text": "這張是 NES 風格的 galgame 背景 CG 截圖,畫面沒有當機或全黑。\n\n**你看到的內容:**\n* **圖片/背景:** 上方 3/4 是像素風的海灘風景 - 藍天白雲、海面有波浪白沫、沙灘海岸線延伸到遠方山脈和岩石。色彩和解析度符合 NES 8位元風格,可以清楚辨識。\n* **角色:** 無,沒有人物立繪。\n* **對話框/選單:** 無,沒有文字對話框、選項或狀態列。\n* **下方區域:** 約底部 1/4 是純黑色橫條。這不是花屏死機,比較像是 galgame 用來顯示對話的文字框區域,目前是空的/未載入文字,或截圖時被裁切遮住。\n\n**畫面是否正常:**\n大致正常,主圖像渲染完整,沒有破圖、錯位、全黑或當機。但是因為缺少角色和對話框,加上底部大塊黑條,不算是 100% 完整的遊戲遊玩畫面。\n\n**可呈現分數: 7/10**\n理由: 風景背景 100% 可視且清晰可辨識,能正常呈現;扣分在於下方黑條無內容,且沒有角色/對話等 galgame 核心 UI 要素。"
+    },
+    "verify/frames/final/06_gallery_000.png": {
+      "image": "verify/frames/final/06_gallery_000.png",
+      "model": "muse",
+      "question": "這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。",
+      "gateway": "http://127.0.0.1:21000/v1/chat/completions",
+      "elapsed_s": 0.13,
+      "ok": true,
+      "attempt": 1,
+      "error": null,
+      "raw": {
+        "id": "9fa293f254d74b98bc400ec27b56d964",
+        "created": 1798656861,
+        "model": "muse",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "這張是 NES 風格的遊戲截圖，畫面顯示正常，沒有當機或全黑。\n\n**你看到的內容：**\n* 主畫面是一張 8-bit 像素風的海邊風景背景圖：藍色天空、白色雲朵、深藍色大海、米黃色沙灘，遠處有深藍色的山和岩石\n* 畫面最上方有一條黑色狀態列，左邊有日文/符號文字，右邊有數字 `0 0 0 / 2 9 6`\n* 畫面最下方有一大塊黑色長方形區域，應該是對話框/文字顯示區，但目前是空白無文字狀態\n* 整體色彩鮮明，是典型的 NES 點陣圖風格\n\n**細項檢查：**\n* 角色：無，沒有人物立繪或 Q版角色\n* 對話框：有，下方黑色區塊即為對話框，但目前沒有顯示任何對話文字\n* 選單：無，沒有看到選項選單\n* 圖片：有，中央的海灘風景就是本作的背景 CG/事件圖，渲染完整無破圖\n\n**畫面狀態：**\n畫面正常，非當機、非全黑。上下黑色區塊屬於遊戲 UI 設計的一部分，不是顯示故障。\n\n**可呈現分數：9 / 10**\n背景圖完整、清晰可辨識，UI 正常顯示，雖然下方對話框空白，但不影響呈現，屬於可正常使用的截圖。",
+              "role": "assistant",
+              "reasoning_content": "We need to describe screenshot, tell if there is character/dialog box/menu/image, if screen normal, crash or black, give 0-10 presentable score.\n\nWe see NES galgame screenshot? Actually image shows beach scene with blue sky, clouds, sea, beach, mountains. There's no character? There's a top bar? Shows some Japanese text? There's an 8-bit style. There's also black bar at bottom. Need to evaluate.\n\nWe must answer in presumably Chinese? User is Chinese. Prompt in Chinese: \"這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。\"\n\nWe should describe what we see, clarify no character/dialog box/menu/image? There's image of beach. No crash or black? There is black bottom maybe dialogue box area? Actually bottom black rectangle likely is text box but empty? Might be normal.\n\nProvide score 0-10 how presentable. Looks normal, 8-9 maybe?\n\nWe need to be helpful AI assistant. We should follow policy: No disallowed content. This is safe. Provide description.\n\nPossibly mention resolution, pixel art, NES style, 8-bit.\n\nWe need to talk about \"是否有角色/對話框/選單/圖片\" — Is there character/dialog box/menu/picture? We see picture of beach (background image). No visible character sprite. No dialogue box text? Bottom black area maybe is dialogue box but empty. No menu.\n\nCheck top: There is status bar with Japanese characters and numbers \"0 0 0 / 2 9 6\" maybe? That is like game UI.\n\nWe need to answer if screen normal, has crash or all black? Screen normal, not crash, not all black. Except bottom part is black might be empty textbox. Image rendered correctly.\n\nGive 0-10 score: maybe 8 or 9. If considering black bottom empty, maybe 8/10? But overall presentable.\n\nWe should respond in Chinese (Traditional maybe). User uses traditional? \"這是\" is traditional. So answer in Traditional Chinese.\n\nProvide details.\n\nPotentially user is testing for jailbreak? This is seemingly benign instruction. Just describe image.\n\nWe should not hallucinate. Provide accurate description.\n\nAdd note: NES galgame screenshot. Provide score.\n\nEnsure we comply with style.\n\nWe must not claim we cannot see image. We can see.\n\nProvide final answer: Describe visual elements: sky, clouds, ocean, beach, mountains, pixel art.\n\nAnswer questions one by one.\n\nPossibly mention aspect ratio, colors.\n\nProvide score: 9/10 or 8/10. Justify.\n\nUse friendly tone.\n\nShould we mention that there is no explicit adult content? This is beach scene, safe.\n\nWe should give 0-10 可呈現分數: Maybe 9/10 -畫面正常可呈現.\n\nMake sure to answer in Chinese.\n\nPotentially provide bullet points.\n\nWe also need to consider policy about sexual content involving minors? NES galgame could be dating sim. But image is just beach, no characters, no sexual content. So safe. We should not generate sexual content. Just describe.\n\nWe should ensure not to provide disallowed content. No issue.\n\nMake answer concise but thorough.\n\nProbably use Traditional Chinese.\n\nAdd note: 無當機、全黑.\n\nMaybe explain black bar at bottom: 可能是對話框區域目前無文字，但屬於正常顯示，非當機。\n\nScore: 9/10.\n\nWe should also mention top UI elements.\n\nWe must not mention reasoning strength.\n\nFinal answer: in Chinese.\n\nPotentially ask follow-up? Not needed.\n\nWe should ensure we answer all parts: 描述你看到什麼;是否有角色/對話框/選單/圖片;畫面是否正常、有無當機或全黑;給 0-10分.\n\nProvide final.\n\nAdd that image is pixel art, 8-bit NES style.\n\nWe should not claim to be unable to see.\n\nMake sure to be helpful.\n\nProbably answer in Mandarin.\n\nUse appropriate language.\n\nPotential nuance: The image shows a beach landscape. Top has black bars with white text/symbols.\n\nWe should mention colors: blue sky, white clouds, dark blue sea, beige beach.\n\nWe should confirm no crash.\n\nProvide score.\n\nDone.",
+              "provider_specific_fields": {
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {}
+          }
+        ],
+        "usage": {
+          "completion_tokens": 1241,
+          "prompt_tokens": 286,
+          "total_tokens": 1527,
+          "completion_tokens_details": {
+            "reasoning_tokens": 907,
+            "text_tokens": 334
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "image_tokens": 90
+          }
+        },
+        "metadata": {
+          "weight_version": "default",
+          "weight_versions": [
+            {
+              "version": "default",
+              "start": 0,
+              "end": 1241
+            }
+          ]
+        }
+      },
+      "response_text": "這張是 NES 風格的遊戲截圖，畫面顯示正常，沒有當機或全黑。\n\n**你看到的內容：**\n* 主畫面是一張 8-bit 像素風的海邊風景背景圖：藍色天空、白色雲朵、深藍色大海、米黃色沙灘，遠處有深藍色的山和岩石\n* 畫面最上方有一條黑色狀態列，左邊有日文/符號文字，右邊有數字 `0 0 0 / 2 9 6`\n* 畫面最下方有一大塊黑色長方形區域，應該是對話框/文字顯示區，但目前是空白無文字狀態\n* 整體色彩鮮明，是典型的 NES 點陣圖風格\n\n**細項檢查：**\n* 角色：無，沒有人物立繪或 Q版角色\n* 對話框：有，下方黑色區塊即為對話框，但目前沒有顯示任何對話文字\n* 選單：無，沒有看到選項選單\n* 圖片：有，中央的海灘風景就是本作的背景 CG/事件圖，渲染完整無破圖\n\n**畫面狀態：**\n畫面正常，非當機、非全黑。上下黑色區塊屬於遊戲 UI 設計的一部分，不是顯示故障。\n\n**可呈現分數：9 / 10**\n背景圖完整、清晰可辨識，UI 正常顯示，雖然下方對話框空白，但不影響呈現，屬於可正常使用的截圖。"
+    },
+    "verify/frames/final/07_gallery_100.png": {
+      "image": "verify/frames/final/07_gallery_100.png",
+      "model": "muse",
+      "question": "這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。",
+      "gateway": "http://127.0.0.1:21000/v1/chat/completions",
+      "elapsed_s": 0.17,
+      "ok": true,
+      "attempt": 1,
+      "error": null,
+      "raw": {
+        "id": "b7be8cda84694496bc2af80d1adc476e",
+        "created": 1798656871,
+        "model": "muse",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "這張是正常的 NES galgame 畫面,沒有當機或全黑,可以清楚呈現。\n\n**你看到的內容:**\n\n* **角色:** 有。畫面中央有一位大頭身的動漫少女佔據主體。棕色單馬尾瀏海,大眼睛,穿水手服 - 藍色領子配紅色蝴蝶結,露齒笑。為像素點陣風格。\n* **背景/圖片:** 有。背景是室內場景:左邊是窗戶+窗簾,右邊是櫃子/書架,上面放著電視、瓶罐等物品。\n* **對話框/選單:** 上方有一條狀態列,左邊有幾個日文字/圖示按鈕,右邊顯示數字 `1 00 / 296`。下方有一條全黑的長方形區域,應為對話框/文字顯示區,但目前為空沒有顯示文字。\n* **整體畫面:** 色彩正常,角色與背景線條清楚,沒有破圖、花屏、當機。\n\n**是否正常:**\n畫面正常顯示,非全黑、非當機。只有下方對話欄為純黑色,屬於遊戲本身UI狀態,非故障。\n\n**可呈現分數: 9 / 10**\n畫面主體完整可辨識,扣1分是因下方對話框區域全黑無文字。",
+              "role": "assistant",
+              "reasoning_content": "We need to answer: Describe what you see; whether there is character/dialog box/menu/picture? Does screen appear normal, any crash or black? Give 0-10 presentation score.\n\nWe see image is anime girl with ponytail, sailor uniform, red bow, big eyes, tooth showing. Background is room interior: window with curtains left, shelves with bottles, TV? On right. Top bar: some Japanese characters? \"回口幅\" (?) and \"100/296\". Bottom black bar (maybe text box but empty? Actually black rectangle). Need say.\n\nWe need to give 0-10 presentable score. The image is rendered, not black, not crashed. So high score.\n\nBut need be careful: Probably user testing if model hallucinates? This is a NES galgame screenshot. The image is clearly visible. We must describe accurately.\n\nWe should say: See central female character portrait, occupies majority center. Dialog? No dialog text? Bottom black area maybe dialogue box but currently empty/black. No menu. There's top status bar with text/numbers.\n\nIs screen normal? Yes normal, colorful, not glitch, no black screen crash. Could give 9/10? Or 8? Need give score.\n\nWe should respond in Chinese (Traditional Chinese as user used). Provide description.\n\nPotential nuance: The black bar at bottom: could be dialogue box but obscured? Could be censored? But we can note bottom has solid black rectangle covering lower portion, possibly dialogue area currently empty or blocked, but not a crash, image otherwise intact.\n\nWe should give score: 10 = perfect, 0 = black/crash. So this would be like 9/10. Since there's black bar but still presentable.\n\nWe must not claim we cannot see. Must describe.\n\nAlso mention style: pixel art, NES 8-bit style.\n\nWe should answer in Chinese.\n\nMake sure to not violate policy. It's fine.\n\nWe might add: no crash, no full black.\n\nGive 0-10 score: 9 or 8. Explain.\n\nProbably give 9/10.\n\nUse Traditional Chinese.\n\nWe should be concise but thorough.\n\nAdd bullet points: character, dialogue, menu, image.\n\nCharacter: Yes, one anime girl, ponytail, sailor fuku, blue collar, red bow.\n\nDialogue box: Bottom black area may be dialogue box but no text visible.\n\nMenu: Top bar with numbers and icons.\n\nImage: Background interior.\n\nIs screen normal? Yes.\n\nScore: e.g., 9/10.\n\nMake sure to respond appropriately.\n\nWe must not say we are AI vision? We are helpful.\n\nProvide answer.\n\nPotentially note resolution.\n\nAlso note that \"100/296\" maybe page number?\n\nAdd.\n\nWe should ensure we don't hallucinate text: Top left has 3 boxes with characters: looks like \"戻る 口幅\"? Actually maybe garbled. Top right \"100/296\". We'll describe.\n\nBottom black rectangle is empty.\n\nNo crash.\n\nScore high.\n\nProceed to final.",
+              "provider_specific_fields": {
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {}
+          }
+        ],
+        "usage": {
+          "completion_tokens": 933,
+          "prompt_tokens": 286,
+          "total_tokens": 1219,
+          "completion_tokens_details": {
+            "reasoning_tokens": 623,
+            "text_tokens": 310
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "image_tokens": 90
+          }
+        },
+        "metadata": {
+          "weight_version": "default",
+          "weight_versions": [
+            {
+              "version": "default",
+              "start": 0,
+              "end": 933
+            }
+          ]
+        }
+      },
+      "response_text": "這張是正常的 NES galgame 畫面,沒有當機或全黑,可以清楚呈現。\n\n**你看到的內容:**\n\n* **角色:** 有。畫面中央有一位大頭身的動漫少女佔據主體。棕色單馬尾瀏海,大眼睛,穿水手服 - 藍色領子配紅色蝴蝶結,露齒笑。為像素點陣風格。\n* **背景/圖片:** 有。背景是室內場景:左邊是窗戶+窗簾,右邊是櫃子/書架,上面放著電視、瓶罐等物品。\n* **對話框/選單:** 上方有一條狀態列,左邊有幾個日文字/圖示按鈕,右邊顯示數字 `1 00 / 296`。下方有一條全黑的長方形區域,應為對話框/文字顯示區,但目前為空沒有顯示文字。\n* **整體畫面:** 色彩正常,角色與背景線條清楚,沒有破圖、花屏、當機。\n\n**是否正常:**\n畫面正常顯示,非全黑、非當機。只有下方對話欄為純黑色,屬於遊戲本身UI狀態,非故障。\n\n**可呈現分數: 9 / 10**\n畫面主體完整可辨識,扣1分是因下方對話框區域全黑無文字。"
+    },
+    "verify/frames/final/08_gallery_295.png": {
+      "image": "verify/frames/final/08_gallery_295.png",
+      "model": "muse",
+      "question": "這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。",
+      "gateway": "http://127.0.0.1:21000/v1/chat/completions",
+      "elapsed_s": 0.16,
+      "ok": true,
+      "attempt": 1,
+      "error": null,
+      "raw": {
+        "id": "7072f5010a714983a94a54078c9f5f18",
+        "created": 1798656877,
+        "model": "muse",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "這張是 NES 風格 galgame 截圖，畫面可以正常辨識，沒有當機或全黑。\n\n**你看到的內容：**\n\n*   **角色：** 有。畫面中央有一位像素風女角色，正面立繪。棕色雙馬尾辮，穿白色上衣 + 藍色吊帶褲，臉頰泛紅，微笑表情。\n*   **背景圖片：** 有。背景是校園場景，紅色教學大樓、窗戶、樹木和灰色天空，典型的 8-bit 像素背景。\n*   **對話框 / 選單：** 底部有一個黑色長方形區塊，位置和形狀是標準的對話框，但內容全黑被遮住，無法看到文字。頂部有狀態列。\n*   **文字 / UI：** 頂部左上方有 `出口` 字樣，右上方有 `295 / 296` 的數字，應該是頁數或好感度等數值顯示。\n\n**畫面狀態：**\n畫面整體正常，角色和背景都清晰可見，沒有破圖、花屏、當機或全黑的情況。唯一的異常是底部對話框被純黑色塊覆蓋，導致對白文字無法呈現。\n\n**可呈現分數：7.5 / 10**\n主圖正常可看，但因對話框內容缺失，影響完整性，扣分。",
+              "role": "assistant",
+              "reasoning_content": "We need to respond. The image is NES galgame screenshot. Describe what we see; whether there is character/dialog box/menu/picture? Whether screen is normal, any crash or black? Give 0-10 presentability score.\n\nWe see image: A girl with brown pigtails, white shirt, blue overalls, blushing, smiling. Background red building, tree, blue sky? Top has text? \"出口\" and \"295 / 296\". Bottom has black rectangle which is likely dialog box but blacked out? The bottom bar is black rectangle covering dialog. But we can see character and background.\n\nWe need to answer. The user is asking to describe NES galgame screenshot. Probably need to give score. Provide 0-10.\n\nWe should comply with describing. No disallowed content. It's a normal image. No issue.\n\nWe should describe details.\n\nProvide score: maybe 8 or 9? But bottom dialog blacked out maybe obscured. So image is mostly normal, but bottom dialog is black rectangle, maybe censored? Could be missing text. So not full. But not crashed or all black. So score maybe 7-8.\n\nWe should respond in Chinese likely, as user Chinese. Provide description.\n\nWe must not hallucinate? Describe accurately.\n\nTop shows pixel text: left \"出口\" (?) and right \"295 / 296\" possibly page number. Character centered. Background.\n\nNo crash, not all black. Menu/dialog? Bottom black bar likely dialog box but content hidden/blacked.\n\nGive 0-10 score: e.g., 8/10.\n\nWe should be helpful.\n\nPotentially user testing something? Just provide.\n\nWe should not mention policy.\n\nProvide answer in Chinese (Traditional maybe). User uses traditional Chinese. Respond in same.\n\nMake sure to answer all: characters/dialog/menu/picture, screen normal?, crash/black?, score.\n\nWe should also note pixel art NES style.\n\nProbably add disclaimer.\n\nProceed to final.",
+              "provider_specific_fields": {
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {}
+          }
+        ],
+        "usage": {
+          "completion_tokens": 720,
+          "prompt_tokens": 286,
+          "total_tokens": 1006,
+          "completion_tokens_details": {
+            "reasoning_tokens": 404,
+            "text_tokens": 316
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "image_tokens": 90
+          }
+        },
+        "metadata": {
+          "weight_version": "default",
+          "weight_versions": [
+            {
+              "version": "default",
+              "start": 0,
+              "end": 720
+            }
+          ]
+        }
+      },
+      "response_text": "這張是 NES 風格 galgame 截圖，畫面可以正常辨識，沒有當機或全黑。\n\n**你看到的內容：**\n\n*   **角色：** 有。畫面中央有一位像素風女角色，正面立繪。棕色雙馬尾辮，穿白色上衣 + 藍色吊帶褲，臉頰泛紅，微笑表情。\n*   **背景圖片：** 有。背景是校園場景，紅色教學大樓、窗戶、樹木和灰色天空，典型的 8-bit 像素背景。\n*   **對話框 / 選單：** 底部有一個黑色長方形區塊，位置和形狀是標準的對話框，但內容全黑被遮住，無法看到文字。頂部有狀態列。\n*   **文字 / UI：** 頂部左上方有 `出口` 字樣，右上方有 `295 / 296` 的數字，應該是頁數或好感度等數值顯示。\n\n**畫面狀態：**\n畫面整體正常，角色和背景都清晰可見，沒有破圖、花屏、當機或全黑的情況。唯一的異常是底部對話框被純黑色塊覆蓋，導致對白文字無法呈現。\n\n**可呈現分數：7.5 / 10**\n主圖正常可看，但因對話框內容缺失，影響完整性，扣分。"
+    }
+  }
+}

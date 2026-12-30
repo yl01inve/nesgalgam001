@@ -18,7 +18,9 @@
 ;   $0010  80 bytes  digit glyphs: win(4) x digit(0..9) x [bank,tile]
 ;   $0060  24 bytes  label glyphs: win(4) x "好感度"(3) x [bank,tile]
 ;   $0078  8 bytes   cursor glyphs: win(4) x [bank,tile]
-;   $0080  N*4 bytes index: off_lo, off_mid, off_hi, win
+;   $0080 56 bytes   gallery glyphs: win(4) x "按B圖片回顧/" x [bank,tile]
+;   $00B8  2 bytes   number of screens (LE)
+;   $00C0  N*4 bytes index: off_lo, off_mid, off_hi, win
 ;   ...    records    PackBits(nt 960) + PackBits(exram 960)
 ;   ...    glyph table (window 0..3: cnt LE, cnt x [char LE16, bank, tile])
 ;   ...    text table (fixed 64-byte records, see below)
@@ -99,11 +101,15 @@ _title_idx:   .res 2
 _glyph_digits: .res 80
         .export _glyph_label
 _glyph_label: .res 24
+        .export _gallery_glyphs
+_gallery_glyphs: .res 56
+        .export _n_screens
+_n_screens:   .res 2
 
 ; ------------------------------------------------------------------- rodata
         .segment "RODATA"
 palette:
-        .byte $0F,$20,$30,$10, $0F,$00,$07,$16, $0F,$36,$37,$10, $0F,$30,$10,$0C
+        .byte $0F,$20,$21,$10, $0F,$00,$07,$16, $0F,$36,$37,$10, $0F,$30,$10,$0C
 
 ; --------------------------------------------------------------------- code
         .segment "CODE"
@@ -166,6 +172,16 @@ _engine_init:
         inx
         cpx #24
         bne @lloop
+        ldx #0
+@galoop: lda $8080,x
+        sta _gallery_glyphs,x
+        inx
+        cpx #56
+        bne @galoop
+        lda $80B8
+        sta _n_screens
+        lda $80B9
+        sta _n_screens+1
         rts
 
 ; void engine_load(void)  -- reads global _screen_idx (16-bit)
@@ -192,7 +208,7 @@ _engine_load:
         sta ptr_hi
         lda ptr_lo
         clc
-        adc #$80            ; + 128 header bytes
+        adc #$C0            ; + 192 header bytes
         sta ptr_lo
         lda ptr_hi
         adc #$00
@@ -273,9 +289,12 @@ _engine_load:
         rts
 
 ; unsigned char engine_poll(void)
-; waits for vblank, reads pad 1, returns newly pressed buttons as a bitmask
-; (bit0 A, bit1 B, bit2 SELECT, bit3 START, bit4 UP, bit5 DOWN,
-;  bit6 LEFT, bit7 RIGHT).
+; waits for vblank, reads pad 1, returns newly pressed buttons as a bitmask.
+; NOTE: the eight `lsr a / rol pad` iterations shift the first controller bit
+; (A) up to bit 7, so the real order is
+;   bit7 A, bit6 B, bit5 SELECT, bit4 START, bit3 UP, bit2 DOWN,
+;   bit1 LEFT, bit0 RIGHT.
+; (The older comment here claimed bit0 A .. bit7 RIGHT, which is reversed.)
 _engine_poll:
 @wait:
         bit $2002

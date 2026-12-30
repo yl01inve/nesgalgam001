@@ -65,10 +65,18 @@ CFG = os.path.join(ROOT, "cfg")
 NES_LIB = "/usr/share/cc65/lib/nes.lib"
 NSCREENS_EXPECTED = 296
 
-HEADER = 128
+HEADER = 192
 RECSIZE = 64
 MAXLINE = 15
 GIRLS = ["yizhen", "yutong", "xinyan", "yuqing", "xiaozhu", "zhihan"]
+# Gallery overlay glyphs injected into every window's free glyph-atlas slots:
+#   index 0..5 = "按B圖片回顧" (title hint)
+#   index 2..5 = "圖片回顧"   (gallery title)
+#   index 6    = "/"          (used by the "NNN/296" counter)
+GAL_CHARS = "按B圖片回顧/"
+GAL_HDR_OFF = 128          # gallery table at blob-header offset 0x0080
+GAL_HDR_BYTES = 56         # 4 windows x 7 chars x [bank, tile]
+NSCREEN_HDR_OFF = 184      # u16 screen count at blob-header offset 0x00B8
 
 
 def u16(v):
@@ -122,6 +130,57 @@ def unpackbits(buf, count, start=0):
             out.extend(bytes([buf[p]]) * ln)
             p += 1
     return bytes(out[:count]), p
+
+
+def _load_pack_chr():
+    spec = importlib.util.spec_from_file_location(
+        "pack_chr", os.path.join(ROOT, "tools", "pack_chr.py"))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def inject_gallery_glyphs(chr_data, glyph_map):
+    """Append GAL_CHARS to each window's unused glyph-atlas slots.
+
+    pack_chr.py only guarantees digits / cursor / 好感度 in every window, but
+    the gallery overlay is drawn over screens from all four windows, so the
+    label glyphs must exist everywhere.  pack_chr pads each window's glyph
+    atlas with zero tiles; we overwrite the first free slot(s) for our glyphs
+    and return their (bank, tile) positions.  art/nes/chr.bin is *not*
+    modified -- only the copy that goes into the ROM.
+    """
+    mod = _load_pack_chr()
+    bdf = mod.Bdf(os.path.join(mod.FONTDIR,
+                   "fusion-pixel-12px-monospaced-zh_hant.bdf"))
+    chr_data = bytearray(chr_data)
+    table = []
+    for w in range(4):
+        gm = glyph_map[str(w)]
+        # If pack_chr already reserved gallery glyphs, reuse existing positions
+        if all(ch in gm for ch in GAL_CHARS):
+            for ch in GAL_CHARS:
+                b, t = gm[ch]
+                table.append((int(b), int(t)))
+            continue
+        n = len(gm)
+        if n + len(GAL_CHARS) > ((n // 64) + 1) * 64:
+            raise SystemExit("gallery glyphs would cross a CHR bank (win %d)"
+                             % w)
+        for j, ch in enumerate(GAL_CHARS):
+            if ord(ch) not in bdf.g:
+                raise SystemExit("gallery glyph %r missing from font" % ch)
+            idx = n + j
+            bank = idx // 64
+            tile = (idx % 64) * 4
+            off = (w * 64 + bank) * 4096 + tile * 16
+            if chr_data[off:off + 64] != b"\x00" * 64:
+                raise SystemExit("gallery slot win %d idx %d is not free"
+                                 % (w, idx))
+            for k, t in enumerate(mod.glyph_tiles(bdf.cell16(ch))):
+                chr_data[off + k * 16:off + (k + 1) * 16] = t
+            table.append((bank, tile))
+    return bytes(chr_data), table
 
 
 # ---------------------------------------------------------------- assemble
@@ -380,6 +439,8 @@ def build_blob(screens, palette, glyph_map, story):
     header[16:96] = story["digits"]
     header[96:120] = story["label"]
     header[120:128] = story["cursor"]
+    header[GAL_HDR_OFF:GAL_HDR_OFF + GAL_HDR_BYTES] = story["gallery_table"]
+    header[NSCREEN_HDR_OFF:NSCREEN_HDR_OFF + 2] = u16(story["n_screens"])
 
     blob = (bytes(header) + bytes(index) + bytes(records) + bytes(glyph)
             + textblob + bytes(progtab) + flow
@@ -401,6 +462,10 @@ def build_blob(screens, palette, glyph_map, story):
         "flow_bytes": len(flow),
         "n_programs": story["n_programs"],
         "title_idx": story["title_idx"],
+        "gallery_hdr_off": GAL_HDR_OFF,
+        "gallery_hdr_bytes": GAL_HDR_BYTES,
+        "gallery_chars": GAL_CHARS,
+        "n_screens_hdr_off": NSCREEN_HDR_OFF,
         "palette_off": palette_off,
         "packed_screen_bytes": len(records),
         "raw_screen_bytes": n * 1920,
@@ -510,7 +575,23 @@ def main():
 
     code = assemble()
     story = build_story(screens, glyph_map)
+    # inject the gallery overlay glyphs into the ROM's copy of CHR and record
+    # their (bank, tile) positions so the engine can draw them in any window.
+    chr_data, gal_table = inject_gallery_glyphs(chr_data, glyph_map)
+    ngal = len(GAL_CHARS)
+    gal_bytes = bytearray()
+    gal_meta = {}
+    for w in range(4):
+        per_win = {}
+        for j in range(ngal):
+            b, t = gal_table[w * ngal + j]
+            gal_bytes += bytes([b, t])
+            per_win[GAL_CHARS[j]] = [b, t]
+        gal_meta[str(w)] = per_win
+    story["gallery_table"] = bytes(gal_bytes)
+    story["n_screens"] = len(screens)
     names, blob, offsets, meta = build_blob(screens, palette, glyph_map, story)
+    meta["gallery_glyphs"] = gal_meta
     json.dump({"screens": names,
                "texts": story["text_list"],
                "programs": story["programs"],

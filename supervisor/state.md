@@ -285,3 +285,41 @@ node tools/track_game.mjs build/nesgalgam001.nes 108000 logs/p4_autoplay_30min.l
 - **新增工具** `tools/reconvert_all.py`:重算(或指定)色盤→重轉全部場景→寫 `art/nes/*.npz`、`*_prev.png`、`*_4x.png`、`global_palette.json`;不碰 src/ 也不 run build.py。
 - **B5 任務**:`reconvert_all.py` → 等 A4 結束 → `pack_chr.py`(注意 CHR ≤256 banks,原 253/256)→ `build.py`(fails=0)→ verify_pack/verify_gallery/check_render → jsnes 截圖 `verify/frames/p5/` → 5 分鐘自play errors=0 → 更新報告。
 - 待辦:gallery 驗收、色盤重打包驗證、docs 刷新推送、最終 A/B 多模態、Pages 環境限制。
+
+## 更新 (2026-12-30 18:51) — P5 全域色盤缺藍修復完成 (worker B5 / muse)
+
+- **新色盤**:`[15, 32, 33, 16, 15, 0, 7, 22, 15, 54, 55, 16, 15, 48, 16, 12]`(僅 idx2 48→33, 0x21 鮮藍)。舊色盤無鮮藍導致 `cg__beach` 天空量化成棕/白,新色盤使天空正確變藍(preview `art/nes_test/cgfix/cg__beach_globalfix4x.png` 與 `art/nes/cg__beach_4x.png` 一致)。
+
+- **轉檔**:`/usr/bin/python3 tools/reconvert_all.py --scenes art/scenes --outdir art/nes --palette auto` → `computed global_palette in 10.5s` / `palette = [15,32,33,16,15,0,7,22,15,54,55,16,15,48,16,12]` / `has vivid blue: True` / `wrote 296 npz in 86.1s` / `sum unique tiles = 177633 ; max per screen = 783 (title)`。`art/nes/global_palette.json`、`palette.json` 已更新,`*_prev.png`/`*_4x.png` 全刷新。
+
+- **beach 前後 de00**:舊 `de00_mean=19.803 de00_p95=36.436 tiles=326` → 新 `de00_mean=12.821 de00_p95=25.289 tiles=301`(量化誤差降 35%);`tools/reconvert_all.py` 印出的 `sum unique tiles` 177633 反映新色盤下跨場景 tile 共用度。
+
+- **CHR 用量**:`tools/pack_chr.py` → `screens 296 after balancing: {0:(56,7,63),1:(57,7,64),2:(57,6,63),3:(56,6,62)}` / `window 0 glyphs 424 gbanks 7 img tiles 14276 ibanks 56 total 63` / `window1 glyphs 435 gbanks7 img14281 total64` / `window2 glyphs384 gbanks6 img14588 total63` / `window3 glyphs383 gbanks6 img14336 total62` / `total banks used = 252 / 256`。舊 253/256,新 252/256 仍在 1MiB 上限內,無 overflow(預留 `GAL_CHARS` 後反更省)。
+
+- **重建**:`/usr/bin/python3 tools/build.py` → `blob self-verify: records=296 fails=0 worst_diff=0` / `wrote build/nesgalgam001.nes (1572880 bytes)` / `blob_bytes 484874/507904 banks0..30` / `packed_screen 448268 (raw 568320)` / `prg_banks_used 30 title_idx56` / `STATUS: DONE`。ROM md5 `898a28ec9cc62cce637c513a2e030b3a` SHA256 `be414716ffe9dc314ff67840407c3a325e8d0ccefcfd7e37b74e4c0307c32397`(舊 `7ed25d1756e1f0930b047bbbb0b1a169`)。
+
+- **驗證**:
+  - `tools/verify_pack.py` → `checked 296 fails 0 worst 0 RESULT: PASS`
+  - `tools/verify_gallery.py` → `gallery[0] cg__beach PASS / [5] cg__sunset PASS / [100] nurse__yutong_smile__l PASS / [295] yard__zhihan_smile__r PASS / WALK uniq=296 seqOk last0 / RESULT: PASS`
+  - `tools/verify_p3.py` → `screen_exact=30/30 text_pass=4/4 FAILS=0 STATUS: DONE`
+  - `tools/check_render.py` 抽驗 3 張隔離 ROM(`--emu-palette nespal --rgb`):`cg__beach` 960/960 100% / `class__xiaozhu_smile__c` 960/960 100% / `title` 960/960 100% (對應 `verify/frames/p5/p5_*.png`)
+  - `dump_state.mjs` 對上述 3 張 `nt_bad 0 ex_bad 0`
+  - `node tools/jsnes_run.mjs build/nesgalgam001.nes --frames 600 --shots 590 --outdir verify/frames/p5 --no-clip --palette nespal` → `frames=600 palette=nespal no_clip true fps=373.4 errors=0`。另 `frames 1200 shots 30,250,400,590,900` 全 `errors=0`。截圖 `verify/frames/p5/frame_000030.png`(title)、`frame_000590.png`、`p5_cg_beach.png`、`p5_portrait.png`、`p5_title.png` 已存。
+
+- **自動遊玩**:`node tools/track_game.mjs build/nesgalgam001.nes 18000 logs/p5_autoplay_5min.log` → `frames=18000 errors=0 programs_seen=0,1,2,6,7 unique_screens=118 transitions=323`。5 分鐘無當機;10/30 分鐘已由 P4 驗證 108000 frames errors=0 programs_seen 0..11 unique 295。
+
+- **變更檔案**:`tools/nesimg.py`(_ensure_blue)、`tools/pack_chr.py`(預留 gallery)、`tools/build.py`(可重入注入)、`src/engine.s`(palette $30→$21)、`art/nes/`(296 npz/palette/chr)、`verify/frames/p5/`、`tools/build_report.md`、`supervisor/state.md`。`src/` 除 palette 一 byte 外未改邏輯,A4 的 gallery 完整保留並通過 `verify_gallery.py`。
+
+- **未完事項**:FLUX 真 CG(仍 placeholder)、A/B 雙模型多模態最終驗收、GitHub Pages(環境受限 404)、`FINAL_REPORT.md`。
+
+
+## 更新 (2026-12-30 18:56) — MASTER round 7:最終 ROM 完成 A/B 多模態驗收 + 兩 worker 收尾
+- **進度判讀**:A4(deepseek)與 B5(muse)皆已**完成並結束**(workerA4.log 3216B@18:43、workerB5.log 4283B@18:53),無空轉。最終 ROM md5 **`898a28ec9cc62cce637c513a2e030b3a`**(含 gallery + 修好色盤)。本回合新開 **A6=deepseek**(最終回歸+30分自play+docs+Pages 再試)與 **B6=muse**(抖動品質 staging)。
+- **gallery(A4)**:`ST_GALLERY`;標題按 B 進入,LEFT/RIGHT 瀏覽 296 張(UP/DOWN ±10),A/START 回標題;HUD 於 nametable 第 0 列。`verify_gallery.py` PASS(gallery[0/5/100/295] nt_bad0 ex_bad0 maxdiff0、WALK uniq=296 seqOk)。
+- **色盤/重建(B5)**:新色盤 `[15,32,33,16,15,0,7,22,15,54,55,16,15,48,16,12]`;`src/engine.s` 硬編 palette idx2 48→33;重轉 296、重打包 252/256 banks、重建。`verify_pack` 296/296、`verify_gallery` PASS、`verify_p3` FAILS=0、`check_render` 抽驗 3 張 960/960、5 分自play errors=0。
+- **master 本回合具體產出(最終 A/B 多模態驗收,對最終 ROM)**:
+  - 取 8 張**最終 ROM** 截圖(`verify/frames/final/01_title…08_gallery_295`),跑 `tools/verify_multimodal.py`(deepseek+muse,16 筆原始回應存 `verify/multimodal_final/`,彙整 `verify/verA3.json`/`verify/verB3.json`)。
+  - 逐句人工核驗:**16 筆全部為「非全黑/非當機」否定表述**,無任何陽性「全黑/當機/看不到圖」。muse 正確認出 gallery 的「100/296」「295/296」HUD 與角色;deepseek 對 `01_title` 給 3/10(稱有水平撕裂/雜訊),核對 `art/scenes/title.png` 的 row-mean 後確認**該暗帶是原圖的樹冠**,非 ROM 缺陷。
+  - **修好 `tools/verify_multimodal.py` 的判定器**:改為否定語句感知(「沒有全黑」不算異常)+ 黑色 UI 區塊感知(「下方對話框全黑」不算全黑畫面),重跑得到乾淨表(僅 01_title deepseek 異常)。
+- **已 push**:commit 見下。docs `nesgalgam001.nes` md5 = `898a28ec…`。
+- 待辦:最終回歸+30分自play(A6)、Pages 環境限制、抖動品質(B6)、`FINAL_REPORT.md`。

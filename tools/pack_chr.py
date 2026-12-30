@@ -45,6 +45,9 @@ CAP = 64                       # banks per window
 UI_CHARS = set("開始遊戲圖片回顧離開好感度繼續下一頁上一頁選單讀取存檔設定"
                "台灣高校戀愛物語結局路線角色完成度按A按B返回目錄")
 
+# Gallery overlay needs these in every window (title hint + HUD)
+GAL_CHARS = set("按B圖片回顧/")
+
 # Every screen in a window needs these so the engine can draw the affection
 # read-out (digits + label) and the choice cursor on any route screen.
 GLOBAL_EXTRA = set("0123456789▶●好感度")
@@ -208,6 +211,9 @@ def main():
     tcount = [Counter() for _ in range(NWIN)]
     ccount = [Counter() for _ in range(NWIN)]
     ccount[0].update(UI_CHARS)   # menus/gallery live in window 0
+    # Reserve gallery glyphs in every window so inject_gallery_glyphs never crosses a bank
+    for w in range(NWIN):
+        ccount[w].update(GAL_CHARS)
     for sid in ids:
         w = win[sid]
         tcount[w].update(scr[sid]["tiles"])

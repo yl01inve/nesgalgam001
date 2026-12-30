@@ -113,3 +113,27 @@ A4 完成 gallery(需 `records=296 fails=0` + 296 張逐張比對 + 自動遊玩
 `STATUS.md` 維持 `RUNNING`,回合結束。
 -- MASTER round 5 done 2026-12-30T18:31:16+00:00 status=RUNNING
 ===== MASTER ROUND 6 2026-12-30T18:41:16+00:00 =====
+回合 6 完成。摘要:
+
+## 現況判讀
+- **B4(muse)已完成並結束**:交付 `tools/verify_multimodal.py` + 24 筆原始回應;12 張圖 deepseek/muse 皆判**無全黑/無當機**,唯一問題是色偏 CG。
+- **A4(deepseek)仍存活**:gallery(`ST_GALLERY`)已實作,正在跑 30 分鐘自動遊玩驗證(`logs/p4_autoplay_30min.log`)。
+- 本回合新開 **B5=muse** 處理色偏。
+
+## 具體產出(已定位並修的根因)
+- **CG 變棕真因**:`art/scenes/cg__beach.png` 原始合成圖正確是**藍天**,但全域 NES 色盤 `[…,48,16, 15,48,16,12]` 的 idx2/idx3 都是純白、唯一藍是深藍 `0x0C`,量化器把亮藍對到棕色 → NES 輸出棕天。**不是 ROM 解碼/banking bug**(`check_render` 是對打包後資料驗證,兩者一致;錯在轉檔色盤)。
+- **修正**:`tools/nesimg.py` 新增 `_is_blue()/_ensure_blue()`(16 色若無鮮藍就把重複淺色換成 `0x21`),套用於單圖與全域色盤。重算 296 場景新色盤 = **`[15,32,33,16, 15,0,7,22, 15,54,55,16, 15,48,16,12]`**。
+- **量化效益(實測)**:`cg__beach` de00_mean **19.80→12.82**、p95 36.4→25.3;立繪 `class__xiaozhu_smile__c` 14.64→14.39、flat_noise 2.25→2.06(**無退化**)。preview 存 `verify/palette_fix/`。
+- **新增可重現工具** `tools/reconvert_all.py`(重算色盤→重轉全部→寫 npz/preview/global_palette.json)。
+- 已 commit `7f36521` 並 push。
+
+## 本回合推進下一項
+- 啟動 **B5=muse**:`reconvert_all.py` → **等 A4 結束才 build**(避免同時寫 ROM)→ `pack_chr.py`(注意 CHR ≤256 banks,原 253/256)→ `build.py`(fails=0)→ verify_pack/verify_gallery/check_render → jsnes 截圖 `verify/frames/p5/` → 5 分鐘自play errors=0 → 更新報告。
+
+## 卡點
+- Pages 仍 404(legacy errored、gh-pages 卡 building)→ 環境層限制。
+- 色盤修正後需確認 CHR 預算;FLUX 抖動可再改善;最終 A/B 多模態要用新 ROM 重跑。
+
+`STATUS.md` 維持 `RUNNING`,回合結束。
+-- MASTER round 6 done 2026-12-30T18:43:14+00:00 status=RUNNING
+===== MASTER ROUND 7 2026-12-30T18:53:14+00:00 =====

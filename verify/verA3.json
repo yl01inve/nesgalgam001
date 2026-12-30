@@ -1,0 +1,458 @@
+{
+  "model": "deepseek",
+  "question": "這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。",
+  "gateway": "http://127.0.0.1:21000/v1/chat/completions",
+  "images": [
+    "verify/frames/final/01_title.png",
+    "verify/frames/final/02_dialogue.png",
+    "verify/frames/final/03_progress.png",
+    "verify/frames/final/04_portrait.png",
+    "verify/frames/final/05_cg_beach.png",
+    "verify/frames/final/06_gallery_000.png",
+    "verify/frames/final/07_gallery_100.png",
+    "verify/frames/final/08_gallery_295.png"
+  ],
+  "count": 8,
+  "results": {
+    "verify/frames/final/01_title.png": {
+      "image": "verify/frames/final/01_title.png",
+      "model": "deepseek",
+      "question": "這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。",
+      "gateway": "http://127.0.0.1:21000/v1/chat/completions",
+      "elapsed_s": 1.34,
+      "ok": true,
+      "attempt": 1,
+      "error": null,
+      "raw": {
+        "id": "37c4474b334d4189a456c0b79082f366",
+        "created": 1798656813,
+        "model": "deepseek",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "這是一張 NES（紅白機）風格的像素圖片，以下針對您的問題說明：\n\n**1. 畫面描述與元素：**\n*   **圖片/背景**：畫面主體是一條兩側種滿櫻花樹的步道，粉色樹冠、深褐色樹幹，地面也是粉紅色（鋪滿落櫻）。背景有藍天和白灰相間的建築物，整體是典型的 8-bit 像素畫風。\n*   **文字**：畫面左上角有像素化的中文字：「按B 圖片回到」（其中「到」字可能因像素破損或顯示不全，語意稍顯不通，應為某種操作提示）。\n*   **角色/對話框/選單**：**完全沒有**角色立繪、對話框或遊戲選單。僅有左上角的提示文字。\n\n**2. 畫面狀態（是否正常）：**\n*   **非全黑、非當機**：畫面有正常顯示內容，並未全黑或死機。\n*   **畫面異常**：畫面**明顯異常**（花屏/畫面撕裂）。畫面正中間有一條明顯的水平分割線，導致上下兩半的色調與明暗嚴重不一致（下半部明顯偏暗、發灰）。此外，畫面中佈滿了散落的白色像素方塊（雜訊），這通常是 ROM 資料損毀、顯存讀取錯誤或模擬器渲染異常所導致的破圖現象。\n\n**3. 可呈現分數（0-10）：**\n**3 / 10 分**\n*   **評分理由**：雖然能看出原本是一張櫻花街道的背景圖，但嚴重的水平撕裂、上下色偏以及大量白色破圖雜訊，使其幾乎無法作為正常的遊戲畫面呈現。它勉強能辨識出場景，但視覺品質極差，屬於嚴重故障的截圖。",
+              "role": "assistant",
+              "reasoning_content": "1.  **分析用户需求**：\n    *   **背景**：用户提供了一张据称是 NES（红白机）galgame 的截图。\n    *   **任务**：\n        *   描述所见内容。\n        *   识别是否存在角色、对话框、菜单、图片。\n        *   评估画面是否正常，是否存在崩溃或全黑情况。\n        *   给出 0-10 的可呈现度评分。\n\n2.  **分析图片**：\n    *   **图像内容**：这是一张 8 位像素风格的画面，极像 NES 游戏。展现了一条街道/林荫道，两侧种着樱花树（粉色树冠，深色树干）。背景有建筑物和天空。\n    *   **异常/问题**：画面中间有一条水平分割线。上半部分和下半部分呈现出明显的色差和画面撕裂。上半部分的天空是蓝色，但下半部分的路径/建筑显得更暗，颜色不统一。在粉色地面和天空中分布着许多零散的小型白色方块/像素。\n    *   **文字**：左上角有白色、像素化的汉字：“按B 圖片回到”[sic]。*注：图片文字写的是“图片回到”，而不是“回到图片”，这可能是原始翻译/编码造成的轻微笔误或错位，或者就是从右到左的阅读习惯，但更可能是“按B图片回顧”或类似内容的故意造字错误，或是加载失败导致的乱码。* 再仔细看，文字可能是“按 B 圖片回顧”，但“顧”字被切掉了或像素位置不对（它看起来像“按 B 圖片回到”，最后有些像素丢失）。实际上，再仔细看，它可能是“按 B 圖片回顧”。但无论如何，它确实有清晰可辨的像素文字。\n    *   **角色**：没有可见的角色（没有立绘，没有人脸）。\n    *   **对话框**：没有通常意义上的角色对话框，不过左上角的文字具有提示功能。\n    *   **菜单**：没有可见的菜单，只有左上角的提示文字。\n    *   **画面/图片**：画面由像素化背景构成。\n    *   **画面状态**：是黑屏吗？不是。是崩溃吗？不是，它渲染了图形，但该图形极度损坏、错位，充满了伪影和水平撕裂。\n    *   **评分（0-10）**：根据视觉表现来看，这是一张损坏的截图。画面发生了撕裂，存在大量像素伪影，颜色在水平方向出现分层（下半部分显得暗且突兀）。作为一张“能正常显示的可呈现截图”，它得分会很低。合理分数可能在 2 到 4 之间。鉴于它确实渲染出了可辨认的像素场景，但画面严重损坏，我倾向于给 3 分或 4 分。让我们设为 3.5 或 4。我最终决定给 3 分或 4 分，并解释原因。\n\n3.  **组织输出结构**：\n    *   **所见元素描述**：描述场景（樱花大道，像素风格）。\n    *   **角色/对话框/菜单/图片**：明确回答哪些存在（图片/背景、像素文字），哪些缺失（角色、常规对话框）。\n    *   **画面状态**：指出具体问题。水平撕裂、颜色分层（下半部分较暗）、明显的像素伪影（白色方块）。\n    *   **评分（0-10）**：给出分数并说明理由。由于图形严重损坏，分数为 3/10。\n    *   **语言**：按照用户要求使用繁体中文（“描述你看到什么”、“是否有...”）。\n\n4.  **起草回答（繁体中文）**：\n    *   *描述*：画面呈现一条樱花大道，有两排粉色树冠、深色树干的树。底部是粉色地面，背景有建筑物和蓝天。像素化 8-bit 风格。\n    *   *角色/对话框/菜单*：无角色，无对话框，无菜单。左上角有像素文字“按B 圖片回到”[sic]（看起来是提示）。\n    *   *画面状态*：画面不正常。中间有一条明显的水平分割线，上下色调截然不同（下半明显偏暗、偏灰）。画面充满破碎的白色像素方块（杂讯），显示资源加载错误或图形解码不完全。\n    *   *评分*：3/10。因为画面严重撕裂和损坏。\n    *   *补充说明*：提及不是黑屏或当机，是有重绘/花屏的现象。",
+              "provider_specific_fields": {
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {}
+          }
+        ],
+        "usage": {
+          "completion_tokens": 1359,
+          "prompt_tokens": 276,
+          "total_tokens": 1635,
+          "completion_tokens_details": {
+            "reasoning_tokens": 959,
+            "text_tokens": 400
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "image_tokens": 197
+          }
+        },
+        "metadata": {
+          "weight_version": "default",
+          "weight_versions": [
+            {
+              "version": "default",
+              "start": 0,
+              "end": 1359
+            }
+          ]
+        }
+      },
+      "response_text": "這是一張 NES（紅白機）風格的像素圖片，以下針對您的問題說明：\n\n**1. 畫面描述與元素：**\n*   **圖片/背景**：畫面主體是一條兩側種滿櫻花樹的步道，粉色樹冠、深褐色樹幹，地面也是粉紅色（鋪滿落櫻）。背景有藍天和白灰相間的建築物，整體是典型的 8-bit 像素畫風。\n*   **文字**：畫面左上角有像素化的中文字：「按B 圖片回到」（其中「到」字可能因像素破損或顯示不全，語意稍顯不通，應為某種操作提示）。\n*   **角色/對話框/選單**：**完全沒有**角色立繪、對話框或遊戲選單。僅有左上角的提示文字。\n\n**2. 畫面狀態（是否正常）：**\n*   **非全黑、非當機**：畫面有正常顯示內容，並未全黑或死機。\n*   **畫面異常**：畫面**明顯異常**（花屏/畫面撕裂）。畫面正中間有一條明顯的水平分割線，導致上下兩半的色調與明暗嚴重不一致（下半部明顯偏暗、發灰）。此外，畫面中佈滿了散落的白色像素方塊（雜訊），這通常是 ROM 資料損毀、顯存讀取錯誤或模擬器渲染異常所導致的破圖現象。\n\n**3. 可呈現分數（0-10）：**\n**3 / 10 分**\n*   **評分理由**：雖然能看出原本是一張櫻花街道的背景圖，但嚴重的水平撕裂、上下色偏以及大量白色破圖雜訊，使其幾乎無法作為正常的遊戲畫面呈現。它勉強能辨識出場景，但視覺品質極差，屬於嚴重故障的截圖。"
+    },
+    "verify/frames/final/02_dialogue.png": {
+      "image": "verify/frames/final/02_dialogue.png",
+      "model": "deepseek",
+      "question": "這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。",
+      "gateway": "http://127.0.0.1:21000/v1/chat/completions",
+      "elapsed_s": 5.19,
+      "ok": true,
+      "attempt": 1,
+      "error": null,
+      "raw": {
+        "id": "e10755fef208451aa57ebbc31e437dda",
+        "created": 1798656819,
+        "model": "deepseek",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "這是一張典型的 NES（紅白機）風格 galgame 遊戲截圖。根據您的問題，詳細回答如下：\n\n**1. 看到的內容：**\n*   **角色**：畫面中央有一位女性角色，黑長直髮、齊瀏海，右側頭髮別著一個紅/橙色的髮夾。她穿著學生制服，包含深藍色西裝外套、白襯衫與紅色領帶。面帶微笑，眼神直視玩家。\n*   **對話框**：畫面下方有一個黑底白字的對話框。\n*   **文字內容**：\n    *   左上角顯示狀態數值：「好感度 ♡ 0」。\n    *   對話框內顯示：「宜臻：學生會室在三樓 別迷路喔，學弟」。\n*   **選單**：截圖中沒有出現選單（如選項分歧或存檔介面）。\n*   **背景/圖片**：背景是一條學校走廊，有著米黃色的牆壁、窗戶與門，呈現復古的像素畫風。\n\n**2. 畫面是否正常、有無當機或全黑？**\n*   畫面**完全正常**。沒有全黑、沒有當機、沒有出現破圖或亂碼。\n*   像素圖形顯示清晰，色彩鮮豔且符合 NES 的調色盤風格。對話框與文字排版整齊，狀態欄（好感度）也正常顯示。\n\n**3. 0-10 呈現分數：**\n*   **9 / 10 分**。\n*   扣掉的一分是因為受限於 NES 硬體的復古像素風格（角色細節與背景較為簡化），但如果以 NES 遊戲畫面的標準來看，這張截圖狀態極佳。畫面構圖完整、文字顯示無誤、角色與場景的辨識度都很高，是一款正常運行中的視覺小說遊戲畫面。",
+              "role": "assistant",
+              "reasoning_content": "1.  **分析用户需求**：\n    *   **背景**：用户提供了一张游戏截图，并明确说明这是“NES galgame 截图”。\n    *   **任务**：\n        *   描述所见内容。\n        *   识别是否存在角色/对话框/选单/图片。\n        *   判断画面是否正常、是否有当机或全黑。\n        *   给出 0-10 分的呈现分数。\n\n2.  **分析图片内容**：\n    *   **图片类型**：一张复古像素风（8-bit，类似 NES 时代）的视觉小说/恋爱游戏截图。\n    *   **角色**：一名女性角色位于画面正中央。她留着黑色长发和齐刘海，右侧头发上别着一个红/橙色发夹。穿着深蓝色西装外套、白衬衫，并系着红领带。她微微微笑，正视前方。\n    *   **背景**：表现一条学校走廊。墙壁呈米色/黄色，有窗户、门和天花板上的灯。\n    *   **UI/对话框**：屏幕下方约三分之一处是一个黑色对话框。\n        *   左上角显示文本：“好感度 ♡ 0”。（注：因为我看到的是白色文字，从图片来看确实是“好感度  ♡ 0”，不过原介绍说是“宜臻：學生會室在三樓 別迷路喔，學弟”）。仔细看文字，上面写的是“宜臻：學生會室在三樓 別迷路喔，學弟”。\n    *   **视觉质量/状态**：\n        *   色彩鲜艳，属于典型 NES 受限调色板风格。\n        *   画面没有出现黑屏、图形撕裂、明显花屏或当机现象。UI 元素清晰可读。\n        *   （可能的细节检查：像素画清晰，文本没有明显的乱码）。\n\n3.  **构建回答结构**：\n    *   **综合结论**：明确截图整体是什么（NES 风格视觉小说）。\n    *   **描述详情**：\n        *   *角色*：黑发女孩，学生制服（蓝西装、红领带），红发夹，微笑。\n        *   *背景*：学校走廊（米黄色墙壁、窗户、门）。\n        *   *UI/选单/对话框*：底部黑色文本框，显示“宜臻：學生會室在三樓 別迷路喔，學弟”。左上角显示好感度计数“好感度 ♡ 0”。\n    *   **画面状态**：描述画面是否正常。明确没有全黑或当机，像素风格清晰，UI 显示正常。\n    *   **呈现分数**：给出 0-10 分的评分。因为画面清晰、完整、视觉表现符合 NES 游戏风格，可以得高分（比如 9/10 分），但因为像素画风对于现代标准来说较简单，所以不会给满分。我也会给出理由。\n\n4.  **优化输出（中文语言）**：\n    *   确保语气客观、描述详尽。\n    *   使用清晰的分段或列表，便于阅读。\n    *   准确回应用户的特定问题（角色/对话框/选单/图片，画质，评分）。\n\n5.  **最终润色**：\n    *   检查文本以便清晰阅读：“好感度 ♡ 0”和“宜臻：學生會室在三樓 別迷路喔，學弟”。\n    *   确认评分合理。“画面正常、没有当机或全黑”，所以分数应该是高分，比如 9/10。我会把评分作为一个综合评价来打分。\n\n6.  **最终输出生成**。",
+              "provider_specific_fields": {
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {}
+          }
+        ],
+        "usage": {
+          "completion_tokens": 1173,
+          "prompt_tokens": 276,
+          "total_tokens": 1449,
+          "completion_tokens_details": {
+            "reasoning_tokens": 762,
+            "text_tokens": 411
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "image_tokens": 197
+          }
+        },
+        "metadata": {
+          "weight_version": "default",
+          "weight_versions": [
+            {
+              "version": "default",
+              "start": 0,
+              "end": 1173
+            }
+          ]
+        }
+      },
+      "response_text": "這是一張典型的 NES（紅白機）風格 galgame 遊戲截圖。根據您的問題，詳細回答如下：\n\n**1. 看到的內容：**\n*   **角色**：畫面中央有一位女性角色，黑長直髮、齊瀏海，右側頭髮別著一個紅/橙色的髮夾。她穿著學生制服，包含深藍色西裝外套、白襯衫與紅色領帶。面帶微笑，眼神直視玩家。\n*   **對話框**：畫面下方有一個黑底白字的對話框。\n*   **文字內容**：\n    *   左上角顯示狀態數值：「好感度 ♡ 0」。\n    *   對話框內顯示：「宜臻：學生會室在三樓 別迷路喔，學弟」。\n*   **選單**：截圖中沒有出現選單（如選項分歧或存檔介面）。\n*   **背景/圖片**：背景是一條學校走廊，有著米黃色的牆壁、窗戶與門，呈現復古的像素畫風。\n\n**2. 畫面是否正常、有無當機或全黑？**\n*   畫面**完全正常**。沒有全黑、沒有當機、沒有出現破圖或亂碼。\n*   像素圖形顯示清晰，色彩鮮豔且符合 NES 的調色盤風格。對話框與文字排版整齊，狀態欄（好感度）也正常顯示。\n\n**3. 0-10 呈現分數：**\n*   **9 / 10 分**。\n*   扣掉的一分是因為受限於 NES 硬體的復古像素風格（角色細節與背景較為簡化），但如果以 NES 遊戲畫面的標準來看，這張截圖狀態極佳。畫面構圖完整、文字顯示無誤、角色與場景的辨識度都很高，是一款正常運行中的視覺小說遊戲畫面。"
+    },
+    "verify/frames/final/03_progress.png": {
+      "image": "verify/frames/final/03_progress.png",
+      "model": "deepseek",
+      "question": "這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。",
+      "gateway": "http://127.0.0.1:21000/v1/chat/completions",
+      "elapsed_s": 1.99,
+      "ok": true,
+      "attempt": 1,
+      "error": null,
+      "raw": {
+        "id": "2c7fdf39365448bcafa9adb079eba2ea",
+        "created": 1798656830,
+        "model": "deepseek",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "這是一張非常典型的 NES（紅白機）復古像素風格 Galgame（美少女戀愛模擬遊戲）截圖。\n\n**你所看到的內容描述：**\n*   **角色：** 畫面中央是一位女性角色，留著黑色齊肩直髮，左側戴著紅色花朵髮飾。她穿著深藍色西裝外套、白襯衫，打著紅色領帶。臉部有明顯的粉色腮紅，表情略顯羞澀或冷淡。畫風是早期像素遊戲特有的簡單色塊與高對比風格。\n*   **對話框/選單：** 畫面底部有黑底白字的對話框，顯示台詞為「宜臻：靠這麼近做什麼？心跳好吵。」左下角有一個「好感度」的數值顯示框，目前數值為「0」。\n*   **背景/圖片：** 角色身處在一個教室場景中，可以看到窗戶、課桌椅、窗簾等元素，配色也是標準的 NES 像素色調。\n\n**畫面狀態：**\n*   畫面完全正常。沒有當機、破圖或全黑的情況。所有文字清晰可讀，圖層排列正確，色彩鮮豔，沒有明顯的渲染錯誤。\n\n**0-10 可呈現分數：8/10**\n*   **評分理由：** 在 NES 極其有限的硬體機能與調色盤下，這張圖的辨識度非常高。角色特徵（髮型、服裝、腮紅）和背景環境都清晰可辨，UI（好感度框、對話框）排版也很規整。扣掉的分數主要是因為 NES 像素藝術本身在細節表現上的先天限制，但作為復古遊戲截圖，它的完成度與視覺風格非常到位。",
+              "role": "assistant",
+              "reasoning_content": "1.  **分析用户请求：**\n    *   用户提供了一张图片，并说明这是 NES galgame 截图。\n    *   用户要求描述所见内容：角色、对话框、选单、图片。\n    *   用户询问画面是否正常，有无当机或全黑。\n    *   用户要求给出 0-10 的可呈现分数。\n\n2.  **分析图片内容：**\n    *   **视觉风格：** 图片采用典型的 NES 像素艺术风格，调色板受限，色彩以高对比度色块呈现。分辨率低，但图像清晰。\n    *   **主体对象：** 画面中央有一个女性角色。她拥有黑色齐肩直发、齐刘海，左侧佩戴红色花朵发饰。穿着深蓝色/藏青色西装外套，内搭白色衬衫，系红色领带。面部有引人注意的粉色腮红和红色嘴唇。她表情略显中性，但眼神直勾勾地看着前方。背景看起来像一间教室，有窗户、课桌和黑板。\n    *   **UI（用户界面）元素：**\n        *   左下角有一个标签为“好感度”的数值框，显示数字“0”。\n        *   底部有对话框，显示文字：“宜臻：靠這麼近做什麼？心跳好吵。”\n    *   **画面状态：** 画面完全正常，没有当机、黑屏或损坏迹象。色彩鲜艳，像素清晰。\n\n3.  **评估“呈现分数”（0-10）：**\n    *   什么是好的 NES galgame 截图？它应该具备清晰的角色图像、清晰的 UI 元素、连贯的场景和完整的功能。\n    *   本次评估：\n        *   角色图像：很清晰，特征鲜明，符合复古审美。\n        *   UI：文本完全可读，数值框对齐，不遮挡重要内容。\n        *   氛围：背景与角色结合，有很好的校园氛围。\n        *   技术质量：在限制极大的 NES 调色板下，图像干净、色彩对比度好。\n    *   分数：我会给 8/10。它看起来像是一个功能完备、风格化的复古游戏截图。可能因为在更广阔的 NES 游戏生态中，其技术复杂程度或多样性稍显有限，所以扣掉 2 分。或者，考虑到它完全满足 NES galgame 截图的预期标准，给 9 分也可以。鉴于它很干净，我还是定为 **8/10** 吧。\n\n4.  **构建回答结构：**\n    *   按顺序回答用户的问题：\n        *   描述视觉元素（角色、背景）。\n        *   描述对话/UI 元素。\n        *   确认画面状态（正常，无当机/全黑）。\n        *   给出 0-10 的评分及理由（在 NES 视觉限制下，图像很清晰、功能完备、氛围正确）。\n\n5.  **起草回答（中文，与用户语言一致）：**\n    *   用清晰的要点结构逐项说明。\n    *   描述角色特征（黑发、红色发饰、蓝色西装）。\n    *   描述背景（教室）。\n    *   记录具体的文本内容。\n    *   明确说明画面正常。\n    *   填写评分与原因分析。\n\n6.  **最终润色：** 检查描述是否准确，语气是否客观有帮助。确保所有要求（0-10 分数，多个问题）都得到清晰回应。",
+              "provider_specific_fields": {
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {}
+          }
+        ],
+        "usage": {
+          "completion_tokens": 1109,
+          "prompt_tokens": 276,
+          "total_tokens": 1385,
+          "completion_tokens_details": {
+            "reasoning_tokens": 721,
+            "text_tokens": 388
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "image_tokens": 197
+          }
+        },
+        "metadata": {
+          "weight_version": "default",
+          "weight_versions": [
+            {
+              "version": "default",
+              "start": 0,
+              "end": 1109
+            }
+          ]
+        }
+      },
+      "response_text": "這是一張非常典型的 NES（紅白機）復古像素風格 Galgame（美少女戀愛模擬遊戲）截圖。\n\n**你所看到的內容描述：**\n*   **角色：** 畫面中央是一位女性角色，留著黑色齊肩直髮，左側戴著紅色花朵髮飾。她穿著深藍色西裝外套、白襯衫，打著紅色領帶。臉部有明顯的粉色腮紅，表情略顯羞澀或冷淡。畫風是早期像素遊戲特有的簡單色塊與高對比風格。\n*   **對話框/選單：** 畫面底部有黑底白字的對話框，顯示台詞為「宜臻：靠這麼近做什麼？心跳好吵。」左下角有一個「好感度」的數值顯示框，目前數值為「0」。\n*   **背景/圖片：** 角色身處在一個教室場景中，可以看到窗戶、課桌椅、窗簾等元素，配色也是標準的 NES 像素色調。\n\n**畫面狀態：**\n*   畫面完全正常。沒有當機、破圖或全黑的情況。所有文字清晰可讀，圖層排列正確，色彩鮮豔，沒有明顯的渲染錯誤。\n\n**0-10 可呈現分數：8/10**\n*   **評分理由：** 在 NES 極其有限的硬體機能與調色盤下，這張圖的辨識度非常高。角色特徵（髮型、服裝、腮紅）和背景環境都清晰可辨，UI（好感度框、對話框）排版也很規整。扣掉的分數主要是因為 NES 像素藝術本身在細節表現上的先天限制，但作為復古遊戲截圖，它的完成度與視覺風格非常到位。"
+    },
+    "verify/frames/final/04_portrait.png": {
+      "image": "verify/frames/final/04_portrait.png",
+      "model": "deepseek",
+      "question": "這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。",
+      "gateway": "http://127.0.0.1:21000/v1/chat/completions",
+      "elapsed_s": 2.53,
+      "ok": true,
+      "attempt": 1,
+      "error": null,
+      "raw": {
+        "id": "1718f3a225e748eca5ec18d68c0e4b5e",
+        "created": 1798656836,
+        "model": "deepseek",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "這是一張復古像素風格的 NES 遊戲截圖。畫面中央是一位女性角色，她留著棕色波浪捲髮，身穿白色襯衫，領口繫著一個藍色的蝴蝶結。背景是一個教室場景，可以看到窗戶、窗簾以及排列整齊的課桌椅。\n\n關於您的問題：\n*   **角色/對話框/選單/圖片**：畫面中有一個明確的女性角色圖像，背景是教室的靜態圖片。畫面底部有一個佔據整個寬度的黑色矩形區域，這通常是視覺小說或 Galgame 中的對話框位置，但目前它是空白的，沒有顯示任何文字或選單選項。\n*   **畫面狀態**：畫面整體呈現正常，沒有全黑或當機的跡象。雖然像素風格導致細節有限，但角色輪廓、顏色和背景佈局都很清晰。底部的黑框是預留給對話內容的，並非畫面損壞。\n\n**可呈現分數：7/10**\n（分數說明：畫面主體角色和背景清晰可見，結構完整，但由於底部對話框完全空白，缺乏文字內容，且像素風格本身精細度較低，因此給予中等偏上的分數。）",
+              "role": "assistant",
+              "reasoning_content": "1.  **分析用户请求：**\n    *   用户提供了一张图片，并提出了几个具体问题：描述看到的内容、是否包含角色/对话框/选单/图片、画面是否正常、有无当机或全黑，并给出0-10分的呈现分数。\n    *   语气是询问性的，需要客观、结构化的描述和评估。\n\n2.  **分析图片内容：**\n    *   *视觉风格：* 这明显是一张复古像素风格的截图，清晰度较低，色彩受限，符合早期8位或16位游戏机（如NES）的特征。\n    *   *主体：* 画面中央是一位女性角色，半身像。她有棕色卷发（可能是波浪卷），穿着白色衬衫，领口系着一个显眼的蓝色蝴蝶结。\n    *   *背景：* 角色身后是教室场景，可以看到窗户、窗帘和桌椅。背景的细节也呈现出像素化处理。\n    *   *固定元素：* 图片底部有一个占据全宽的大黑色矩形区域。\n\n3.  **关联推理与评估：**\n    *   *角色/对话框/选单/图片：* 角色和背景图片都清晰存在。底部的黑色矩形位置和形状完全符合复古游戏中的对话框或文字显示区域，但由于它是纯黑的，说明文字尚未显示或完全缺失。\n    *   *画面状态：* 画面整体没有全黑，也没有明显的画面错误或当机迹象，所有的像素元素都按预期呈现，只是底部区域处于未填充/空置状态。\n    *   *评分：* 需要基于“呈现分数”的语境来评分。考虑到这是一个复古风格的概述，画面结构完整但文本缺失，分数不能是满分（10分）因为文字没显示，也不能太低（如低于5分）因为主体角色和背景都清晰可辨。7分是一个合理的中间值，表示“基础画面正常，但缺少对话内容”。\n\n4.  **构思回复策略：**\n    *   按照用户问题顺序组织回答：先描述，再判断元素，接着诊断状态，最后评分。\n    *   确保语气客观、专业，符合技术性描述风格。\n    *   在描述画面时，准确指出颜色、角色特征和背景元素。\n    *   在判断状态时，明确指出黑色矩形是对话框区域，但当前是空的。\n    *   最后，给出综合评分并简要解释分数的依据。\n\n5.  **组织回答：**\n    *   描述：指出这是像素风格的女性角色，穿着白衬衫、蓝蝴蝶结，背景是教室（窗户、桌椅）。\n    *   元素确认：有角色（有），有对话框（底部黑框），无选单（未看到），有背景图片。\n    *   状态评估：画面正常，没有全黑，没有当机。\n    *   评分：7/10。因为清晰度尚可，结构完整，但底部对话框区域是空的，没有文字。",
+              "provider_specific_fields": {
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {}
+          }
+        ],
+        "usage": {
+          "completion_tokens": 872,
+          "prompt_tokens": 276,
+          "total_tokens": 1148,
+          "completion_tokens_details": {
+            "reasoning_tokens": 614,
+            "text_tokens": 258
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "image_tokens": 197
+          }
+        },
+        "metadata": {
+          "weight_version": "default",
+          "weight_versions": [
+            {
+              "version": "default",
+              "start": 0,
+              "end": 872
+            }
+          ]
+        }
+      },
+      "response_text": "這是一張復古像素風格的 NES 遊戲截圖。畫面中央是一位女性角色，她留著棕色波浪捲髮，身穿白色襯衫，領口繫著一個藍色的蝴蝶結。背景是一個教室場景，可以看到窗戶、窗簾以及排列整齊的課桌椅。\n\n關於您的問題：\n*   **角色/對話框/選單/圖片**：畫面中有一個明確的女性角色圖像，背景是教室的靜態圖片。畫面底部有一個佔據整個寬度的黑色矩形區域，這通常是視覺小說或 Galgame 中的對話框位置，但目前它是空白的，沒有顯示任何文字或選單選項。\n*   **畫面狀態**：畫面整體呈現正常，沒有全黑或當機的跡象。雖然像素風格導致細節有限，但角色輪廓、顏色和背景佈局都很清晰。底部的黑框是預留給對話內容的，並非畫面損壞。\n\n**可呈現分數：7/10**\n（分數說明：畫面主體角色和背景清晰可見，結構完整，但由於底部對話框完全空白，缺乏文字內容，且像素風格本身精細度較低，因此給予中等偏上的分數。）"
+    },
+    "verify/frames/final/05_cg_beach.png": {
+      "image": "verify/frames/final/05_cg_beach.png",
+      "model": "deepseek",
+      "question": "這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。",
+      "gateway": "http://127.0.0.1:21000/v1/chat/completions",
+      "elapsed_s": 1.6,
+      "ok": true,
+      "attempt": 1,
+      "error": null,
+      "raw": {
+        "id": "60224018dfcf495792d8efc0ce544374",
+        "created": 1798656845,
+        "model": "deepseek",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "我看到的是 NES 風格的像素海灘背景圖：\n\n- **畫面內容**：藍天、白雲、藍色海洋、白色浪花、沙灘，右側有深色山丘/岩石與植被。像是一張風景背景圖。\n- **角色**：沒有看到任何角色。\n- **對話框**：沒有。\n- **選單**：沒有。\n- **文字**：沒有。\n- **圖片**：有，這是一張點陣像素背景圖。\n- **畫面狀態**：正常。不是全黑，也沒有明顯當機破圖；底部有一大塊黑色區域，可能是預留給對話框/文字的位置，或 NES 畫面裁切/黑邊。\n- **可呈現分數**：**8/10**  \n  作為 NES 背景畫面，構圖與配色清楚、可正常顯示；但以 galgame 截圖來說，缺少角色、對話框與選單，資訊量偏少。",
+              "role": "assistant",
+              "reasoning_content": "We need answer in Chinese. User asks: \"這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。\" Need describe image. Need determine if NES galgame screenshot. Image provided: pixel art beach scene: blue sky, white clouds, ocean, beach sand, some dark landmass/mountain right side, maybe rocks/trees. No characters, no dialogue box, no menu, no text. Bottom ~1/4 black horizontal bar? Actually image 256x240? NES resolution. It has black bar at bottom? Let's inspect. The image: top blue sky with clouds, middle ocean, beach right, dark blue/black mountain/land on right. There is black bar at bottom maybe empty dialogue box area? It's a large black rectangle across bottom, maybe from NES bottom overscan? Seems normal scene background. No character/dialogue/menu. Is it normal? Yes not all black, but has black bottom. No crash. Score? Possibly 9? Need maybe note it's a background image, no galgame elements. Score 7? But \"可呈現分數\" maybe visual quality? We can give 8/10 as pixel art background. Need maybe mention \"galgame\" likely no character/dialogue/menu, just background. If it's NES galgame, maybe this is background without text because dialogue box not loaded? But as screenshot, it's normal background. Could be title? Hmm.\n\nNeed answer concise. We can structure: 我看到一个像素风格海灘風景：藍天白雲、藍色海洋、沙灘、右側有深色山丘/岩石和植被。沒有角色、對話框、選單、文字。畫面正常，沒有當機或全黑；底部有一大塊黑色區域（可能是留給對話框/文字或裁切/黑邊）。可呈現分數：8/10（作為背景畫面清晰、配色正常；但缺少 galgame 常見角色/對話框，若期待完整遊戲畫面會扣分）。 Maybe mention 可能是 NES 像素解析度 256x240。 If there is no menu, not a menu. Score maybe 7? Let's decide. The user asks \"給 0-10 可呈現分數\" likely rate image presentation/quality. It looks normal, no crash. I'd give 8/10. Need include \"是否正常\" yes. \"有無當機或全黑\" no, except bottom black area, not full black. Good.\n\nNeed answer in Traditional? User uses \"這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。\" They use \"这是\" simplified? Actually \"這是\" traditional? Mixed. We can respond in Chinese. Could be Simplified? They used \"NES galgame 截圖\" traditional. I'll answer in Traditional Chinese maybe. Ensure all requested points. Maybe mention \"圖片\" yes it's an image. \"選單\" no. \"角色\" no. \"對話框\" no. \"圖片\" yes, pixel art background. \"畫面正常\" yes. \"當機/全黑\" no; bottom black but not entire screen. \"可呈現分數\" 8/10. Maybe mention if this is intended as a galgame background, it's acceptable but lacks UI/character. final.\n\nNeed maybe avoid overclaiming \"galgame\". It's a beach background. NES galgame maybe \"Nekketsu! Beach Volley\"? But no. No text. It could be a background layer, no dialogue box. If it's supposed to be galgame, maybe dialogue box bottom black? Actually bottom black rectangle could be textbox area without text. But no character. Maybe the game hasn't loaded text. Score 7? Let's craft.\n\nShould I mention \"畫面比例/解析度像 NES（約 256×240）\" yes. \"雲、海、沙灘、山丘\" etc. \"右側山丘上有深色植被/岩石\"。 \"海面有波浪白線\"。 \"左下角有黑色區塊?\" There is a black bar at bottom spanning almost full width, maybe height ~40 px. Also there is a tiny black vertical line at left edge? Not important.\n\nFinal answer desired oververbosity 5: moderate. Use bullet list. Include score. Maybe \"0-10 可呈現分數：8/10\". Good.\n\nNeed ensure \"圖片\" yes. Maybe \"有圖片（背景圖）\". \"沒有角色/對話框/選單/文字\". \"畫面正常，未當機、非全黑。\" \"底部黑條可能是對話框保留區或 overscan，不影響判定。\" Good.\n\nLet's write.",
+              "provider_specific_fields": {
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {}
+          }
+        ],
+        "usage": {
+          "completion_tokens": 1259,
+          "prompt_tokens": 276,
+          "total_tokens": 1535,
+          "completion_tokens_details": {
+            "reasoning_tokens": 1050,
+            "text_tokens": 209
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "image_tokens": 197
+          }
+        },
+        "metadata": {
+          "weight_version": "default",
+          "weight_versions": [
+            {
+              "version": "default",
+              "start": 0,
+              "end": 1259
+            }
+          ]
+        }
+      },
+      "response_text": "我看到的是 NES 風格的像素海灘背景圖：\n\n- **畫面內容**：藍天、白雲、藍色海洋、白色浪花、沙灘，右側有深色山丘/岩石與植被。像是一張風景背景圖。\n- **角色**：沒有看到任何角色。\n- **對話框**：沒有。\n- **選單**：沒有。\n- **文字**：沒有。\n- **圖片**：有，這是一張點陣像素背景圖。\n- **畫面狀態**：正常。不是全黑，也沒有明顯當機破圖；底部有一大塊黑色區域，可能是預留給對話框/文字的位置，或 NES 畫面裁切/黑邊。\n- **可呈現分數**：**8/10**  \n  作為 NES 背景畫面，構圖與配色清楚、可正常顯示；但以 galgame 截圖來說，缺少角色、對話框與選單，資訊量偏少。"
+    },
+    "verify/frames/final/06_gallery_000.png": {
+      "image": "verify/frames/final/06_gallery_000.png",
+      "model": "deepseek",
+      "question": "這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。",
+      "gateway": "http://127.0.0.1:21000/v1/chat/completions",
+      "elapsed_s": 1.63,
+      "ok": true,
+      "attempt": 1,
+      "error": null,
+      "raw": {
+        "id": "15edff60d6c54d568940dfb58a22d0e6",
+        "created": 1798656854,
+        "model": "deepseek",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "根據這張 NES（紅白機）風格的截圖，以下是我觀察到的細節：\n\n**畫面內容描述：**\n*   **菜單/UI**：畫面頂部有明顯的選單介面。左上方顯示「图片回顾」（圖片回顧/畫廊模式）以及一個垂直滾動條圖示；右上方則有計數器顯示「000 / 296」，表明這是遊戲內第 0 張（或正在讀取中）的圖片，總共有 296 張。\n*   **圖片/場景**：畫面主體是一幅 8-bit 像素風格的風景畫。內容包含湛藍的天空、大朵的白雲、深藍色的海洋、白色的海浪、米黃色的沙灘，以及右側遠處深色的山丘和樹木。\n*   **角色**：畫面中**沒有**任何人物或角色立繪。\n*   **對話框**：畫面下方有一個佔據將近一半高度的純黑色矩形區塊，這通常是視覺小說（Galgame）用來顯示對話文字或角色頭像的區域，但目前是**空的**，沒有任何文字。\n*   **其他**：最左側邊緣有幾像素寬的垂直黑條，可能是模擬器邊框或截圖邊緣。\n\n**畫面是否正常：**\n是的，畫面**完全正常**。雖然下方有大面積黑色，但在 NES 遊戲中，這種將對話框與背景分離的設計非常常見（或者是因為當前處於純畫廊模式，尚未載入文字）。畫面沒有全黑、沒有當機、沒有出現亂碼或圖形破損，色彩與像素排列都清晰可見。\n\n**0-10 可呈現分數：9 / 10**\n扣掉的一分是因為底部黑色對話框區域佔比過大且完全空白，若這是遊戲設計本身（如畫廊模式），則整體呈現已達到該平台應有的水準，復古氛圍還原度很高。",
+              "role": "assistant",
+              "reasoning_content": "1.  **分析用户请求：**\n    *   **输入：** 一张图片，描述为NES galgame截图。\n    *   **任务：**\n        *   描述所看到的内容。\n        *   识别元素：角色、对话框、菜单、图片。\n        *   评估画面是否正常（无崩溃、无全黑屏）。\n        *   给出0-10的呈现评分。\n\n2.  **分析图片：**\n    *   **整体风格：** 8位像素艺术，典型的NES（任天堂娱乐系统）美学。色彩调色板有限（蓝色、白色、黑色、深蓝色、米色/棕色）。\n    *   **场景：** 一幅风景画。天空、云朵、海洋、沙滩、远处的山峦/植被。\n    *   **UI/菜单元素（顶部）：**\n        *   左上角：一个垂直滚动条图标，旁边有日文汉字“图片回顾”（图片回放/回顾）。\n        *   右上角：一个计数器，显示“000 / 296”。\n    *   **底部：** 一个大的纯黑色矩形区域。这通常是NES游戏（尤其是视觉小说或galgame）中用来显示对话框的区域，但此处它是空的（无文本，无角色头像）。在rect下方图片的最底部还有一条小的垂直像素条，可能是边框或模拟器伪影。\n    *   **无角色：** 画面中没有任何人物或角色精灵。\n    *   **无对话框文字：** 底部黑色方框是空的。\n\n3.  **评估请求的特定方面：**\n    *   **角色：** 无。纯风景。\n    *   **对话框：** 有（底部的黑色方框），但为空。\n    *   **菜单：** 有（顶部的UI元素：“图片回顾”和“000 / 296”）。\n    *   **图片/场景：** 有（海滩、海洋、天空、云朵、山峦）。\n    *   **是否正常？：** 是的，画面看起来完整。没有全黑（纯黑），没有崩溃，没有故障。这些元素是标准NES视觉小说画廊/回顾模式的典型特征。\n    *   **0-10分：** 鉴于它是该特定场景/游戏的有效截图，得分应为8-10。它清晰、识别度高，并符合预期的复古审美。我会给9分（扣一分是因为底部黑框有一大部分空着，但这是游戏当时正常状态，并非错误）。或者给10分，因为它完全符合描述。确定为9/10。\n\n4.  **起草回答（中文，与用户语言匹配）：**\n    *   *结构：*\n        *   整体描述。\n        *   具体元素划分（菜单、场景、角色、对话框）。\n        *   稳定性评估（是否正常）。\n        *   评分（0-10）。\n    *   *起草内容：*\n        *   描述：这是一张典型的NES（红白机）像素风格的视觉小说/图片回顾画面。\n        *   元素：顶部左侧有“图片回顾”的日文/汉字以及滚动条；右侧有“000 / 296”的计数指示；画面主体是海滩风景（蓝天白云、大海、沙滩、远处的山岩和树木）；底部有一个纯黑色的大方块，通常是预留的对话框或文字显示区，但目前是空的。没有出现任何角色立绘。\n        *   状态：画面正常，没有全黑或当机（底部黑框虽然大，但这是复古游戏UI常见设计，顶部的UI和主画面都清晰可见）。\n        *   评分：9 / 10。\n\n5.  **精炼输出：**\n    *   确保回答严格遵循用户提出的几个问题（看到了什么、是否有角色/对话框/菜单/图片、是否正常、0-10分）。\n    *   保持语气客观且具有描述性。\n    *   添加日文汉字对应的中文翻译以给用户提供上下文：“图片回顾”（图片浏览/回顾）。\n\n6.  **最终润色（起草过程中的自我修正）：**\n    *   *修正：* 用户询问“是否有角色”。明确说明“無角色”。\n    *   *修正：* 用户询问“是否有对话框”。说明“底部有黑色对话框区域，但目前为空”。\n    *   *修正：* 检查是否有任何崩溃迹象。没有。彩色像素、清晰的层级、没有奇怪的颜色杂讯。这看起来就是正常的目录/画廊模式。评分定为9。\n\n7.  **最终输出生成。**（根据这些步骤生成中文回答）。",
+              "provider_specific_fields": {
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {}
+          }
+        ],
+        "usage": {
+          "completion_tokens": 1368,
+          "prompt_tokens": 276,
+          "total_tokens": 1644,
+          "completion_tokens_details": {
+            "reasoning_tokens": 947,
+            "text_tokens": 421
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "image_tokens": 197
+          }
+        },
+        "metadata": {
+          "weight_version": "default",
+          "weight_versions": [
+            {
+              "version": "default",
+              "start": 0,
+              "end": 1368
+            }
+          ]
+        }
+      },
+      "response_text": "根據這張 NES（紅白機）風格的截圖，以下是我觀察到的細節：\n\n**畫面內容描述：**\n*   **菜單/UI**：畫面頂部有明顯的選單介面。左上方顯示「图片回顾」（圖片回顧/畫廊模式）以及一個垂直滾動條圖示；右上方則有計數器顯示「000 / 296」，表明這是遊戲內第 0 張（或正在讀取中）的圖片，總共有 296 張。\n*   **圖片/場景**：畫面主體是一幅 8-bit 像素風格的風景畫。內容包含湛藍的天空、大朵的白雲、深藍色的海洋、白色的海浪、米黃色的沙灘，以及右側遠處深色的山丘和樹木。\n*   **角色**：畫面中**沒有**任何人物或角色立繪。\n*   **對話框**：畫面下方有一個佔據將近一半高度的純黑色矩形區塊，這通常是視覺小說（Galgame）用來顯示對話文字或角色頭像的區域，但目前是**空的**，沒有任何文字。\n*   **其他**：最左側邊緣有幾像素寬的垂直黑條，可能是模擬器邊框或截圖邊緣。\n\n**畫面是否正常：**\n是的，畫面**完全正常**。雖然下方有大面積黑色，但在 NES 遊戲中，這種將對話框與背景分離的設計非常常見（或者是因為當前處於純畫廊模式，尚未載入文字）。畫面沒有全黑、沒有當機、沒有出現亂碼或圖形破損，色彩與像素排列都清晰可見。\n\n**0-10 可呈現分數：9 / 10**\n扣掉的一分是因為底部黑色對話框區域佔比過大且完全空白，若這是遊戲設計本身（如畫廊模式），則整體呈現已達到該平台應有的水準，復古氛圍還原度很高。"
+    },
+    "verify/frames/final/07_gallery_100.png": {
+      "image": "verify/frames/final/07_gallery_100.png",
+      "model": "deepseek",
+      "question": "這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。",
+      "gateway": "http://127.0.0.1:21000/v1/chat/completions",
+      "elapsed_s": 0.12,
+      "ok": true,
+      "attempt": 1,
+      "error": null,
+      "raw": {
+        "id": "aa82ebb2177b46e7b8e4b10a53a586a8",
+        "created": 1798656866,
+        "model": "deepseek",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "我看到的是 NES/FC 風格的像素畫面，整體正常，沒有全黑或明顯當機。\n\n- **角色**：畫面中央有一位動漫風格少女立繪，棕色頭髮綁馬尾，穿水手服（藍色衣領、白上衣、紅色蝴蝶結），表情是張嘴微笑。\n- **背景/圖片**：室內場景，有窗簾、窗戶、櫃子/書架、瓶罐、電視或螢幕等像素背景。\n- **對話框**：畫面下方有一條黑色長條文字框，但目前是空白的，沒有對話文字。\n- **選單/狀態列**：畫面上方有像素文字與數字，左側看起來像「画像回復」之類的日文，右側是「100 / 296」。\n- **畫面狀態**：正常，角色、背景、UI 都有呈現；只有下方文字框是黑色，並非整張全黑。\n\n可呈現分數：**7.5/10**。  \n理由：畫面清楚可辨識、角色與背景完整，但下方對話框空白、上方文字略模糊，作為 galgame 截圖少了對話內容。",
+              "role": "assistant",
+              "reasoning_content": "We need answer in Traditional Chinese likely. Need describe NES galgame screenshot. Need mention character/dialogue/menu/image? Is screen normal, crash/black? Give 0-10 presentability score. Need analyze image.\n\nImage shows NES/Famicom-style pixel art. Top-left Japanese text? \"回 片 回 復\"? Actually top left maybe \"回 片 回 復\"? Wait NES galgame screenshot. Top bar has ... Let's inspect: At top left: \"回 片 回 復\"? Could be \"CG 回 復\"? Hmm image: Top left text: first char? Looks like \"回\" then \"片\"? then \"回\"? \"復\"? Maybe \"CG 回 復\"? Actually maybe \"CG 回 復\" (CG recovery)? Let's zoom mentally. It appears \"回 片 回 復\" no, maybe \"回 片 回 復\" due pixel. Top right: \"1 0 0 / 2 9 6\" maybe 100/296. The top bar maybe status/menu: left \"回 片 回 復\"? Wait likely \"画像回復\" (image recovery)? In Japanese: \"画像回復\" = image restoration? Characters: 画 (picture), 像 (image), 回, 復. At pixel maybe \"画 像 回 復\". Top left has four kanji: 画? 像? 回? 復? It might be \"画像回復\" which means \"image recovery/restore\". But the first char maybe 回? Actually image: characters: \"回 片 回 復\"? Hmm.\n\nLet's inspect: top left four characters. First resembles \"回\" (box in box). Second maybe \"片\"? Third \"回\" fourth \"復\". Actually \"回 片 回 復\" nonsensical. Maybe \"CG 回 復\"? No. The first char could be \"画\" pixel? In NES font, \"画\" resembles box with lines? Could be \"画\". Second char \"像\"? In pixel font, \"像\" complicated. Maybe.\n\nTop right \"100 / 296\" indicates CG gallery? \"100/296\" maybe number of images? Top left \"画像回復\" means \"image restore\" maybe a menu option. This is likely a \"gallery\" or debug menu? The screenshot has a character portrait: a girl with brown hair in ponytail, blue sailor collar uniform, red bow, smiling with open mouth (fang? tooth). Background: room with window/curtain, desk/chair? Shelf with bottles, TV? The character image occupies center, background. The bottom area is a solid black bar, likely dialogue box but empty? It covers lower portion. So no text in dialogue box. It may be normal? But bottom black rectangle is large; no dialogue text visible. Could be a visual novel/galgame screenshot with text box empty due to being at an event? But the top bar has \"画像回復\" and \"100/296\" maybe in a gallery mode, not dialogue. Screen is normal pixel art, not all black/crash. Score? We need give 0-10 \"可呈現分數\" maybe how presentable? It's a low-res NES screenshot, but normal. Could be 7/10 or 8/10? Need infer.\n\nUser asks: \"這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。\" Translation: This is a NES galgame screenshot. Please describe what you see; are there characters/dialogue box/menu/image? Is the screen normal, any crash or all black? Give 0-10 presentability score.\n\nWe need answer in Chinese. We should describe: NES 像素風格，畫面中央有動漫風格女孩，棕色馬尾，水手服，紅色蝴蝶結，張嘴笑。背景是室內，有窗簾、窗戶、書架/櫃子、瓶子、電視/螢幕等。上方有選單/狀態列：左側日文「画像回復」？右側「100 / 296」。下方有黑色對話框/文字框，但目前空白，沒有文字。沒有當機或全黑；畫面正常。分數 maybe 7/10 or 8/10? Because it's a valid game screen, but low-res, bottom text box empty, maybe not full presentation. Could give 7/10. Need maybe mention \"圖片\" yes character CG/立繪；\"選單/狀態列\" yes; \"對話框\" yes but blank. No crash. Score 7? If \"可呈現分數\" maybe 8? Let's think.\n\nNeed be careful: Top left might be \"画像回復\" (image restore). Top right \"100/296\" likely \"100 / 296\" numbers. Could mention \"左上可能是『画像回復』或類似選單字樣，右上為『100/296』\". Since pixel font hard to read, qualify.\n\nNeed maybe mention no dialogue text, black bar may be textbox. The black bar has no text, so if this is a galgame, the dialogue box is empty; maybe due to screenshot timing or menu. It's not all black; only bottom portion is black. Screen is normal, no obvious crash. There is a visible image. Score: 7.5? But asked 0-10. We can give 7/10 or 8/10. Need maybe \"可呈現分數\" maybe \"8/10（以 NES 畫面而言清晰、有角色立繪與背景；但下方文字框空白、上方選單文字略模糊）\". That seems reasonable.\n\nNeed answer in Traditional Chinese. Could structure:\n\n- 角色：中央有一位動漫風格少女，棕髮馬尾、水手服、紅領結，表情笑/張口。\n- 背景/圖片：室內場景，窗簾、窗、櫃子、瓶罐、電視等；屬立繪/背景圖。\n- 對話框：下方有黑色長條文字框，但目前空白無文字。\n- 選單/狀態列：上方有像素文字，左上疑似「画像回復」，右上「100 / 296」。\n- 畫面狀態：正常，非全黑、無明顯當機；僅下方區塊黑。\n- 分數：7/10 或 8/10. Explain: 可辨識、可玩，但文字框空白、解析度低。\n\nNeed maybe mention \"NES galgame\" maybe \"FC/NES 風格\". Let's craft final with moderate detail. No need over-explain.\n\nBut let's consider if there is any hidden issue: The image might be from a \"NES galgame\" maybe a ROM hack or homebrew? Character maybe from \"Metal Slader Glory\"? No, NES galgame? \"Nakayama Miho no Tokimeki High School\"? No. Top left \"画像回復\" maybe \"Image Recovery\" in a gallery? It might be \"100/296\" indicating \"100/296\" images recovered. Bottom black box empty might be dialogue area. The screen appears normal, but maybe there is no dialogue because it's an image viewer mode. Score maybe 8/10. \"可呈現分數\" maybe \"可呈現\" means how well it can be presented/displayed? I'd give 8 because it's clean pixel art but limited palette, maybe lower if expected full galgame scene with text. But \"畫面是否正常\" yes.\n\nNeed maybe not mention \"疑似\" as fact. Use \"看起來像\". Final in Traditional Chinese.\n\nPotential final:\n\n「我看到的是 NES/FC 風格的像素畫面。中央有一位動漫少女立繪：棕色頭髮綁馬尾、水手服（藍領、白上衣、紅蝴蝶結），嘴巴張開微笑。背景是室內，有窗簾、窗戶、櫃子/書架、瓶罐、電視或螢幕等。上方有狀態/選單列：左邊有幾個像素漢字，約略像『画像回復』；右邊是『100 / 296』。下方有一條黑色對話框/文字框，但目前空白、沒有對話文字。畫面本身正常，沒有全黑或明顯當機；只有下方文字框是黑色。以 NES 截圖的可辨識度與完整度來說，我給 8/10（角色、背景、UI 都在，但文字框空白、字體較模糊）。」\n\nCould give 7/10? Which is better? \"可呈現分數\" maybe if \"presentability\" as image quality: NES low res, but normal. 8 seems fine. Maybe 7 if strict because text box empty and top bar text unreadable. I can say 7.5/10 or 8/10. Since asked 0-10, use integer or half? \"7.5/10\" okay. But likely they want integer. I'll give 7/10? Let's decide.\n\nMaybe \"可呈現分數\" means \"how presentable is this screenshot as a NES galgame screenshot?\" It has a character, background, UI, but no dialogue text. It's a valid game screen, not broken. I'd give 8/10 because it's clearly a working game with recognizable art. But if \"galgame\" expects dialogue, empty text box lowers. 7/10 maybe more balanced. Let's pick 7.5/10? The prompt says \"給 0-10 可呈現分數\" maybe not necessarily integer. I'll give \"7.5/10\". But final answer should be concise. I can say \"7.5/10（或 8/10）\". Hmm.\n\nNeed ensure no all black: only bottom black. No crash. No menu? Actually top bar could be menu/status. \"圖片\" yes. \"對話框\" yes but blank. \"選單\" yes top. \"角色\" yes.\n\nLet's final. \n",
+              "provider_specific_fields": {
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {}
+          }
+        ],
+        "usage": {
+          "completion_tokens": 2396,
+          "prompt_tokens": 276,
+          "total_tokens": 2672,
+          "completion_tokens_details": {
+            "reasoning_tokens": 2147,
+            "text_tokens": 249
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "image_tokens": 197
+          }
+        },
+        "metadata": {
+          "weight_version": "default",
+          "weight_versions": [
+            {
+              "version": "default",
+              "start": 0,
+              "end": 2396
+            }
+          ]
+        }
+      },
+      "response_text": "我看到的是 NES/FC 風格的像素畫面，整體正常，沒有全黑或明顯當機。\n\n- **角色**：畫面中央有一位動漫風格少女立繪，棕色頭髮綁馬尾，穿水手服（藍色衣領、白上衣、紅色蝴蝶結），表情是張嘴微笑。\n- **背景/圖片**：室內場景，有窗簾、窗戶、櫃子/書架、瓶罐、電視或螢幕等像素背景。\n- **對話框**：畫面下方有一條黑色長條文字框，但目前是空白的，沒有對話文字。\n- **選單/狀態列**：畫面上方有像素文字與數字，左側看起來像「画像回復」之類的日文，右側是「100 / 296」。\n- **畫面狀態**：正常，角色、背景、UI 都有呈現；只有下方文字框是黑色，並非整張全黑。\n\n可呈現分數：**7.5/10**。  \n理由：畫面清楚可辨識、角色與背景完整，但下方對話框空白、上方文字略模糊，作為 galgame 截圖少了對話內容。"
+    },
+    "verify/frames/final/08_gallery_295.png": {
+      "image": "verify/frames/final/08_gallery_295.png",
+      "model": "deepseek",
+      "question": "這是 NES galgame 截圖。請描述你看到什麼;是否有角色/對話框/選單/圖片?畫面是否正常、有無當機或全黑?給 0-10 可呈現分數。",
+      "gateway": "http://127.0.0.1:21000/v1/chat/completions",
+      "elapsed_s": 0.1,
+      "ok": true,
+      "attempt": 1,
+      "error": null,
+      "raw": {
+        "id": "a1dbbcd5c99c413cbd2b6a4ed748e7f3",
+        "created": 1798656873,
+        "model": "deepseek",
+        "object": "chat.completion",
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "這是一張 NES（紅白機）風格的 galgame 遊戲截圖。以下是具體的描述：\n\n*   **角色**：畫面中央有一位女性角色立繪。她留著棕色雙馬尾，身穿白色上衣搭配深灰色背心。臉部表情簡單，有明顯的腮紅，呈現出經典的像素畫風。\n*   **對話框/選單**：畫面底部有一個大面積的純黑色區塊，這通常是 galgame 中的對話框，但目前沒有顯示任何文字。畫面上方有兩個 UI 元素：左上角寫著「图片回顧」，右上角顯示「295/296」，表明這是畫廊模式中的第 295 張圖片。\n*   **圖片/背景**：角色身後是校園或城市街景，有紅色的建築物、藍色窗戶、灰色的樹幹和藍色的灌木叢。\n*   **畫面狀態**：畫面整體正常，色彩鮮豔，沒有當機或全黑的情況（底部的黑色是對話框預留區域，並非當機）。\n*   **可呈現分數**：**9/10**。畫面結構完整，像素風格清晰，沒有明顯的破圖或錯誤，唯一的扣分點是底部對話框比例較大，遮擋了部分背景。",
+              "role": "assistant",
+              "reasoning_content": "1.  **分析用户请求：**\n    *   用户提供了一张NES（红白机）风格的galgame截图。\n    *   用户要求描述所看到的内容。\n    *   用户询问画面中是否有角色、对话框、菜单或图片。\n    *   用户询问画面是否正常，是否有当机或全黑的情况。\n    *   用户要求给出0-10分的可呈现分数。\n\n2.  **分析图片内容：**\n    *   **风格与平台：** 像素艺术风格，色块明显，是典型的8位机/FC游戏画面。从视觉特征来看，很可能是FC上的某款日式文字冒险游戏或类似风格的独立游戏。\n    *   **角色（立绘）：** 画面中央有一名女性角色。她有着棕色头发，扎着双马尾，穿着白色上衣配深色背心/裙装。面部表情简单，有脸颊的红色像素块表现腮红，眼睛和嘴巴也由像素构成。\n    *   **背景：** 角色身后是户外场景。可以看到红色的建筑（可能是教学楼或公寓）、蓝色的窗户、灰色的树枝以及地面上的蓝色灌木/花丛。整体配色鲜明，像素感强。\n    *   **UI元素/菜单：**\n        *   左上角有文字“图片回顧”（繁体中文），提示该截图来自游戏中的一页图片回顾或画廊模式。\n        *   右上角有数字“295/296”，表明这是整个图库中的第295张图片，总共296张。\n        *   画面底部有一大块纯黑色的区域。在galgame中，这通常用作**对话框**的位置，但目前没有文字内容显示。\n\n3.  **评估画面状态与评分：**\n    *   **画面状态：** 色彩鲜亮，像素边缘清晰。背景和人物立绘完整呈现，没有明显的图像损坏或撕裂。\n    *   **当机/全黑：** 底部黑色矩形是预留的对话框区域，并非画面故障。整张图除了这个对话框外，其余部分均正常显示，所以不会判定为当机或全黑。\n    *   **评分（0-10）：** 基于以上分析，画面功能正常，构图完整，没有明显异常。我会给出一个高分，例如9分（扣1分是因为底部对话框占用了较大空间，导致画面不像游戏主界面那样饱满）。\n\n4.  **组织回答结构：**\n    *   先总体概括图片类型（NES风格galgame截图）。\n    *   分点描述：角色/立绘、背景/场景、UI/菜单元素。\n    *   回答用户关于是否当机或全黑的问题。\n    *   给出一个合理的0-10分评分及理由。",
+              "provider_specific_fields": {
+                "refusal": null
+              }
+            },
+            "provider_specific_fields": {}
+          }
+        ],
+        "usage": {
+          "completion_tokens": 842,
+          "prompt_tokens": 276,
+          "total_tokens": 1118,
+          "completion_tokens_details": {
+            "reasoning_tokens": 568,
+            "text_tokens": 274
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "image_tokens": 197
+          }
+        },
+        "metadata": {
+          "weight_version": "default",
+          "weight_versions": [
+            {
+              "version": "default",
+              "start": 0,
+              "end": 842
+            }
+          ]
+        }
+      },
+      "response_text": "這是一張 NES（紅白機）風格的 galgame 遊戲截圖。以下是具體的描述：\n\n*   **角色**：畫面中央有一位女性角色立繪。她留著棕色雙馬尾，身穿白色上衣搭配深灰色背心。臉部表情簡單，有明顯的腮紅，呈現出經典的像素畫風。\n*   **對話框/選單**：畫面底部有一個大面積的純黑色區塊，這通常是 galgame 中的對話框，但目前沒有顯示任何文字。畫面上方有兩個 UI 元素：左上角寫著「图片回顧」，右上角顯示「295/296」，表明這是畫廊模式中的第 295 張圖片。\n*   **圖片/背景**：角色身後是校園或城市街景，有紅色的建築物、藍色窗戶、灰色的樹幹和藍色的灌木叢。\n*   **畫面狀態**：畫面整體正常，色彩鮮豔，沒有當機或全黑的情況（底部的黑色是對話框預留區域，並非當機）。\n*   **可呈現分數**：**9/10**。畫面結構完整，像素風格清晰，沒有明顯的破圖或錯誤，唯一的扣分點是底部對話框比例較大，遮擋了部分背景。"
+    }
+  }
+}

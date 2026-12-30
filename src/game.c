@@ -4,10 +4,16 @@
  * blob text/flow streamers live in engine.s.  This file drives the game:
  *
  *   title -> route beat 0 -> ... -> /end/ -> ending[route] -> title
+ *   title --(B)--> gallery (all 296 screens, wraps) --(A/START)--> title
  *
  * Each beat is read from the flow bytecode in the data blob.  Dialogue is
  * rendered from 64-byte text records (win + 2 lines of resolved glyphs) into
  * the bottom dialogue box using ExRAM mode 1 tiles (palette 3).
+ *
+ * The title screen shows a "按B圖片回顧" hint (top row).  The gallery draws
+ * "圖片回顧" plus a "NNN/296" counter on the top row, then displays every
+ * screen in art/nes/screens.json order; LEFT/RIGHT step by one (wrapping),
+ * UP/DOWN step by ten.
  *
  * SELECT toggles CPU auto-play.  Affection for the active girl is drawn as
  * "好感度 NN" just above the dialogue box.
@@ -36,12 +42,33 @@ extern unsigned char cur_win;
 extern unsigned int title_idx;
 extern unsigned char glyph_digits[80];
 extern unsigned char glyph_label[24];
+extern unsigned char gallery_glyphs[56];
+extern unsigned int n_screens;
 
-#define ST_TITLE  0
-#define ST_TEXT   1
-#define ST_CHOICE 2
-#define ST_ENDING 3
-#define NROUTE    6
+#define ST_TITLE   0
+#define ST_TEXT    1
+#define ST_CHOICE  2
+#define ST_ENDING  3
+#define ST_GALLERY 4
+#define NROUTE     6
+
+/* engine_poll() bit mask.  The 6502 read loop shifts the first controller
+ * bit (A) up to bit 7, so the physical order is the reverse of the natural
+ * "bit0 = A" one.  See the note in src/engine.s.  */
+#define PAD_A      0x80u
+#define PAD_B      0x40u
+#define PAD_SELECT 0x20u
+#define PAD_START  0x10u
+#define PAD_UP     0x08u
+#define PAD_DOWN   0x04u
+#define PAD_LEFT   0x02u
+#define PAD_RIGHT  0x01u
+
+/* gallery glyph-table indices inside gallery_glyphs[win*14 .. win*14+13] */
+#define GAL_LABEL_FIRST 2u   /* "圖片回顧" */
+#define GAL_LABEL_N     4u
+#define GAL_SLASH       6u   /* '/' */
+#define GAL_HINT_N      6u   /* "按B圖片回顧" */
 
 unsigned char aff[6];
 unsigned char game_state;
@@ -52,6 +79,7 @@ unsigned int  ch_sel, ch_unsel;
 unsigned char ch_whom, ch_dA, ch_dB;
 unsigned int  ch_screen;
 unsigned int  auto_delay;
+unsigned int  gallery_idx;
 
 /* ------------------------------------------------------------- drawing */
 
@@ -154,6 +182,73 @@ static unsigned int flow_u16(void)
     return lo | (hi << 8);
 }
 
+/* ---- gallery / title overlay ---------------------------------------------
+ * Both draw into the top nametable row (ty=0, which covers tile rows 0-1),
+ * so the artwork below row 1 is never touched.  CHR window ($5130) must
+ * already match the screen that engine_load() put on screen; the glyphs were
+ * injected into every window by tools/build.py.
+ */
+static void put_digit(unsigned char d, unsigned char tx, unsigned char ty)
+{
+    unsigned char bank = glyph_digits[cur_win * 20u + d * 2u];
+    unsigned char tile = glyph_digits[cur_win * 20u + d * 2u + 1u];
+    put_glyph(bank, tile, tx, ty);
+}
+
+static void put_gal(unsigned char chidx, unsigned char tx, unsigned char ty)
+{
+    unsigned char bank = gallery_glyphs[cur_win * 14u + chidx * 2u];
+    unsigned char tile = gallery_glyphs[cur_win * 14u + chidx * 2u + 1u];
+    put_glyph(bank, tile, tx, ty);
+}
+
+/* "圖片回顧" (left) + "NNN/296" (right) on the top row */
+static void draw_gallery_hud(unsigned int idx)
+{
+    unsigned char i, tx;
+    unsigned int total = n_screens;
+
+    if (total == 0u) {
+        total = 1u;
+    }
+    MMC5_CHRWIN = cur_win;
+    PPUMASK = 0;
+    MMC5_EXRAMMODE = 2;
+    for (i = 0; i < GAL_LABEL_N; i++) {
+        put_gal((unsigned char)(GAL_LABEL_FIRST + i),
+                (unsigned char)(1u + i * 2u), 0u);
+    }
+    tx = 17u;
+    put_digit((unsigned char)(idx / 100u), tx, 0u);
+    tx = (unsigned char)(tx + 2u);
+    put_digit((unsigned char)((idx / 10u) % 10u), tx, 0u);
+    tx = (unsigned char)(tx + 2u);
+    put_digit((unsigned char)(idx % 10u), tx, 0u);
+    tx = (unsigned char)(tx + 2u);
+    put_gal(GAL_SLASH, tx, 0u);
+    tx = (unsigned char)(tx + 2u);
+    put_digit((unsigned char)(total / 100u), tx, 0u);
+    tx = (unsigned char)(tx + 2u);
+    put_digit((unsigned char)((total / 10u) % 10u), tx, 0u);
+    tx = (unsigned char)(tx + 2u);
+    put_digit((unsigned char)(total % 10u), tx, 0u);
+    finish_draw();
+}
+
+/* "按B圖片回顧" on the title screen */
+static void draw_title_hint(void)
+{
+    unsigned char i;
+
+    MMC5_CHRWIN = cur_win;
+    PPUMASK = 0;
+    MMC5_EXRAMMODE = 2;
+    for (i = 0; i < GAL_HINT_N; i++) {
+        put_gal(i, (unsigned char)(1u + i * 2u), 0u);
+    }
+    finish_draw();
+}
+
 #ifdef TEST_BOOT
 /* tiny ROM used to screenshot one screen + text record without playing. */
 void main(void)
@@ -189,19 +284,68 @@ void main(void)
         if (game_state == ST_TITLE) {
             screen_idx = title_idx;
             engine_load();
+            draw_title_hint();
             t = 0;
             for (;;) {
                 p = engine_poll();
-                if (p & 0x04u) {
-                    auto_mode ^= 1u;
+                if (p & (PAD_SELECT | 0x04u)) {
+                    auto_mode ^= 1u;               /* SELECT / legacy */
                     p = 0;
                 }
-                if (p & 0x09u) break;              /* A or START */
+                if (p & (PAD_B | 0x02u)) {         /* B -> gallery */
+                    gallery_idx = 0u;
+                    game_state = ST_GALLERY;
+                    break;
+                }
+                if (p & (PAD_A | PAD_START | 0x01u | 0x08u)) break;
                 if (auto_mode && ++t > 150u) break;
             }
+            if (game_state == ST_GALLERY) continue;
             flow_prog = route;
             engine_flow_start();
             game_state = ST_TEXT;
+            continue;
+        }
+
+        if (game_state == ST_GALLERY) {
+            screen_idx = gallery_idx;
+            engine_load();
+            draw_gallery_hud(gallery_idx);
+            for (;;) {
+                p = engine_poll();
+                if (p & (PAD_A | PAD_START)) {     /* A / START -> title */
+                    game_state = ST_TITLE;
+                    break;
+                }
+                if (p & PAD_RIGHT) {               /* RIGHT +1 */
+                    gallery_idx++;
+                    if (gallery_idx >= n_screens) {
+                        gallery_idx = 0u;
+                    }
+                } else if (p & PAD_LEFT) {         /* LEFT -1 */
+                    if (gallery_idx == 0u) {
+                        gallery_idx = n_screens - 1u;
+                    } else {
+                        gallery_idx--;
+                    }
+                } else if (p & PAD_DOWN) {         /* DOWN +10 */
+                    gallery_idx += 10u;
+                    if (gallery_idx >= n_screens) {
+                        gallery_idx -= n_screens;
+                    }
+                } else if (p & PAD_UP) {           /* UP -10 */
+                    if (gallery_idx < 10u) {
+                        gallery_idx += n_screens - 10u;
+                    } else {
+                        gallery_idx -= 10u;
+                    }
+                } else {
+                    continue;
+                }
+                screen_idx = gallery_idx;
+                engine_load();
+                draw_gallery_hud(gallery_idx);
+            }
             continue;
         }
 
