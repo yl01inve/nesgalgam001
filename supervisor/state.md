@@ -103,3 +103,20 @@
   4. 用 API 建立公開 repo `yl01inve/nesgalgam001`,首次 commit `b9d01df`(1603 檔),push 成功;啟用 Pages(source `main` /docs)→ **https://yl01inve.github.io/nesgalgam001/**。token 全程經 credential helper,未落地。
 - **仍缺(下一步交棒)**:① **圖片回顧(gallery)模式尚未實作**——`src/game.c` 目前只有 ST_TITLE/ST_TEXT/ST_CHOICE/ST_ENDING,這是唯一未達 DONE 的玩法項;② FLUX 真 CG 尚未替换 placeholder;③ 最終 A/B 雙模型多模態驗證;④ `FINAL_REPORT.md`。
 - 建議:A3 收尾後,新開 worker 專攻 gallery(圖片回顧預設全開,可用 `art/gallery/` 既有素材),再換 B 做獨立多模態驗證。
+
+
+## 更新 (2026-12-30 18:05) — P3:M1 中文對話 / M2 標題流程 / M3 CPU 自動遊玩 完成 (worker A/deepseek)
+- **M1 中文對話(完成)**
+  - `tools/pack_chr.py`:每個 window 追加 `0123456789▶●好感度` glyph(重打包;`tools/verify_pack.py` 仍 296/296 worst diff 0,CHR 253/256 banks;W0 421/W1 433/W2 399/W3 371 字)。
+  - `tools/build.py`:blob 新增 128 B header、**文字表 414 筆(64 B/筆,已解析成 [bank,tile])**、**流程 bytecode 12 段**;blob 484,404/507,904 B(30 banks)。自解 `records=296 fails=0 worst_diff=0`。
+  - `src/engine.s`:新增 `engine_text_start/engine_seq_next/engine_flow_start/engine_flow_next`(24-bit banked 串流);修 3 bug(read_seq 進場寫 $5115、program table 絕對位移、flow offset 轉指標)。
+  - `src/game.c`:文字繪製(line0 ty25/26、line1 ty27/28、tx=1 起,ExRAM=(3<<6)|glyphbank palette3);`tools/check_text.py` 對 W0–W3 **nametable 0/960、ExRAM 0/960**。截圖 `verify/frames/p3/text_screen0.png` 等。
+- **M2 標題/流程(完成)**:標題→route0 beat0;A/START 前進;choice 以 `▶` 游標顯示、A 確認→好感度加減(存 BSS,畫面顯示「好感度 NN」);SELECT 切換自動。實跑 0→3→18。
+- **M3 CPU 自動遊玩(完成)**:開機預設 auto。`logs/p3_autoplay_5min.log`=18000 frames errors=0 fps=404.2;`logs/track_autoplay_30min.log`=108000 frames **errors=0、programs_seen=0..11、unique_screens=295**(6 路線 + 6 結局全跑過)。
+- **關鍵指令**
+  - 打包:`/usr/bin/python3 tools/build.py` → `records=296 fails=0 worst_diff=0`
+  - 整合驗收:`/usr/bin/python3 tools/verify_p3.py` → `screen_exact=30/30 text_pass=4/4 FAILS=0`
+  - 單張文字:`tools/mk_test_text.py <screen_idx> <text_id|none> out.nes` + `node tools/dump_state.mjs out.nes d.bin 150` + `tools/check_text.py d.bin <screen_idx> <text_id> 0`
+  - 自動遊玩追蹤:`node tools/track_game.mjs build/nesgalgam001.nes 108000 logs/track_autoplay_30min.log`
+- **待辦(下一回合)**:圖片回顧模式(預設全開)、標題選單/選角、ALONE 開場串入、FLUX 真 CG、GitHub repo+Pages、A/B 雙模型多模態最終驗收。
+- ROM`build/nesgalgam001.nes` md5 `bc7c02d800c904c242ab3189c4c273fc`、SHA-256 `abee875dcf4d6b9cbe0aa4f9d56e6012e51d40209ee9591ac4a3704643628cf5`。

@@ -304,6 +304,9 @@ def main():
     with open(os.path.join(DOCS, "index.html"), "w", encoding="utf-8") as f:
         f.write(INDEX_HTML)
 
+    # Bypass GitHub Pages' legacy Jekyll build (this is a plain static site).
+    open(os.path.join(DOCS, ".nojekyll"), "w").close()
+
     rom_size = os.path.getsize(os.path.join(DOCS, "nesgalgam001.nes"))
     print("docs/ built: index.html, nesgalgam001.nes (%d bytes), jsnes.min.js%s%s"
           % (rom_size,
