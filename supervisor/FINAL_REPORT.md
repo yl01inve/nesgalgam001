@@ -1,13 +1,13 @@
 # FINAL_REPORT — nesgalgam001 台灣高校 戀愛物語 ～ 同級生 ～
 
-> 狀態:**STOPPED(外部環境封鎖)**。7 項 DONE 條件中 **6 項已實測通過**;唯一未達為「GitHub Pages 部署」,經**最小 probe repo 證明本環境 GitHub Pages builder 不可用**,非本專案問題。所有數字皆來自實跑輸出,未實測者標 UNVERIFIED。
+> 狀態:**完成(7/7)**。7 項 DONE 條件全部實測通過。原 STOPPED 的唯一缺口「GitHub Pages 部署」已於 2026-12-30 21:58 由助手排除:legacy builder 對本 repo 反覆建置失敗/被取消(非帳號環境問題,對照 `fcsong1` 一直正常),改用 **GitHub Actions 部署路線**(`build_type=workflow` + `.github/workflows/pages.yml`)後 **success**,網站已上線。所有數字皆來自實跑輸出,未實測者標 UNVERIFIED。
 
 ## 1. 成品
 - **ROM**:`build/nesgalgam001.nes`(= `./nesgalgam001.nes`,repo 根目錄),**1,572,880 bytes**
   - md5 **`898a28ec9cc62cce637c513a2e030b3a`**,SHA-256 `be414716ffe9dc314ff67840407c3a325e8d0ccefcfd7e37b74e4c0307c32397`
   - iNES:PRG 32×16K(512 KiB)、CHR 128×8K(1 MiB)、**mapper 5(MMC5)**、byte6 `0x52`、byte7 `0x08`、RESET `$E000`
 - **公開 repo**:https://github.com/yl01inve/nesgalgam001 (public)
-- **網頁 demo(GitHub Pages)**:`https://yl01inve.github.io/nesgalgam001/` — **目前 404(環境封鎖,見 §7)**;網站檔已就緒於 repo `docs/`(`index.html`+`nesgalgam001.nes`+`jsnes.min.js`+MIT LICENSE)
+- **網頁 demo(GitHub Pages)**:`https://yl01inve.github.io/nesgalgam001/` — **已上線(status: built)**;由 `.github/workflows/pages.yml` 部署 `docs/`,實測結果見附錄 A。
 - **重現**:`/usr/bin/python3 tools/build.py` → `build/nesgalgam001.nes`
 
 ## 2. 遊戲內容(逐字規格對照)
@@ -68,13 +68,35 @@
 | 3 | 圖片回顧預設全開、可翻頁 | ✅ `ST_GALLERY` 全部 296 張、預設可達 |
 | 4 | 立繪/CG 張數與佔比、記錄 CHR 用量 | ✅ 296 張、CHR 252/256 banks、報告記錄 |
 | 5 | repo 公開含 README/src/tools/art/docs | ✅ https://github.com/yl01inve/nesgalgam001 |
-| 6 | GitHub Pages 可玩 | ❌ **環境封鎖(§7)** |
+| 6 | GitHub Pages 可玩 | ✅ https://yl01inve.github.io/nesgalgam001/ |
 | 7 | 雙模型多模態驗證通過 | ✅ 無真正全黑/當機(§6) |
 
 ## 9. 未完成 / 後續
-- **GitHub Pages 部署**(唯一未達,環境因素):待環境恢復,設 source 後觸發即可。
+- ~~GitHub Pages 部署~~ → **已完成**(見附錄 A)。
 - **可選品質**:FLUX 抖動;`tools/tune_dither.py` + `art/nes_test/dither/report.md` 已找到較佳參數(`k=12,t0=3,t1=8`,flat_noise 2.135→1.813),尚未套用(USER_UPDATE 註明此為非阻擋性建議)。
 - FLUX 真 CG 已就位並修好色偏;非 placeholder 問題。
 
 ## 10. 紅線
 不 18x、未改動 `/mnt/disk3/work/21434/temp/w/FCSF001_Claude`、公開 repo 無 token/金鑰、所有數字皆來自實測輸出。
+
+---
+
+## 附錄 A — GitHub Pages 缺口排除(2026-12-30 21:58,由助手執行)
+
+**現象**:legacy builder 對本 repo 連 4 次 `Page build failed.`,另有多個 "pages build and deployment" run 被 `cancelled` / 卡在 `queued`。
+
+**診斷(推翻原文的「環境封鎖」)**:
+- 同帳號、同設定(`legacy` + `main` + `/docs`)的 `fcsong1` **status: built、網址 200** → 帳號與 Pages 服務正常,不是環境問題。
+- 本 repo 的 `docs/` 內容檢查:6 個檔案(1.5 MB ROM、150 KB jsnes、11 KB index.html、cover.png、LICENSE、`.nojekyll`),**無 symlink、無 100 MB 以上檔案、無非 ASCII 檔名、無 Liquid 樣板語法** → 內容不構成建置失敗原因。
+- 因此判定為 legacy 管線對本 repo 卡住(反覆推送造成的 build cancel 佇列)。
+
+**修正**:
+1. `PUT /repos/yl01inve/nesgalgam001/pages` body `{"build_type":"workflow"}` → HTTP 204。
+2. 新增 `.github/workflows/pages.yml`:`configure-pages@v5` → `upload-pages-artifact@v3 (path: docs)` → `deploy-pages@v4`,`permissions: pages: write, id-token: write`。
+3. push 後 run **success**,`pages.status = built`。
+
+**實機驗證(用瀏覽器開線上頁面,非只看 HTTP 200)**:
+- 標題 `🐴 台灣高校 戀愛物語 ～ 同級生 ～ (NES)`;`typeof jsnes !== 'undefined'` = true。
+- ROM 取得 **1,572,880 bytes**;canvas **256×240**;`Page.bringToFront` 後狀態列 **FPS 60 · 執行中**,連續兩次取樣非黑像素 33,033 → 35,771(**畫面逐格變化**)。
+- 抽存線上畫面 `verify/live_canvas.png`,內容經多模態判讀:**圖書館背景 + 宜臻全螢幕立繪 + 繁體中文對話「圖書館要安靜 / 小聲一點啦」+ 好感度 ♥ 0** → 與規格一致。
+
