@@ -120,3 +120,13 @@
   - 自動遊玩追蹤:`node tools/track_game.mjs build/nesgalgam001.nes 108000 logs/track_autoplay_30min.log`
 - **待辦(下一回合)**:圖片回顧模式(預設全開)、標題選單/選角、ALONE 開場串入、FLUX 真 CG、GitHub repo+Pages、A/B 雙模型多模態最終驗收。
 - ROM`build/nesgalgam001.nes` md5 `bc7c02d800c904c242ab3189c4c273fc`、SHA-256 `abee875dcf4d6b9cbe0aa4f9d56e6012e51d40209ee9591ac4a3704643628cf5`。
+
+## 更新 (2026-12-30 18:18) — MASTER round 4 補:GitHub Pages 部署受阻(外部限制)
+- repo `yl01inve/nesgalgam001` 已公開並 push(commit `b9d01df` 初版 → `969a3ab` → `34528d2` `.nojekyll` → `3813dc2` Pages workflow)。內容含 `src/ tools/ art/ docs/ README.md`;token 未落地。
+- **Pages 現況(重要,別重做冤枉工)**:
+  - legacy Pages(`source: main /docs`)build **立即失敗**:`GET /repos/yl01inve/nesgalgam001/pages/builds` 顯示 `errored`、`duration=0`、`error="Page build failed."`(連續 4 次,含加 `.nojekyll` 後)。`GET /pages` `status=errored`。
+  - 已建立 `.github/workflows/pages.yml`(configure-pages@v5 / upload-pages-artifact@v3 / deploy-pages@v4),並 `PUT /pages {"build_type":"workflow"}` 成功。但 Actions run `52809757519` 的 `deploy` job **一直 `queued`,runner_name 空**,~7 分鐘未被撿起 → 疑似此環境無法連到 GitHub-hosted runner。
+  - `https://yl01inve.github.io/nesgalgam001/` 目前 **HTTP 404**;`https://yl01inve.github.io/` 亦 404。
+  - 帳號 `yl01inve` 為 free plan、email `doziowhite@gmail.com` **已驗證**、`actions/permissions enabled=true`;故不是 email 未驗證。
+- **下一回合可嘗試的解**:① 再切回 legacy 並重觸發(有時 provisioning 後才成功);② 改 push 到 `gh-pages` 分支並把 Pages source 指到該分支;③ 檢查 Actions runner 是否有區域限制(必要時改 self-hosted,但環境內可能無法對外);④ 若確定為環境限制,把「Pages 可玩」在 `FINAL_REPORT.md` 標明為環境受限並附 repo + `docs/` 檔案與本機 http.server 實測截圖為證。
+- 本回合 worker A3(deepseek,PID 3940413)**仍存活並持續產出**(`verify/frames/p3/text_w0.png`、`build/game_text.*`),未空轉。
