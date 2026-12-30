@@ -37,8 +37,6 @@ print(f"場景 {len(scene_keys)} CG {cg_keys}")
 
 DIALOG_BG=(16,16,48)
 BORDER=(200,200,220)
-# 立繪頭肩裁切比例: 只取立繪 bbox 上半此比例(含頭+肩), 讓臉變大約 1.5x。
-HEAD_FRAC=0.62
 
 BG_COLORS={'class':(210,200,180),'hall':(190,200,210),'library':(180,160,130),'gym':(200,210,180),'roof':(135,180,220),'yard':(120,170,120),'nurse':(240,240,220),'music':(210,180,180),'gate':(200,190,170),'shop':(220,200,160),'sakura':(255,200,210),'club':(190,180,150)}
 def placeholder_bg(key,w=512,h=480):
@@ -164,19 +162,13 @@ def composite_one(bg_key,ch_key,expr,pos):
             pad=2; y0=max(0,y0-pad); x0=max(0,x0-pad); y1=min(alpha.shape[0]-1,y1+pad); x1=min(alpha.shape[1]-1,x1+pad)
             cropped=ch_rgba.crop((x0,y0,x1+1,y1+1))
             cw,ch_h=cropped.size
-            # --- 頭肩裁切 (head/shoulder crop): take the top ~0.62 of the
-            #     portrait bbox so the face is ~1.5x bigger once placed.
-            head_h=max(1,int(round(HEAD_FRAC*ch_h)))
-            cropped=cropped.crop((0,0,cw,head_h))
-            cw,ch_h=cropped.size
-            # fit the head crop into the portrait area, height-first.
             new_h=190; new_w=int(round(cw*new_h/ch_h))
-            max_w=232
-            if new_w>max_w:
-                new_w=max_w; new_h=int(round(ch_h*new_w/cw))
+            if new_w>200:
+                new_w=200; new_h=int(round(ch_h*new_w/cw))
+                if new_h>190: new_h=190; new_w=int(round(cw*new_h/ch_h))
             cropped_small=cropped.resize((new_w,new_h),Image.LANCZOS)
-            if pos=='l': x=0
-            elif pos=='r': x=256-new_w
+            if pos=='l': x=20
+            elif pos=='r': x=256-new_w-20
             else: x=(256-new_w)//2
             y=190-new_h
             bg_rgba=bg_small.convert("RGBA")
