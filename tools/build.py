@@ -66,7 +66,7 @@ CFG = os.path.join(ROOT, "cfg")
 NES_LIB = "/usr/share/cc65/lib/nes.lib"
 NSCREENS_EXPECTED = 296
 
-HEADER = 192
+HEADER = 224
 RECSIZE = 64
 MAXLINE = 15
 GIRLS = ["yizhen", "yutong", "xinyan", "yuqing", "xiaozhu", "zhihan"]
@@ -78,6 +78,11 @@ GAL_CHARS = "按B圖片回顧/"
 GAL_HDR_OFF = 128          # gallery table at blob-header offset 0x0080
 GAL_HDR_BYTES = 56         # 4 windows x 7 chars x [bank, tile]
 NSCREEN_HDR_OFF = 184      # u16 screen count at blob-header offset 0x00B8
+# Character-select table at blob-header offset 0x00C0 (index table moves to
+# 0x00E0): 6 x u16 representative screen index, then 6 x u16 name text id.
+SELECT_HDR_OFF = 192
+SELECT_HDR_BYTES = 24
+NPICK = 6
 
 
 def u16(v):
@@ -318,6 +323,28 @@ def build_story(screens, glyph_map):
     for girl in GIRLS:
         prog_offsets.append(emit_program(mod.ENDING[girl], girl, "ending"))
 
+    # --- character-select table: one representative portrait per girl ---
+    # The title screen becomes a girl picker: LEFT/RIGHT walks the 6 routes so
+    # the player (and the auto-play demo) can actually choose a heroine instead
+    # of being locked to route 0.  Each entry points at a composed portrait
+    # screen plus a 2-line name/title text record drawn in that window.
+    select_screens = []
+    select_texts = []
+    for girl in GIRLS:
+        sid = "class__%s_smile__c" % girl
+        if sid not in sid2idx:
+            raise SystemExit("select screen missing: %s" % sid)
+        win = win_of[sid]
+        info = mod.CHARS.get(girl, {})
+        lines = [info.get("name", girl), info.get("title", "")]
+        for line in lines:
+            for ch in line:
+                if ch not in glyph_map[str(win)]:
+                    raise SystemExit("select text char %r missing win %d"
+                                     % (ch, win))
+        select_screens.append(sid2idx[sid])
+        select_texts.append(intern(win, lines))
+
     # --- serialise text records (fixed 64 bytes) ---
     textblob = bytearray()
     for win, lines in texts:
@@ -374,6 +401,8 @@ def build_story(screens, glyph_map):
         "text_list": [{"id": i, "win": w, "lines": l}
                       for i, (w, l) in enumerate(texts)],
         "programs": programs,
+        "select_screens": select_screens,
+        "select_texts": select_texts,
     }
 
 
@@ -442,6 +471,12 @@ def build_blob(screens, palette, glyph_map, story):
     header[120:128] = story["cursor"]
     header[GAL_HDR_OFF:GAL_HDR_OFF + GAL_HDR_BYTES] = story["gallery_table"]
     header[NSCREEN_HDR_OFF:NSCREEN_HDR_OFF + 2] = u16(story["n_screens"])
+    sel = bytearray()
+    for v in story["select_screens"]:
+        sel += u16(v)
+    for v in story["select_texts"]:
+        sel += u16(v)
+    header[SELECT_HDR_OFF:SELECT_HDR_OFF + SELECT_HDR_BYTES] = sel
 
     blob = (bytes(header) + bytes(index) + bytes(records) + bytes(glyph)
             + textblob + bytes(progtab) + flow
@@ -467,6 +502,10 @@ def build_blob(screens, palette, glyph_map, story):
         "gallery_hdr_bytes": GAL_HDR_BYTES,
         "gallery_chars": GAL_CHARS,
         "n_screens_hdr_off": NSCREEN_HDR_OFF,
+        "select_hdr_off": SELECT_HDR_OFF,
+        "select_hdr_bytes": SELECT_HDR_BYTES,
+        "select_screens": list(story["select_screens"]),
+        "select_texts": list(story["select_texts"]),
         "palette_off": palette_off,
         "packed_screen_bytes": len(records),
         "raw_screen_bytes": n * 1920,
@@ -521,6 +560,18 @@ def verify_blob(names, blob, offsets, screens, meta):
                 if bank > 63 or tile > 252 or (tile & 3):
                     print("TEXT GLYPH BAD", tid, bank, tile)
                     fails += 1
+
+    # --- character-select table self-check ---
+    so = meta["select_hdr_off"]
+    for i in range(NPICK):
+        si = blob[so + i * 2] | (blob[so + i * 2 + 1] << 8)
+        ti = blob[so + 12 + i * 2] | (blob[so + 12 + i * 2 + 1] << 8)
+        if si >= meta["screens"]:
+            print("SELECT SCREEN BAD", i, si)
+            fails += 1
+        if ti >= meta["n_texts"]:
+            print("SELECT TEXT BAD", i, ti)
+            fails += 1
 
     # --- flow self-check ---
     ft = meta["progtab_off"]

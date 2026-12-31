@@ -44,6 +44,8 @@ extern unsigned char glyph_digits[80];
 extern unsigned char glyph_label[24];
 extern unsigned char gallery_glyphs[56];
 extern unsigned int n_screens;
+extern unsigned int select_screen[6];
+extern unsigned int select_text[6];
 
 #define ST_TITLE   0
 #define ST_TEXT    1
@@ -249,6 +251,28 @@ static void draw_title_hint(void)
     finish_draw();
 }
 
+/* Title = heroine picker.  Show the selected girl's portrait, her name and
+ * title (a 2-line text record in the portrait's CHR window), plus the
+ * gallery hint.  LEFT/RIGHT walk the 6 routes so a player is not locked to
+ * route 0, and the auto-play demo tours every heroine before starting. */
+static void show_select(void)
+{
+    screen_idx = select_screen[route];
+    engine_load();
+    draw_text(select_text[route]);
+    draw_title_hint();
+}
+
+static void select_step(unsigned char next)
+{
+    if (next) {
+        route = (unsigned char)((route + 1u) % NROUTE);
+    } else {
+        route = (unsigned char)((route + NROUTE - 1u) % NROUTE);
+    }
+    show_select();
+}
+
 #ifdef TEST_BOOT
 /* tiny ROM used to screenshot one screen + text record without playing. */
 void main(void)
@@ -282,23 +306,37 @@ void main(void)
 
     for (;;) {
         if (game_state == ST_TITLE) {
-            screen_idx = title_idx;
-            engine_load();
-            draw_title_hint();
+            show_select();
             t = 0;
             for (;;) {
                 p = engine_poll();
-                if (p & (PAD_SELECT | 0x04u)) {
-                    auto_mode ^= 1u;               /* SELECT / legacy */
+                if (p & PAD_SELECT) {
+                    auto_mode ^= 1u;               /* SELECT */
                     p = 0;
                 }
-                if (p & (PAD_B | 0x02u)) {         /* B -> gallery */
+                if (p & PAD_B) {                   /* B -> gallery */
                     gallery_idx = 0u;
                     game_state = ST_GALLERY;
                     break;
                 }
-                if (p & (PAD_A | PAD_START | 0x01u | 0x08u)) break;
-                if (auto_mode && ++t > 150u) break;
+                if (p & PAD_RIGHT) {               /* RIGHT -> next girl */
+                    select_step(1u);
+                    t = 0;
+                    continue;
+                }
+                if (p & PAD_LEFT) {                /* LEFT -> previous girl */
+                    select_step(0u);
+                    t = 0;
+                    continue;
+                }
+                if (p & (PAD_A | PAD_START)) break;
+                if (auto_mode) {
+                    t++;
+                    if ((t % 100u) == 0u) {
+                        select_step(1u);           /* tour all 6 heroines */
+                        if (t >= 600u) break;      /* 6 steps -> back to route */
+                    }
+                }
             }
             if (game_state == ST_GALLERY) continue;
             flow_prog = route;
@@ -384,7 +422,7 @@ void main(void)
             t = 0;
             for (;;) {
                 p = engine_poll();
-                if (p & 0x04u) {
+                if (p & PAD_SELECT) {
                     auto_mode ^= 1u;
                     p = 0;
                 }
@@ -398,16 +436,16 @@ void main(void)
             t = 0;
             for (;;) {
                 p = engine_poll();
-                if (p & 0x04u) {
+                if (p & PAD_SELECT) {
                     auto_mode ^= 1u;
                     p = 0;
                 }
-                if (p & 0x01u) {                   /* A confirms */
+                if (p & (PAD_A | PAD_START)) {     /* A / START confirms */
                     aff[ch_whom] += cursor ? ch_dB : ch_dA;
                     break;
                 }
-                if (p & (0x08u | 0x80u)) {         /* START / RIGHT */
-                    cursor ^= 1u;
+                if (p & (PAD_UP | PAD_DOWN | PAD_LEFT | PAD_RIGHT)) {
+                    cursor ^= 1u;                  /* switch option */
                     draw_text(cursor ? ch_unsel : ch_sel);
                     draw_affection(ch_whom);
                 }
@@ -441,7 +479,7 @@ void main(void)
             t = 0;
             for (;;) {
                 p = engine_poll();
-                if (p & 0x04u) {
+                if (p & PAD_SELECT) {
                     auto_mode ^= 1u;
                     p = 0;
                 }

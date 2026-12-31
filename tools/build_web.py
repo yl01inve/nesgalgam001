@@ -85,7 +85,7 @@ INDEX_HTML = r"""<!DOCTYPE html>
 <header>
   <div class="eyebrow">NES · MMC5 · FLUX 立繪 · 台灣高校</div>
   <h1><span>台灣高校 戀愛物語 ～ 同級生 ～</span></h1>
-  <p class="sub">紅白機 (NES) 自製 gal game — 日程/好感度/多女角/事件 CG/圖片回顧。開機預設 <b>CPU 自動遊玩</b>。</p>
+  <p class="sub">紅白機 (NES) 自製 gal game — 日程/好感度/多女角/事件 CG/圖片回顧。開機預設 <b>CPU 自動遊玩</b>，標題畫面會依序展示 6 位女角。</p>
 </header>
 <main>
   <div class="stage">
@@ -95,16 +95,18 @@ INDEX_HTML = r"""<!DOCTYPE html>
     </div>
     <div class="bar">
       <button id="btnReset">重新開始</button>
-      <button id="btnAuto">CPU 自動遊玩：開</button>
+      <button id="btnAuto" class="on">CPU 自動遊玩：開</button>
       <button id="btnSound">音效：關</button>
       <button id="btnFull">全螢幕</button>
       <button id="btnSave">存檔</button>
       <button id="btnLoad">讀檔</button>
     </div>
     <div class="help">
+      <b>選女角</b>：標題畫面用 <kbd>◀</kbd><kbd>▶</kbd> 選 6 位女角之一，<kbd>X</kbd>=A 開始該路線；
+      <kbd>Z</kbd>=B 進入圖片回顧。
       操作：<kbd>方向鍵</kbd> 移動/選擇 &nbsp; <kbd>X</kbd>=A 確認 &nbsp; <kbd>Z</kbd>=B 取消 &nbsp;
       <kbd>Enter</kbd>=START 選單 &nbsp; <kbd>Shift</kbd>=SELECT(切換自動遊玩)。
-      手機可用下方虛擬按鈕。<b>本作預設自動遊玩，直接看 CPU 跑一輪即可。</b>
+      手機可用下方虛擬按鈕。<b>本作預設自動遊玩，CPU 會先繞行 6 位女角再開始。</b>
     </div>
     <div class="pads" id="pads">
       <button class="sp"></button><button data-k="up">▲</button><button class="sp"></button>
@@ -187,7 +189,7 @@ INDEX_HTML = r"""<!DOCTYPE html>
       running = true;
       fpsT = performance.now(); fpsN = 0;
       statusEl.textContent = '就緒 · 自動遊玩中';
-      logEl.textContent = 'ROM ' + ab.byteLength.toLocaleString() + ' bytes 載入完成。CPU 自動遊玩中，可直接觀看。';
+      logEl.textContent = 'ROM ' + ab.byteLength.toLocaleString() + ' bytes 載入完成。CPU 自動遊玩中；按 SELECT 可切換手動，於標題用 ◀▶ 選女角。';
       requestAnimationFrame(loop);
     }).catch(function(e){
       statusEl.textContent = '載入失敗';
@@ -236,7 +238,7 @@ INDEX_HTML = r"""<!DOCTYPE html>
   document.getElementById('btnAuto').addEventListener('click', function(){
     if(!nes) return; nes.buttonDown(1,'BUTTON_SELECT'); setTimeout(function(){ nes.buttonUp(1,'BUTTON_SELECT'); },80);
     var on = this.classList.toggle('on');
-    this.textContent = 'CPU 自動遊玩：' + (on ? '關' : '開');
+    this.textContent = 'CPU 自動遊玩：' + (on ? '開' : '關');
   });
   document.getElementById('btnSound').addEventListener('click', function(){
     soundOn = !soundOn; this.classList.toggle('on', soundOn);

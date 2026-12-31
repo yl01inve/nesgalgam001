@@ -20,7 +20,8 @@
 ;   $0078  8 bytes   cursor glyphs: win(4) x [bank,tile]
 ;   $0080 56 bytes   gallery glyphs: win(4) x "按B圖片回顧/" x [bank,tile]
 ;   $00B8  2 bytes   number of screens (LE)
-;   $00C0  N*4 bytes index: off_lo, off_mid, off_hi, win
+;   $00C0 24 bytes   select table: 6 x u16 screen + 6 x u16 name text (LE)
+;   $00E0  N*4 bytes index: off_lo, off_mid, off_hi, win
 ;   ...    records    PackBits(nt 960) + PackBits(exram 960)
 ;   ...    glyph table (window 0..3: cnt LE, cnt x [char LE16, bank, tile])
 ;   ...    text table (fixed 64-byte records, see below)
@@ -105,6 +106,10 @@ _glyph_label: .res 24
 _gallery_glyphs: .res 56
         .export _n_screens
 _n_screens:   .res 2
+        .export _select_screen
+_select_screen: .res 12
+        .export _select_text
+_select_text:   .res 12
 
 ; ------------------------------------------------------------------- rodata
         .segment "RODATA"
@@ -182,6 +187,12 @@ _engine_init:
         sta _n_screens
         lda $80B9
         sta _n_screens+1
+        ldx #0
+@seloop: lda $80C0,x
+        sta _select_screen,x
+        inx
+        cpx #24
+        bne @seloop
         rts
 
 ; void engine_load(void)  -- reads global _screen_idx (16-bit)
@@ -208,7 +219,7 @@ _engine_load:
         sta ptr_hi
         lda ptr_lo
         clc
-        adc #$C0            ; + 192 header bytes
+        adc #$E0            ; + 224 header bytes (index table @0x00E0)
         sta ptr_lo
         lda ptr_hi
         adc #$00

@@ -333,3 +333,52 @@ node tools/track_game.mjs build/nesgalgam001.nes 108000 logs/p4_autoplay_30min.l
   3. 再修 `tools/verify_multimodal.py`:問句重述、模型未收到圖、黑色 UI 區塊判定。
   4. **Pages 決定性診斷**:建最小 probe repo `pages-probe-nyx`(單一 index.html)→ 同樣卡 `building` + 404;證明本環境 GitHub Pages builder/runner 不可用。已刪 probe,並把本 repo Pages 設回 `legacy main:/docs`、移除壞掉的 workflow。
 - **狀態**:`supervisor/STATUS.md` 第一行 = **STOPPED**,`supervisor/FINAL_REPORT.md` 已寫(6/7 條件通過,唯一未達 Pages 為環境因素)。
+
+## 更新 (2026-12-31 06:40) — 修復:demo 無法使用多個人物(新增標題選角)
+
+**使用者回報**:「demo 無法使用多個人物,只有單一人物輪播」。
+
+**根因**:標題畫面從來沒有「選角」。`src/game.c` 的 `ST_TITLE` 直接
+`flow_prog = route`,而 `route` 開機固定為 0,只有在跑完整條路線 + 結局後才會
+`route++`。所以手動玩家被鎖在 route 0(林宜臻),自動遊玩也從 route 0 慢慢跑,
+一開場只看到單一女角。
+
+**修正**:
+- `tools/build.py`:`build_story` 產生 **選角表**(-新增)，每位女角用
+  `class__<girl>_smile__c` 當代表立繪，姓名+稱號以該立繪 window 的 2 行 text
+  record 內建(林宜臻/學生會長、陳語彤/青梅竹馬…共 6 筆，text id 414..419)。
+  header 新增 SELECT 表(offset 0x00C0，24 bytes:6×u16 screen + 6×u16 text)，
+  `HEADER` 192→224(index 表起點 0x00E0);`verify_blob` 加選角表自檢。
+- `src/engine.s`:BSS 新增 `_select_screen[12]`/`_select_text[12]`，`engine_init`
+  由 `$80C0` 載入 24 bytes;`engine_load` 的 index 前導偏移 `#$C0`→`#$E0`。
+- `src/game.c`:標題 = **選角畫面**。`show_select()` 載入所選女角立繪、畫姓名/
+  稱號(2 行 glyph)與「按B圖片回顧」;`◀/▶` 切換 6 位女角(即時重載)、A/START
+  開始、B 進圖片回顧、SELECT 切換自動。**自動遊玩會在標題依序輪播 6 位女角**
+  (每 100 frame 換一位，共 6 步後回到原 route 再開始)，因此 demo 一開場就看得到
+  全部 6 人，且路線進度維持 0,1,2,3,4,5(6 步為偶數 → 淨位移 0)。
+- 順手修正手把位元對應:`ST_TEXT`/`ST_CHOICE`/`ST_ENDING` 的 SELECT 切換改用
+  `PAD_SELECT`;`ST_CHOICE` 改為 A/START 確認、方向鍵切換選項(原本 A 會切換
+  選項、RIGHT 才是確認，等於手動遊玩壞掉)。
+- `tools/build_web.py`/`README.md`:網頁與說明加上「標題 ◀▶ 選女角」;自動遊玩
+  按鈕改為顯示真實狀態。
+
+**驗證(實測)**:
+- `tools/build.py` → `records=296 fails=0 worst_diff=0` / `blob 483534/507904` /
+  `STATUS: DONE`;新 ROM md5 **`ce50e82a2d0d317b32aee7042b20f1dc`**(1,572,880 B)。
+- `tools/verify_pack.py` → `296/296 PASS`。
+- `tools/verify_gallery.py` → `RESULT: PASS`(gallery[0/5/100/295] nt_bad0
+  ex_bad0 maxdiff0、WALK uniq=296)。
+- `tools/verify_p3.py` → `screen_exact=30/30 text_pass=4/4 FAILS=0 STATUS: DONE`。
+- 選角實測(自寫 node/jsnes):boot `screen_idx=7`;按 SELECT 關自動後
+  `◀/▶` 依序 `7→57→52→236→231→241→7`(6 女角全對);標題 text record 畫出
+  姓名(林宜臻)與稱號(學生會長)。
+- 標題輪播實測:screen `7→57→52→236→231→241`→開始 zhihan route。
+- 手動遊玩(auto off)A 每 100 frame 一次 → `programs_seen=0,1,2,3,4,6,7,8,9,10`
+  (證明 A 在選項真能確認、不會卡住)。
+- **30 分鐘 CPU 自動遊玩**:`frames=108000 errors=0
+  programs_seen=0,1,2,3,4,5,6,7,8,9,10,11 unique_screens=294 transitions=1909`
+  (6 路線 + 6 結局全到;unique 294 是因為 title 場景不再出現，被 6 張選角立繪取代)。
+- `docs/nesgalgam001.nes` 已同步(build_web.py),md5 與 build 相同。
+
+**變更檔案**:`tools/build.py`、`tools/build_web.py`、`src/engine.s`、`src/game.c`、
+`README.md`、`docs/`、`build/`、`nesgalgam001.nes`。
