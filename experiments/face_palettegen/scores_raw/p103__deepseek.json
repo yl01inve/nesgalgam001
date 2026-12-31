@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 0.8,
+ "parsed": {
+  "face_score": 7,
+  "eyes": "clear",
+  "mouth": "partial",
+  "skin_even": true,
+  "white_speckle": false,
+  "reason": "眼睛與輪廓線清楚、膚色均勻無白雜點，但眉毛偏淡、嘴巴僅一條細線使五官細節略顯模糊。"
+ },
+ "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛與輪廓線清楚、膚色均勻無白雜點，但眉毛偏淡、嘴巴僅一條細線使五官細節略顯模糊。\"}",
+ "error": null
+}

@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 9.9,
+ "parsed": {
+  "face_score": 9,
+  "eyes": "clear",
+  "mouth": "clear",
+  "skin_even": true,
+  "white_speckle": false,
+  "reason": "眼睛與嘴巴可辨識，膚色均勻且無明顯白斑，僅細節略小。"
+ },
+ "raw": "{\"face_score\": 9, \"eyes\": \"clear\", \"mouth\": \"clear\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛與嘴巴可辨識，膚色均勻且無明顯白斑，僅細節略小。\"}",
+ "error": null
+}

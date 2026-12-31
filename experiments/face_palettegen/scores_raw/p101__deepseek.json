@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 2.1,
+ "parsed": {
+  "face_score": 7,
+  "eyes": "clear",
+  "mouth": "partial",
+  "skin_even": true,
+  "white_speckle": false,
+  "reason": "眼睛輪廓與瞳孔清晰、膚色大致均勻，但眉毛被瀏海遮住且嘴巴僅為一點，辨識度略降。"
+ },
+ "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛輪廓與瞳孔清晰、膚色大致均勻，但眉毛被瀏海遮住且嘴巴僅為一點，辨識度略降。\"}",
+ "error": null
+}

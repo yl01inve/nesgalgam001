@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 1.0,
+ "parsed": {
+  "face_score": 6,
+  "eyes": "clear",
+  "mouth": "partial",
+  "skin_even": true,
+  "white_speckle": false,
+  "reason": "眼睛有瞳孔與高光且輪廓清楚，膚色大致均勻無白雜點，但眉毛與嘴巴僅以少量暗像素表示、辨識度偏弱。"
+ },
+ "raw": "{\"face_score\": 6, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛有瞳孔與高光且輪廓清楚，膚色大致均勻無白雜點，但眉毛與嘴巴僅以少量暗像素表示、辨識度偏弱。\"}",
+ "error": null
+}

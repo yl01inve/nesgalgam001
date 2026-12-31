@@ -1,0 +1,302 @@
+{
+ "p101": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 2.1,
+   "parsed": {
+    "face_score": 7,
+    "eyes": "clear",
+    "mouth": "partial",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "眼睛輪廓與瞳孔清晰、膚色大致均勻，但眉毛被瀏海遮住且嘴巴僅為一點，辨識度略降。"
+   },
+   "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛輪廓與瞳孔清晰、膚色大致均勻，但眉毛被瀏海遮住且嘴巴僅為一點，辨識度略降。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 7.3,
+   "parsed": {
+    "face_score": 9,
+    "eyes": "clear",
+    "mouth": "partial",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "眼部清晰輪廓連續、膚色均勻無白點，僅嘴巴較小但可辨識。"
+   },
+   "raw": "{\"face_score\": 9, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼部清晰輪廓連續、膚色均勻無白點，僅嘴巴較小但可辨識。\"}",
+   "error": null
+  }
+ },
+ "p102": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 6.3,
+   "parsed": {
+    "face_score": 8,
+    "eyes": "clear",
+    "mouth": "clear",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "眼睛與嘴巴可辨識，膚色均勻且無白色雜點，僅部分輪廓略帶像素鋸齒。"
+   },
+   "raw": "{\"face_score\": 8, \"eyes\": \"clear\", \"mouth\": \"clear\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛與嘴巴可辨識，膚色均勻且無白色雜點，僅部分輪廓略帶像素鋸齒。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 4.7,
+   "parsed": {
+    "face_score": 9,
+    "eyes": "clear",
+    "mouth": "clear",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "五官清晰可辨、輪廓連續且膚色均勻無白點"
+   },
+   "raw": "{\"face_score\": 9, \"eyes\": \"clear\", \"mouth\": \"clear\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"五官清晰可辨、輪廓連續且膚色均勻無白點\"}",
+   "error": null
+  }
+ },
+ "p103": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 0.8,
+   "parsed": {
+    "face_score": 7,
+    "eyes": "clear",
+    "mouth": "partial",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "眼睛與輪廓線清楚、膚色均勻無白雜點，但眉毛偏淡、嘴巴僅一條細線使五官細節略顯模糊。"
+   },
+   "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛與輪廓線清楚、膚色均勻無白雜點，但眉毛偏淡、嘴巴僅一條細線使五官細節略顯模糊。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 3.3,
+   "parsed": {
+    "face_score": 9,
+    "eyes": "clear",
+    "mouth": "clear",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "五官清晰可辨，輪廓連續且膚色均勻無白點雜點。"
+   },
+   "raw": "{\"face_score\": 9, \"eyes\": \"clear\", \"mouth\": \"clear\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"五官清晰可辨，輪廓連續且膚色均勻無白點雜點。\"}",
+   "error": null
+  }
+ },
+ "p104": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 1.0,
+   "parsed": {
+    "face_score": 6,
+    "eyes": "clear",
+    "mouth": "partial",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "眼睛有瞳孔與高光且輪廓清楚，膚色大致均勻無白雜點，但眉毛與嘴巴僅以少量暗像素表示、辨識度偏弱。"
+   },
+   "raw": "{\"face_score\": 6, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛有瞳孔與高光且輪廓清楚，膚色大致均勻無白雜點，但眉毛與嘴巴僅以少量暗像素表示、辨識度偏弱。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 5.5,
+   "parsed": {
+    "face_score": 8,
+    "eyes": "clear",
+    "mouth": "partial",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "眼睛清晰可辨、輪廓連續、膚色均勻無白點僅嘴部較小。"
+   },
+   "raw": "{\"face_score\": 8, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛清晰可辨、輪廓連續、膚色均勻無白點僅嘴部較小。\"}",
+   "error": null
+  }
+ },
+ "p105": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 1.1,
+   "parsed": {
+    "face_score": 7,
+    "eyes": "clear",
+    "mouth": "partial",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "眼睛與眉毛輪廓清晰、膚色均勻無白點，唯嘴巴僅為細線略顯模糊。"
+   },
+   "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛與眉毛輪廓清晰、膚色均勻無白點，唯嘴巴僅為細線略顯模糊。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 3.3,
+   "parsed": {
+    "face_score": 9,
+    "eyes": "clear",
+    "mouth": "clear",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "五官清晰輪廓連續且膚色均勻無白點斑駁"
+   },
+   "raw": "{\"face_score\": 9, \"eyes\": \"clear\", \"mouth\": \"clear\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"五官清晰輪廓連續且膚色均勻無白點斑駁\"}",
+   "error": null
+  }
+ },
+ "p106": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 1.0,
+   "parsed": {
+    "face_score": 8,
+    "eyes": "clear",
+    "mouth": "partial",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "眼睛與眉毛輪廓清楚、膚色均勻無白雜點，唯嘴巴僅為一細小點狀線條，略欠明確。"
+   },
+   "raw": "{\"face_score\": 8, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛與眉毛輪廓清楚、膚色均勻無白雜點，唯嘴巴僅為一細小點狀線條，略欠明確。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 2.6,
+   "parsed": {
+    "face_score": 9,
+    "eyes": "clear",
+    "mouth": "clear",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "五官輪廓線條連續清晰且膚色均勻無白斑雜點。"
+   },
+   "raw": "{\"face_score\": 9, \"eyes\": \"clear\", \"mouth\": \"clear\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"五官輪廓線條連續清晰且膚色均勻無白斑雜點。\"}",
+   "error": null
+  }
+ },
+ "p107": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 9.9,
+   "parsed": {
+    "face_score": 9,
+    "eyes": "clear",
+    "mouth": "clear",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "眼睛與嘴巴可辨識，膚色均勻且無明顯白斑，僅細節略小。"
+   },
+   "raw": "{\"face_score\": 9, \"eyes\": \"clear\", \"mouth\": \"clear\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛與嘴巴可辨識，膚色均勻且無明顯白斑，僅細節略小。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 5.4,
+   "parsed": {
+    "face_score": 8,
+    "eyes": "clear",
+    "mouth": "partial",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "五官清晰可辨、輪廓連續，膚色均勻無白點雜訊。"
+   },
+   "raw": "{\"face_score\": 8, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"五官清晰可辨、輪廓連續，膚色均勻無白點雜訊。\"}",
+   "error": null
+  }
+ },
+ "p108": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 1.0,
+   "parsed": {
+    "face_score": 8,
+    "eyes": "clear",
+    "mouth": "partial",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "雙眼與輪廓清楚且膚色均勻無白雜點，但眉毛被瀏海遮住、嘴巴僅為極簡一小筆，辨識度略弱。"
+   },
+   "raw": "{\"face_score\": 8, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼與輪廓清楚且膚色均勻無白雜點，但眉毛被瀏海遮住、嘴巴僅為極簡一小筆，辨識度略弱。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 6.9,
+   "parsed": {
+    "face_score": 9,
+    "eyes": "clear",
+    "mouth": "clear",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "眼睛眉毛嘴巴清晰可辨、輪廓線連續且膚色均勻無白點。"
+   },
+   "raw": "{\"face_score\": 9, \"eyes\": \"clear\", \"mouth\": \"clear\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛眉毛嘴巴清晰可辨、輪廓線連續且膚色均勻無白點。\"}",
+   "error": null
+  }
+ },
+ "p109": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 1.1,
+   "parsed": {
+    "face_score": 8,
+    "eyes": "clear",
+    "mouth": "partial",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "眼睛輪廓與高光清楚、膚色大致均勻，僅嘴巴偏小略不明顯。"
+   },
+   "raw": "{\"face_score\": 8, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛輪廓與高光清楚、膚色大致均勻，僅嘴巴偏小略不明顯。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 4.0,
+   "parsed": {
+    "face_score": 9,
+    "eyes": "clear",
+    "mouth": "clear",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "雙眼與嘴巴清晰可辨，臉部輪廓連續且膚色均勻無白點雜訊。"
+   },
+   "raw": "{\"face_score\": 9, \"eyes\": \"clear\", \"mouth\": \"clear\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼與嘴巴清晰可辨，臉部輪廓連續且膚色均勻無白點雜訊。\"}",
+   "error": null
+  }
+ },
+ "p110": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 1.3,
+   "parsed": {
+    "face_score": 7,
+    "eyes": "clear",
+    "mouth": "partial",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "眼睛有清楚的高光與瞳孔、輪廓連續，膚色均勻無白雜點，但嘴巴僅為極短的細線、鼻子只是一點，五官細節在低解析度下略顯簡略。"
+   },
+   "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛有清楚的高光與瞳孔、輪廓連續，膚色均勻無白雜點，但嘴巴僅為極短的細線、鼻子只是一點，五官細節在低解析度下略顯簡略。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 5.8,
+   "parsed": {
+    "face_score": 8,
+    "eyes": "clear",
+    "mouth": "partial",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "眼睛清晰可辨、輪廓連續、膚色均勻無白點，嘴部僅1像素略淡但整體可辨識。"
+   },
+   "raw": "{\"face_score\":8,\"eyes\":\"clear\",\"mouth\":\"partial\",\"skin_even\":true,\"white_speckle\":false,\"reason\":\"眼睛清晰可辨、輪廓連續、膚色均勻無白點，嘴部僅1像素略淡但整體可辨識。\"}",
+   "error": null
+  }
+ }
+}

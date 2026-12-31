@@ -1,0 +1,82 @@
+[
+ {
+  "name": "p101",
+  "seed": 101,
+  "w": 256,
+  "h": 240,
+  "steps": 4,
+  "prompt": "NES 256x240 screen, 8x8 pixel tiles, at most 3 colors per 8x8 tile plus one shared background color, 1-pixel black outlines, flat cel shading, no gradients, no dithering, no anti-aliasing, pixel-perfect, 8-bit NES pixel art. Japanese high-school anime girl bust shot, face large filling half the frame, plain solid background. use ONLY these colors: #000000, #FFFFFF, #ABABAB, #626262, #0D57FF, #003C76, #53AEFF, #522800, #730B00, #C72E00, #FA9E00, #9D5400, #FF7757, and skin color #FA9E00 with shade #9D5400 and blush #FF7757 (warm wheat tan skin, NOT pale). outline color #000000. not pale, no white skin, no blown highlights"
+ },
+ {
+  "name": "p102",
+  "seed": 102,
+  "w": 256,
+  "h": 240,
+  "steps": 4,
+  "prompt": "NES 256x240 screen, 8x8 pixel tiles, at most 3 colors per 8x8 tile plus one shared background color, 1-pixel black outlines, flat cel shading, no gradients, no dithering, no anti-aliasing, pixel-perfect, 8-bit NES pixel art. Japanese high-school anime girl bust shot, face large filling half the frame, plain solid background. use ONLY these colors: #000000, #FFFFFF, #ABABAB, #626262, #0D57FF, #003C76, #53AEFF, #522800, #730B00, #C72E00, #FA9E00, #9D5400, #FF7757, and skin color #FA9E00 with shade #9D5400 and blush #FF7757 (warm wheat tan skin, NOT pale). outline color #000000. not pale, no white skin, no blown highlights"
+ },
+ {
+  "name": "p103",
+  "seed": 103,
+  "w": 256,
+  "h": 240,
+  "steps": 4,
+  "prompt": "NES 256x240 screen, 8x8 pixel tiles, at most 3 colors per 8x8 tile plus one shared background color, 1-pixel black outlines, flat cel shading, no gradients, no dithering, no anti-aliasing, pixel-perfect, 8-bit NES pixel art. Japanese high-school anime girl bust shot, face large filling half the frame, plain solid background. use ONLY these colors: #000000, #FFFFFF, #ABABAB, #626262, #0D57FF, #003C76, #53AEFF, #522800, #730B00, #C72E00, #FA9E00, #9D5400, #FF7757, and skin color #FA9E00 with shade #9D5400 and blush #FF7757 (warm wheat tan skin, NOT pale). outline color #000000. not pale, no white skin, no blown highlights"
+ },
+ {
+  "name": "p104",
+  "seed": 104,
+  "w": 256,
+  "h": 240,
+  "steps": 4,
+  "prompt": "NES 256x240 screen, 8x8 pixel tiles, at most 3 colors per 8x8 tile plus one shared background color, 1-pixel black outlines, flat cel shading, no gradients, no dithering, no anti-aliasing, pixel-perfect, 8-bit NES pixel art. Japanese high-school anime girl bust shot, face large filling half the frame, plain solid background. use ONLY these colors: #000000, #FFFFFF, #ABABAB, #626262, #0D57FF, #003C76, #53AEFF, #522800, #730B00, #C72E00, #FA9E00, #9D5400, #FF7757, and skin color #FA9E00 with shade #9D5400 and blush #FF7757 (warm wheat tan skin, NOT pale). outline color #000000. not pale, no white skin, no blown highlights"
+ },
+ {
+  "name": "p105",
+  "seed": 105,
+  "w": 256,
+  "h": 240,
+  "steps": 4,
+  "prompt": "NES 256x240 screen, 8x8 pixel tiles, at most 3 colors per 8x8 tile plus one shared background color, 1-pixel black outlines, flat cel shading, no gradients, no dithering, no anti-aliasing, pixel-perfect, 8-bit NES pixel art. Japanese high-school anime girl bust shot, face large filling half the frame, plain solid background. use ONLY these colors: #000000, #FFFFFF, #ABABAB, #626262, #0D57FF, #003C76, #53AEFF, #522800, #730B00, #C72E00, #FA9E00, #9D5400, #FF7757, and skin color #FA9E00 with shade #9D5400 and blush #FF7757 (warm wheat tan skin, NOT pale). outline color #000000. not pale, no white skin, no blown highlights"
+ },
+ {
+  "name": "p106",
+  "seed": 106,
+  "w": 256,
+  "h": 240,
+  "steps": 4,
+  "prompt": "NES 256x240 screen, 8x8 pixel tiles, at most 3 colors per 8x8 tile plus one shared background color, 1-pixel black outlines, flat cel shading, no gradients, no dithering, no anti-aliasing, pixel-perfect, 8-bit NES pixel art. Japanese high-school anime girl bust shot, face large filling half the frame, plain solid background. use ONLY these colors: #000000, #FFFFFF, #ABABAB, #626262, #0D57FF, #003C76, #53AEFF, #522800, #730B00, #C72E00, #FA9E00, #9D5400, #FF7757, and skin color #FA9E00 with shade #9D5400 and blush #FF7757 (warm wheat tan skin, NOT pale). outline color #000000. not pale, no white skin, no blown highlights"
+ },
+ {
+  "name": "p107",
+  "seed": 107,
+  "w": 256,
+  "h": 240,
+  "steps": 4,
+  "prompt": "NES 256x240 screen, 8x8 pixel tiles, at most 3 colors per 8x8 tile plus one shared background color, 1-pixel black outlines, flat cel shading, no gradients, no dithering, no anti-aliasing, pixel-perfect, 8-bit NES pixel art. Japanese high-school anime girl bust shot, face large filling half the frame, plain solid background. use ONLY these colors: #000000, #FFFFFF, #ABABAB, #626262, #0D57FF, #003C76, #53AEFF, #522800, #730B00, #C72E00, #FA9E00, #9D5400, #FF7757, and skin color #FA9E00 with shade #9D5400 and blush #FF7757 (warm wheat tan skin, NOT pale). outline color #000000. not pale, no white skin, no blown highlights"
+ },
+ {
+  "name": "p108",
+  "seed": 108,
+  "w": 256,
+  "h": 240,
+  "steps": 4,
+  "prompt": "NES 256x240 screen, 8x8 pixel tiles, at most 3 colors per 8x8 tile plus one shared background color, 1-pixel black outlines, flat cel shading, no gradients, no dithering, no anti-aliasing, pixel-perfect, 8-bit NES pixel art. Japanese high-school anime girl bust shot, face large filling half the frame, plain solid background. use ONLY these colors: #000000, #FFFFFF, #ABABAB, #626262, #0D57FF, #003C76, #53AEFF, #522800, #730B00, #C72E00, #FA9E00, #9D5400, #FF7757, and skin color #FA9E00 with shade #9D5400 and blush #FF7757 (warm wheat tan skin, NOT pale). outline color #000000. not pale, no white skin, no blown highlights"
+ },
+ {
+  "name": "p109",
+  "seed": 109,
+  "w": 256,
+  "h": 240,
+  "steps": 4,
+  "prompt": "NES 256x240 screen, 8x8 pixel tiles, at most 3 colors per 8x8 tile plus one shared background color, 1-pixel black outlines, flat cel shading, no gradients, no dithering, no anti-aliasing, pixel-perfect, 8-bit NES pixel art. Japanese high-school anime girl bust shot, face large filling half the frame, plain solid background. use ONLY these colors: #000000, #FFFFFF, #ABABAB, #626262, #0D57FF, #003C76, #53AEFF, #522800, #730B00, #C72E00, #FA9E00, #9D5400, #FF7757, and skin color #FA9E00 with shade #9D5400 and blush #FF7757 (warm wheat tan skin, NOT pale). outline color #000000. not pale, no white skin, no blown highlights"
+ },
+ {
+  "name": "p110",
+  "seed": 110,
+  "w": 256,
+  "h": 240,
+  "steps": 4,
+  "prompt": "NES 256x240 screen, 8x8 pixel tiles, at most 3 colors per 8x8 tile plus one shared background color, 1-pixel black outlines, flat cel shading, no gradients, no dithering, no anti-aliasing, pixel-perfect, 8-bit NES pixel art. Japanese high-school anime girl bust shot, face large filling half the frame, plain solid background. use ONLY these colors: #000000, #FFFFFF, #ABABAB, #626262, #0D57FF, #003C76, #53AEFF, #522800, #730B00, #C72E00, #FA9E00, #9D5400, #FF7757, and skin color #FA9E00 with shade #9D5400 and blush #FF7757 (warm wheat tan skin, NOT pale). outline color #000000. not pale, no white skin, no blown highlights"
+ }
+]
