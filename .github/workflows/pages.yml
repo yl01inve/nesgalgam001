@@ -2,7 +2,7 @@ name: Deploy static demo to Pages
 
 on:
   push:
-    branches: [main]
+    branches: [main, Gameboy]
   workflow_dispatch:
 
 permissions:

@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>台灣高校 戀愛物語 ～ 同級生 ～ (NES / Game Boy)</title>
+<style>
+  :root{
+    --bg:#0b1020; --panel:#141b30; --panel2:#1b2440; --line:rgba(255,255,255,.10);
+    --text:#eef2ff; --muted:#93a0c4; --accent:#7c9cff; --accent2:#ffcf5c; --ok:#59d6a4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;color:var(--text);background:
+    radial-gradient(1100px 600px at 85% -10%, rgba(124,156,255,.22), transparent 60%),
+    radial-gradient(900px 500px at -10% 10%, rgba(255,207,92,.10), transparent 55%),
+    var(--bg);
+    font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,-apple-system,"Segoe UI",sans-serif;}
+  header{max-width:960px;margin:0 auto;padding:26px 18px 6px}
+  .eyebrow{font-size:12px;letter-spacing:.22em;color:var(--accent2);font-weight:700;margin-bottom:8px}
+  h1{margin:0;font-size:clamp(22px,3.4vw,38px);line-height:1.2}
+  h1 span{background:linear-gradient(90deg,#9db4ff,#7c9cff 45%,#ffcf5c);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{color:var(--muted);margin:8px 0 0;font-size:14px}
+  main{max-width:960px;margin:0 auto;padding:14px 18px 40px}
+  .stage{background:linear-gradient(180deg,var(--panel),var(--panel2));border:1px solid var(--line);
+    border-radius:16px;padding:14px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+  .versions{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+  .versions button{flex:1 1 200px;padding:11px 14px;border-radius:12px;font-size:15px}
+  .versions button small{display:block;font-size:11px;font-weight:400;opacity:.75;margin-top:2px}
+  .versions button.on{background:var(--accent);color:#0b1020;border-color:var(--accent)}
+  .versions button.on small{opacity:.8}
+  .screenwrap{position:relative;display:none;width:100%;aspect-ratio:256/240;background:#000;border-radius:10px;
+    overflow:hidden;border:1px solid var(--line)}
+  .screenwrap.active{display:block}
+  .screenwrap.gb{aspect-ratio:160/144;max-width:640px;margin:0 auto}
+  canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated;image-rendering:crisp-edges}
+  .statusline{display:none;margin-top:10px;font-size:12px;color:#cfe0ff;font-variant-numeric:tabular-nums}
+  .statusline.active{display:block}
+  .bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  button{appearance:none;cursor:pointer;border:1px solid var(--line);background:#222c4a;color:var(--text);
+    padding:9px 14px;border-radius:10px;font-size:14px;font-weight:600;transition:.15s}
+  button:hover{background:#2c3860;border-color:var(--accent)}
+  button.on{background:var(--accent);color:#0b1020;border-color:var(--accent)}
+  .help{color:var(--muted);font-size:13px;line-height:1.8;margin-top:14px}
+  .help kbd{background:#222c4a;border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;
+    padding:1px 7px;font-family:inherit;font-size:12px;color:var(--text)}
+  .pads{display:grid;grid-template-columns:repeat(3,64px);grid-template-rows:repeat(3,64px);gap:6px;
+    margin:14px auto 0;width:max-content;touch-action:none}
+  .pads button{font-size:18px;padding:0;border-radius:14px;opacity:.92}
+  .pads .sp{visibility:hidden}
+  .pads .a{background:#7c3a3a;border-color:#a24b4b}
+  .pads .b{background:#3a5a7c;border-color:#4b76a2}
+  .pads .s{background:#5a4b3a;border-color:#8a7452;font-size:12px}
+  footer{max-width:960px;margin:0 auto;padding:0 18px 40px;color:var(--muted);font-size:12px}
+  a{color:var(--accent)}
+  @media (hover:hover){.pads{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">NES MMC5 × Game Boy DMG · FLUX 立繪 · 台灣高校</div>
+  <h1><span>台灣高校 戀愛物語 ～ 同級生 ～</span></h1>
+  <p class="sub">雙版本線上試玩 — <b>Game Boy (DMG 160×144 四色)</b> 與 <b>紅白機 (NES 256×240)</b> 可即時切換。內容相同：日程／好感度／六位女角／事件 CG／圖片回顧；開機預設 <b>手動操作</b>，按 SELECT（或畫面按鈕）可切換 CPU 自動遊玩。</p>
+</header>
+<main>
+  <div class="stage">
+    <div class="versions" role="tablist" aria-label="版本切換">
+      <button id="verGb" role="tab" aria-selected="true">Game Boy 版<small>DMG · 160×144 · 4 色 · GBDK + WasmBoy</small></button>
+      <button id="verNes" role="tab" aria-selected="false">NES 紅白機版<small>MMC5 · 256×240 · jsnes</small></button>
+    </div>
+    <div class="screenwrap gb active" id="wrapGb">
+      <canvas id="canvasGb" width="160" height="144"></canvas>
+    </div>
+    <div class="screenwrap" id="wrapNes">
+      <canvas id="canvasNes" width="256" height="240"></canvas>
+    </div>
+    <div class="statusline active" id="statusGb">載入中…</div>
+    <div class="statusline" id="statusNes">載入中…</div>
+    <div class="bar">
+      <button id="btnReset">重新開始</button>
+      <button id="btnAuto">CPU 自動遊玩：關</button>
+      <button id="btnSound">音效：關</button>
+      <button id="btnFull">全螢幕</button>
+      <button id="btnSave">存檔</button>
+      <button id="btnLoad">讀檔</button>
+    </div>
+    <div class="help">
+      <b>選女角</b>：標題畫面用 <kbd>◀</kbd><kbd>▶</kbd> 選 6 位女角之一，<kbd>X</kbd>=A 開始該路線；
+      <kbd>Z</kbd>=B 進入圖片回顧。
+      操作：<kbd>方向鍵</kbd> 移動/選擇 &nbsp; <kbd>X</kbd>=A 確認 &nbsp; <kbd>Z</kbd>=B 取消 &nbsp;
+      <kbd>Enter</kbd>=START 選單 &nbsp; <kbd>Shift</kbd>=SELECT(切換自動遊玩)。
+      手機可用下方虛擬按鈕。<b>本作預設手動操作：標題用 ◀▶ 選女角、A 開始。按 SELECT（或畫面按鈕）才切換成 CPU 自動遊玩；自動中按任一鍵即可接手。</b>
+    </div>
+    <div class="pads" id="pads">
+      <button class="sp"></button><button data-k="up">▲</button><button class="sp"></button>
+      <button data-k="left">◀</button><button class="s" data-k="select">SEL</button><button data-k="right">▶</button>
+      <button class="b" data-k="b">B</button><button data-k="down">▼</button><button class="a" data-k="a">A</button>
+      <button class="s" data-k="start">START</button>
+    </div>
+  </div>
+  <div class="help" id="log" style="margin-top:12px;color:#9fb0d8"></div>
+</main>
+<footer>
+  原始碼 / 工具 / 素材：<a href="https://github.com/yl01inve/nesgalgam001">github.com/yl01inve/nesgalgam001</a>
+  · NES 核心 <a href="https://github.com/bfirsh/jsnes">jsnes</a> (MIT)
+  · Game Boy 核心 <a href="https://github.com/torch2424/wasmBoy">WasmBoy</a> (GPL-3.0-or-later) · 本頁為 GitHub Pages demo。
+</footer>
+<script src="jsnes.min.js"></script>
+<script src="wasmboy.wasm.umd.js"></script>
+<script>
+(function(){
+  "use strict";
+
+  // --------------------------------------------------------------------
+  // 共用 UI / 狀態
+  // --------------------------------------------------------------------
+  var wrapNes = document.getElementById('wrapNes');
+  var wrapGb  = document.getElementById('wrapGb');
+  var canvasNes = document.getElementById('canvasNes');
+  var canvasGb  = document.getElementById('canvasGb');
+  var statusNes = document.getElementById('statusNes');
+  var statusGb  = document.getElementById('statusGb');
+  var logEl = document.getElementById('log');
+  var btnNes = document.getElementById('verNes');
+  var btnGb  = document.getElementById('verGb');
+
+  var activeVer = 'gb';
+
+  function setStatus(text){
+    if(activeVer === 'gb') statusGb.textContent = text;
+    else statusNes.textContent = text;
+  }
+  function log(text){ logEl.textContent = text; }
+
+  // --------------------------------------------------------------------
+  // NES (jsnes)
+  // --------------------------------------------------------------------
+  var nes = null;
+  var nesLoaded = false, nesRunning = false, nesLoopActive = false;
+  var nesCtx = canvasNes.getContext('2d', { alpha:false });
+  var nesImage = nesCtx.createImageData(256, 240);
+  var nesBuf32 = new Uint32Array(nesImage.data.buffer);
+  var nesFpsT = 0, nesFpsN = 0, nesCurFps = 0;
+  var nesLast = 0, nesAcc = 0;
+
+  function onNesFrame(fb){
+    for (var i = 0; i < 256 * 240; i++) nesBuf32[i] = 0xFF000000 | fb[i];
+    nesCtx.putImageData(nesImage, 0, 0);
+    nesFpsN++;
+    var now = performance.now();
+    if (now - nesFpsT >= 1000){
+      nesCurFps = nesFpsN; nesFpsN = 0; nesFpsT = now;
+    }
+  }
+
+  var audioCtx = null, soundOn = false;
+  function onNesAudioSample(l, r){
+    if (!soundOn || !audioCtx) return;
+    if (audioWrite + 2 > nesAudioBuf.length) return;
+    nesAudioBuf[audioWrite++] = l; nesAudioBuf[audioWrite++] = r;
+  }
+  var nesAudioBuf = new Float32Array(4096), audioWrite = 0;
+  function pumpNesAudio(){
+    if (soundOn && audioCtx && audioWrite > 0){
+      var ab = audioCtx.createBuffer(2, audioWrite / 2, 44100);
+      var ch0 = ab.getChannelData(0), ch1 = ab.getChannelData(1);
+      for (var i = 0; i < audioWrite / 2; i++){ ch0[i] = nesAudioBuf[i*2]; ch1[i] = nesAudioBuf[i*2+1]; }
+      var src = audioCtx.createBufferSource(); src.buffer = ab; src.connect(audioCtx.destination); src.start();
+      audioWrite = 0;
+    }
+    setTimeout(pumpNesAudio, 40);
+  }
+
+  function newNES(){
+    return new jsnes.NES({
+      onFrame: onNesFrame,
+      onAudioSample: onNesAudioSample,
+      sampleRate: 44100,
+      emulateSound: true
+    });
+  }
+  function toBinaryString(ab){
+    var bytes = new Uint8Array(ab), s = '', CH = 0x8000;
+    for (var i = 0; i < bytes.length; i += CH) s += String.fromCharCode.apply(null, bytes.subarray(i, i + CH));
+    return s;
+  }
+
+  function loadNesROM(){
+    nesLoaded = false;
+    nesRunning = false;
+    statusNes.textContent = '下載 ROM…';
+    fetch('nesgalgam001.nes', {cache:'no-store'}).then(function(r){
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.arrayBuffer();
+    }).then(function(ab){
+      nes = newNES();
+      nes.loadROM(toBinaryString(ab));
+      nesLoaded = true;
+      nesLast = 0; nesAcc = 0; nesFpsT = performance.now(); nesFpsN = 0;
+      if (activeVer === 'nes'){
+        statusNes.textContent = '就緒 · 手動操作';
+        log('NES ROM ' + ab.byteLength.toLocaleString() + ' bytes 載入完成（jsnes）。預設手動操作；按 SELECT 可切換 CPU 自動遊玩。');
+        resumeNes();
+      }
+    }).catch(function(e){
+      statusNes.textContent = '載入失敗';
+      log('無法載入 NES ROM：' + e + '（請確認與 index.html 同目錄有 nesgalgam001.nes）');
+    });
+  }
+
+  function nesLoop(){
+    if (!nesRunning || activeVer !== 'nes'){ nesLoopActive = false; return; }
+    var now = performance.now();
+    if (!nesLast) nesLast = now;
+    nesAcc += (now - nesLast) / 1000;
+    nesLast = now;
+    if (nesAcc > 0.25) nesAcc = 0.25;
+    if (nesAcc >= 1/60){
+      nesAcc -= 1/60;
+      try { nes.frame(); } catch(e){
+        statusNes.textContent = '當機: ' + e;
+        nesRunning = false; nesLoopActive = false; return;
+      }
+    }
+    requestAnimationFrame(nesLoop);
+  }
+  function resumeNes(){
+    if (!nesLoaded) { if (!nes && activeVer === 'nes') loadNesROM(); return; }
+    if (nesRunning) return;
+    nesRunning = true;
+    if (!nesLoopActive){ nesLoopActive = true; nesLast = 0; requestAnimationFrame(nesLoop); }
+  }
+  function pauseNes(){ nesRunning = false; }
+
+  // NES 按鈕
+  var NES_PAD = {
+    up:'BUTTON_UP', down:'BUTTON_DOWN', left:'BUTTON_LEFT', right:'BUTTON_RIGHT',
+    a:'BUTTON_A', b:'BUTTON_B', start:'BUTTON_START', select:'BUTTON_SELECT'
+  };
+  function nesPress(b){ var v = jsnes.Controller[b]; if (nes && v !== undefined) nes.buttonDown(1, v); }
+  function nesRelease(b){ var v = jsnes.Controller[b]; if (nes && v !== undefined) nes.buttonUp(1, v); }
+
+  // --------------------------------------------------------------------
+  // Game Boy (WasmBoy)
+  // --------------------------------------------------------------------
+  var gbApi = null;
+  var gbLoaded = false, gbLoading = false, gbPaused = true;
+  var gbRom = null;
+  var gbSaveStateMem = null;
+  var gbHeld = {}, gbTimers = {};
+
+  // Game Boy 存檔狀態含 TypedArray/循環參照，用 IndexedDB 以 structured clone 保存。
+  function gbIdbOpen(){
+    return new Promise(function(resolve, reject){
+      if (!window.indexedDB){ reject(new Error('no indexedDB')); return; }
+      var req = indexedDB.open('nesgalgam001_demo', 1);
+      req.onupgradeneeded = function(){
+        var db = req.result;
+        if (!db.objectStoreNames.contains('kv')) db.createObjectStore('kv');
+      };
+      req.onsuccess = function(){ resolve(req.result); };
+      req.onerror = function(){ reject(req.error || new Error('indexedDB open failed')); };
+    });
+  }
+  function gbSaveStateIdb(state){
+    return gbIdbOpen().then(function(db){
+      return new Promise(function(resolve, reject){
+        var tx = db.transaction('kv', 'readwrite');
+        tx.objectStore('kv').put(state, 'gb_save');
+        tx.oncomplete = function(){ db.close(); resolve(); };
+        tx.onerror = function(){ db.close(); reject(tx.error || new Error('indexedDB write failed')); };
+      });
+    });
+  }
+  function gbLoadStateIdb(){
+    return gbIdbOpen().then(function(db){
+      return new Promise(function(resolve, reject){
+        var tx = db.transaction('kv', 'readonly');
+        var req = tx.objectStore('kv').get('gb_save');
+        req.onsuccess = function(){ db.close(); resolve(req.result || null); };
+        req.onerror = function(){ db.close(); reject(req.error || new Error('indexedDB read failed')); };
+      });
+    });
+  }
+
+  var GB_STATE_KEY = {
+    up:'UP', down:'DOWN', left:'LEFT', right:'RIGHT',
+    a:'A', b:'B', select:'SELECT', start:'START'
+  };
+  function gbPushInput(){
+    if (!gbApi || !gbLoaded) return;
+    var st = {UP:false, RIGHT:false, DOWN:false, LEFT:false, A:false, B:false, SELECT:false, START:false};
+    for (var k in GB_STATE_KEY){
+      if (gbHeld[k]) st[GB_STATE_KEY[k]] = true;
+    }
+    try { gbApi.setJoypadState(st); } catch(e){}
+  }
+  function gbDown(k){
+    if (!GB_STATE_KEY[k] || !gbLoaded) return;
+    if (gbTimers[k]){ clearTimeout(gbTimers[k]); gbTimers[k] = null; }
+    gbHeld[k] = true;
+    gbPushInput();
+  }
+  function gbUp(k){
+    if (!GB_STATE_KEY[k]) return;
+    if (gbTimers[k]) clearTimeout(gbTimers[k]);
+    // 保證按鍵至少維持 60ms，避免快速點擊落在兩個 emulator frame 之間
+    gbTimers[k] = setTimeout(function(){
+      gbTimers[k] = null; gbHeld[k] = false; gbPushInput();
+    }, 60);
+  }
+  function clearGbInput(){
+    for (var k in GB_STATE_KEY){
+      if (gbTimers[k]){ clearTimeout(gbTimers[k]); gbTimers[k] = null; }
+      gbHeld[k] = false;
+    }
+    gbPushInput();
+  }
+
+  function loadGbROM(){
+    if (gbLoading) return;
+    gbLoading = true;
+    gbLoaded = false; gbPaused = true;
+    statusGb.textContent = '下載 Game Boy ROM…';
+    var api = (window.WasmBoy && (window.WasmBoy.WasmBoy || window.WasmBoy));
+    if (!api){ statusGb.textContent = '模擬器載入失敗'; log('WasmBoy 未載入。'); gbLoading = false; return; }
+    gbApi = api;
+    fetch('nesgalgam001.gb', {cache:'no-store'}).then(function(r){
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.arrayBuffer();
+    }).then(function(ab){
+      gbRom = new Uint8Array(ab);
+      statusGb.textContent = '啟動 Game Boy 模擬器…';
+      return gbApi.config({ isAudioEnabled: false, gameboyFrameRate: 60 }, canvasGb).then(function(){
+        return gbApi.loadROM(gbRom);
+      });
+    }).then(function(){
+      // 使用自己的鍵盤／虛擬按鈕輸入；關閉 ResponsiveGamepad 的預設監聽避免重複。
+      try { gbApi.disableDefaultJoypad(); } catch(e){}
+      gbLoaded = true; gbPaused = false;
+      gbPushInput();
+      if (activeVer === 'gb'){
+        log('Game Boy ROM ' + gbRom.length.toLocaleString() + ' bytes 載入完成（WasmBoy）。預設手動操作；按 SELECT 可切換 CPU 自動遊玩。');
+        statusGb.textContent = '就緒 · 手動操作';
+        gbApi.play().then(function(){
+          try { gbApi.disableDefaultJoypad(); } catch(e){}
+        });
+      }
+      gbLoading = false;
+    }).catch(function(e){
+      gbLoading = false;
+      statusGb.textContent = '載入失敗';
+      log('無法載入 Game Boy ROM：' + e + '（請確認與 index.html 同目錄有 nesgalgam001.gb）');
+    });
+  }
+  function resumeGb(){
+    if (!gbLoaded){ if (!gbLoading) loadGbROM(); return; }
+    if (!gbPaused) return;
+    gbPaused = false;
+    try { gbApi.disableDefaultJoypad(); } catch(e){}
+    gbPushInput();
+    gbApi.play().then(function(){
+      try { gbApi.disableDefaultJoypad(); } catch(e){}
+    });
+  }
+  function pauseGb(){
+    if (!gbApi || !gbLoaded) return;
+    gbPaused = true;
+    clearGbInput();
+    try { gbApi.pause(); } catch(e){}
+  }
+  function resetGb(){
+    if (!gbApi || !gbRom) { loadGbROM(); return; }
+    gbLoaded = false; gbPaused = true;
+    clearGbInput();
+    statusGb.textContent = '重新開始中…';
+    gbApi.pause().then(function(){
+      return gbApi.loadROM(gbRom);
+    }).then(function(){
+      try { gbApi.disableDefaultJoypad(); } catch(e){}
+      gbLoaded = true; gbPaused = false;
+      gbPushInput();
+      statusGb.textContent = '就緒 · 手動操作';
+      log('Game Boy ROM 重新載入完成（' + gbRom.length.toLocaleString() + ' bytes）。');
+      if (activeVer === 'gb') return gbApi.play();
+    }).then(function(){
+      try { gbApi.disableDefaultJoypad(); } catch(e){}
+    }).catch(function(e){
+      statusGb.textContent = '重新開始失敗';
+      log('Game Boy 重新開始失敗：' + e);
+    });
+  }
+
+  // --------------------------------------------------------------------
+  // 輸入（鍵盤 + 虛擬按鈕，依目前版本轉送）
+  // --------------------------------------------------------------------
+  var KEYMAP = {38:'up', 40:'down', 37:'left', 39:'right',
+    88:'a', 90:'b', 13:'start', 16:'select'};
+
+  function pressInput(k){
+    if (activeVer === 'gb') gbDown(k);
+    else nesPress(NES_PAD[k]);
+  }
+  function releaseInput(k){
+    if (activeVer === 'gb') gbUp(k);
+    else nesRelease(NES_PAD[k]);
+  }
+  function clearInputs(){
+    clearGbInput();
+    for (var k in NES_PAD) nesRelease(NES_PAD[k]);
+  }
+
+  window.addEventListener('keydown', function(e){
+    var k = KEYMAP[e.keyCode]; if (!k) return;
+    e.preventDefault();
+    if (e.repeat) return;
+    pressInput(k);
+  }, false);
+  window.addEventListener('keyup', function(e){
+    var k = KEYMAP[e.keyCode]; if (!k) return;
+    e.preventDefault();
+    releaseInput(k);
+  }, false);
+
+  Array.prototype.forEach.call(document.querySelectorAll('#pads button[data-k]'), function(el){
+    var k = el.getAttribute('data-k');
+    function dn(e){ e.preventDefault(); pressInput(k); }
+    function up(e){ e.preventDefault(); releaseInput(k); }
+    el.addEventListener('touchstart', dn, {passive:false});
+    el.addEventListener('touchend', up, {passive:false});
+    el.addEventListener('touchcancel', up, {passive:false});
+    el.addEventListener('mousedown', dn);
+    el.addEventListener('mouseup', up);
+    el.addEventListener('mouseleave', up);
+  });
+
+  // --------------------------------------------------------------------
+  // CPU 自動遊玩（SELECT）
+  // --------------------------------------------------------------------
+  var autoOn = { nes:false, gb:false };
+  var btnAuto = document.getElementById('btnAuto');
+  function updateAutoLabel(){
+    var on = !!autoOn[activeVer];
+    btnAuto.classList.toggle('on', on);
+    btnAuto.textContent = 'CPU 自動遊玩：' + (on ? '開' : '關');
+  }
+  btnAuto.addEventListener('click', function(){
+    autoOn[activeVer] = !autoOn[activeVer];
+    updateAutoLabel();
+    if (activeVer === 'gb'){
+      gbDown('select');
+      setTimeout(function(){ gbUp('select'); }, 90);
+    } else {
+      nesPress('BUTTON_SELECT');
+      setTimeout(function(){ nesRelease('BUTTON_SELECT'); }, 90);
+    }
+  });
+
+  // --------------------------------------------------------------------
+  // 版本切換
+  // --------------------------------------------------------------------
+  function setVersion(v, updateUrl){
+    if (v !== 'gb' && v !== 'nes') v = 'gb';
+    if (v === activeVer){
+      // 仍是同一版本；確保已啟動
+      if (v === 'gb') { if (!gbLoaded) loadGbROM(); else resumeGb(); }
+      else { if (!nesLoaded) loadNesROM(); else resumeNes(); }
+      return;
+    }
+    clearInputs();
+    if (activeVer === 'gb') pauseGb(); else pauseNes();
+
+    activeVer = v;
+    wrapGb.classList.toggle('active', v === 'gb');
+    wrapNes.classList.toggle('active', v === 'nes');
+    statusGb.classList.toggle('active', v === 'gb');
+    statusNes.classList.toggle('active', v === 'nes');
+    btnGb.classList.toggle('on', v === 'gb');
+    btnNes.classList.toggle('on', v === 'nes');
+    btnGb.setAttribute('aria-selected', v === 'gb' ? 'true' : 'false');
+    btnNes.setAttribute('aria-selected', v === 'nes' ? 'true' : 'false');
+    // Game Boy ROM 無音效
+    document.getElementById('btnSound').style.display = (v === 'gb') ? 'none' : '';
+    updateAutoLabel();
+    if (updateUrl && history.replaceState){
+      try { history.replaceState(null, '', location.pathname + (v === 'gb' ? '?v=gb' : '?v=nes') + location.hash); } catch(e){}
+    }
+    if (v === 'gb'){ if (!gbLoaded) loadGbROM(); else resumeGb(); }
+    else { if (!nesLoaded) loadNesROM(); else resumeNes(); }
+  }
+  btnGb.addEventListener('click', function(){ setVersion('gb', true); });
+  btnNes.addEventListener('click', function(){ setVersion('nes', true); });
+
+  // --------------------------------------------------------------------
+  // 其他按鈕
+  // --------------------------------------------------------------------
+  document.getElementById('btnReset').addEventListener('click', function(){
+    autoOn[activeVer] = false; updateAutoLabel();
+    if (activeVer === 'gb'){
+      resetGb();
+    } else {
+      pauseNes();
+      loadNesROM();
+    }
+  });
+  document.getElementById('btnSound').addEventListener('click', function(){
+    soundOn = !soundOn; this.classList.toggle('on', soundOn);
+    this.textContent = '音效：' + (soundOn ? '開' : '關');
+    if (soundOn && !audioCtx){
+      try { audioCtx = new (window.AudioContext || window.webkitAudioContext)(); pumpNesAudio(); } catch(e){}
+    }
+  });
+  document.getElementById('btnFull').addEventListener('click', function(){
+    var el = activeVer === 'gb' ? wrapGb : wrapNes;
+    if (document.fullscreenElement) document.exitFullscreen();
+    else if (el.requestFullscreen) el.requestFullscreen();
+  });
+  document.getElementById('btnSave').addEventListener('click', function(){
+    if (activeVer === 'gb'){
+      if (!gbLoaded){ log('Game Boy 尚未就緒。'); return; }
+      gbApi.saveState().then(function(state){
+        return gbApi.play().then(function(){
+          gbSaveStateMem = state;
+          gbSaveStateIdb(state).then(function(){
+            log('Game Boy 已存檔。');
+          }).catch(function(){
+            log('Game Boy 已存檔（此瀏覽器不支援持久存檔，重新整理後失效）。');
+          });
+        });
+      }).catch(function(e){ log('Game Boy 存檔失敗：' + e); });
+    } else {
+      if (!nes || !nes.toJSON) return;
+      try { localStorage.setItem('nesgalgam001_save', JSON.stringify(nes.toJSON())); log('NES 已存檔。'); }
+      catch(e){ log('NES 存檔失敗：' + e); }
+    }
+  });
+  document.getElementById('btnLoad').addEventListener('click', function(){
+    if (activeVer === 'gb'){
+      if (!gbLoaded){ log('Game Boy 尚未就緒。'); return; }
+      var loadState = function(state){
+        gbApi.loadState(state).then(function(){
+          return gbApi.play();
+        }).then(function(){
+          log('Game Boy 已讀檔。');
+        }).catch(function(e){ log('Game Boy 讀檔失敗：' + e); });
+      };
+      if (gbSaveStateMem){ loadState(gbSaveStateMem); return; }
+      gbLoadStateIdb().then(function(state){
+        if (!state){ log('沒有 Game Boy 存檔。'); return; }
+        gbSaveStateMem = state;
+        loadState(state);
+      }).catch(function(){ log('沒有 Game Boy 存檔。'); });
+    } else {
+      if (!nes || !nes.fromJSON) return;
+      var s = localStorage.getItem('nesgalgam001_save');
+      if (!s){ log('沒有 NES 存檔。'); return; }
+      try { nes.fromJSON(JSON.parse(s)); log('NES 已讀檔。'); } catch(e){ log('NES 讀檔失敗：' + e); }
+    }
+  });
+
+  // 狀態列 FPS
+  setInterval(function(){
+    if (activeVer === 'gb'){
+      if (gbLoaded && !gbPaused && gbApi){
+        var gbfps = 0;
+        try { gbfps = Math.round(gbApi.getFPS()); } catch(e){}
+        if (gbfps > 0) statusGb.textContent = 'FPS ' + gbfps + ' · Game Boy';
+      }
+    } else if (nesLoaded && nesRunning){
+      statusNes.textContent = 'FPS ' + (nesCurFps || '-') + ' · NES';
+    }
+  }, 1000);
+
+  // --------------------------------------------------------------------
+  // 初始版本：?v=gb / ?v=nes，預設 Game Boy
+  // --------------------------------------------------------------------
+  var initVer = 'gb';
+  try {
+    var m = /[?&]v=(nes|gb)\b/i.exec(location.search);
+    if (m) initVer = m[1].toLowerCase();
+    else if (location.hash === '#nes') initVer = 'nes';
+    else if (location.hash === '#gb') initVer = 'gb';
+  } catch(e){}
+  activeVer = (initVer === 'nes') ? 'nes' : 'gb';
+  wrapGb.classList.toggle('active', activeVer === 'gb');
+  wrapNes.classList.toggle('active', activeVer === 'nes');
+  statusGb.classList.toggle('active', activeVer === 'gb');
+  statusNes.classList.toggle('active', activeVer === 'nes');
+  btnGb.classList.toggle('on', activeVer === 'gb');
+  btnNes.classList.toggle('on', activeVer === 'nes');
+  btnGb.setAttribute('aria-selected', activeVer === 'gb' ? 'true' : 'false');
+  btnNes.setAttribute('aria-selected', activeVer === 'nes' ? 'true' : 'false');
+  document.getElementById('btnSound').style.display = (activeVer === 'gb') ? 'none' : '';
+  updateAutoLabel();
+  if (activeVer === 'gb') loadGbROM(); else loadNesROM();
+})();
+</script>
+</body>
+</html>

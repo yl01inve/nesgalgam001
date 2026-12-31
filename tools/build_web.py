@@ -5,8 +5,11 @@
 用法:  /usr/bin/python3 tools/build_web.py
 產物:  docs/index.html  docs/nesgalgam001.nes  docs/jsnes.min.js
        docs/jsnes-LICENSE.txt  docs/cover.png
+       docs/nesgalgam001.gb  docs/wasmboy.wasm.umd.js  docs/wasmboy-LICENSE.txt
 
-jsnes 為 MIT 授權(見 jsnes-LICENSE.txt)。ROM 由 tools/build.py 產生。
+jsnes 為 MIT 授權(見 jsnes-LICENSE.txt)，WasmBoy 為 GPL-3.0-or-later
+(見 wasmboy-LICENSE.txt)。NES ROM 由 tools/build.py 產生，Game Boy ROM
+由 gameboy/tools/build_gb.py 產生。雙版本網頁原始碼在 gameboy/web/。
 """
 import os
 import shutil
@@ -309,14 +312,36 @@ def main():
     with open(os.path.join(DOCS, "index.html"), "w", encoding="utf-8") as f:
         f.write(INDEX_HTML)
 
+    # 雙版本（NES + Game Boy）網頁與 Game Boy 模擬器資產。網頁原始碼在
+    # gameboy/web/；若存在則覆蓋上面產生的 NES-only 頁面。
+    WEB_SRC = os.path.join(ROOT, "gameboy", "web")
+    web_index = os.path.join(WEB_SRC, "index.html")
+    gb_copied = False
+    if os.path.exists(web_index):
+        shutil.copyfile(web_index, os.path.join(DOCS, "index.html"))
+        for name in ("wasmboy.wasm.umd.js", "wasmboy-LICENSE.txt"):
+            src = os.path.join(WEB_SRC, name)
+            if os.path.exists(src):
+                shutil.copyfile(src, os.path.join(DOCS, name))
+        gb_src = os.path.join(ROOT, "nesgalgam001.gb")
+        if not os.path.exists(gb_src):
+            gb_src = os.path.join(ROOT, "gameboy", "build", "nesgalgam001.gb")
+        if os.path.exists(gb_src):
+            shutil.copyfile(gb_src, os.path.join(DOCS, "nesgalgam001.gb"))
+            gb_copied = True
+        else:
+            print("WARNING: Game Boy ROM not found; run gameboy/tools/build_gb.py",
+                  file=sys.stderr)
+
     # Bypass GitHub Pages' legacy Jekyll build (this is a plain static site).
     open(os.path.join(DOCS, ".nojekyll"), "w").close()
 
     rom_size = os.path.getsize(os.path.join(DOCS, "nesgalgam001.nes"))
-    print("docs/ built: index.html, nesgalgam001.nes (%d bytes), jsnes.min.js%s%s"
+    print("docs/ built: index.html, nesgalgam001.nes (%d bytes), jsnes.min.js%s%s%s"
           % (rom_size,
              ", jsnes-LICENSE.txt" if os.path.exists(os.path.join(DOCS, "jsnes-LICENSE.txt")) else "",
-             ", cover.png" if os.path.exists(os.path.join(DOCS, "cover.png")) else ""))
+             ", cover.png" if os.path.exists(os.path.join(DOCS, "cover.png")) else "",
+             ", nesgalgam001.gb + wasmboy (dual-version)" if gb_copied else ""))
     return 0
 
 

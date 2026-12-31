@@ -1,12 +1,17 @@
 # 台灣高校 戀愛物語 ～ 同級生 ～
 
-一款在**紅白機 (NES / Famicom)** 上實作的**台灣高校後宮 gal game**，採《同級生》式的行程／好感度／事件 CG 玩法。ROM 使用 **MMC5 (mapper 5)** 擴充晶片，PRG 512 KB、CHR 1 MB，可在 **jsnes** 或任何支援 MMC5 的模擬器上遊玩。
+一款在**紅白機 (NES / Famicom)** 與 **Game Boy (DMG)** 上實作的**台灣高校後宮 gal game**，採《同級生》式的行程／好感度／事件 CG 玩法。NES 版使用 **MMC5 (mapper 5)** 擴充晶片，PRG 512 KB、CHR 1 MB；Game Boy 版使用 **MBC5**、4 MB ROM、160×144 四色。
 
-> 本作為本機 AI (FLUX) 生成美術 + 自製 cc65 引擎的技術展示，無版權疑慮，公開釋出。
+> 本作為本機 AI (FLUX) 生成美術 + 自製 cc65 / GBDK 引擎的技術展示，無版權疑慮，公開釋出。
 
-## 線上遊玩 (GitHub Pages)
+## 線上遊玩 (GitHub Pages) — NES / Game Boy 雙版本
 
 **https://yl01inve.github.io/nesgalgam001/**
+
+頁面上方的版本切換可即時切換兩個版本（Game Boy 版使用 [WasmBoy](https://github.com/torch2424/wasmBoy) 網頁模擬器、NES 版使用 [jsnes](https://github.com/bfirsh/jsnes)）；也可用直接連結：
+
+- Game Boy 版（預設）：**https://yl01inve.github.io/nesgalgam001/?v=gb**
+- NES 版：**https://yl01inve.github.io/nesgalgam001/?v=nes**
 
 開啟後預設為 **手動操作**：標題畫面用 `◀ ▶` 選女角、按 `X`（A）開始。**按 SELECT（或畫面按鈕）才切換成 CPU 自動遊玩**；自動中按任一鍵即可接手控制。
 
@@ -18,6 +23,7 @@
 - **內容完整移植**：6 位女角路線、全部對話／選項／結局、好感度 HUD、296 張圖片回顧、標題選角、SELECT CPU 自動遊玩皆與 NES 版相同。
 - **操作**：方向鍵移動／選擇；A 或 START 確認／推進對話；B 進入圖片回顧；SELECT 切換自動遊玩。圖片回顧中 LEFT/RIGHT ±1、UP/DOWN ±10、A/START 返回標題。
 - **驗證**：`gameboy/tools/verify_gb.py` 使用 PyBoy 無頭模擬，逐像素比對 886 個畫面（全部 296 張回顧圖、6 條路線＋結局、所有台詞／選項／HUD／自動遊玩序列），全部通過；截圖見 `verify/gb/contact_sheet.png`。
+- **網頁試玩**：`docs/index.html`（原始碼版控於 `gameboy/web/index.html`）可在 NES 與 Game Boy 間切換；Game Boy 使用自帶的 WasmBoy 單檔模擬器（`gameboy/web/wasmboy.wasm.umd.js`）與 `docs/nesgalgam001.gb`。
 
 需要 GBDK-2020 4.6.0（預設 `/opt/gbdk`，可用 `GBDK_HOME` 指定）、Python 3（numpy、Pillow），驗證另需 `pyboy`：
 
