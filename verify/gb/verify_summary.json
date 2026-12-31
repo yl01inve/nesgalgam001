@@ -1,0 +1,19 @@
+{
+ "rom": "/root/nesgalgam001/nesgalgam001.gb",
+ "rom_bytes": 4194304,
+ "screens": 296,
+ "texts": 420,
+ "programs": 12,
+ "pixel_comparisons": 886,
+ "displayed_frames_exact": 886,
+ "failures": [],
+ "elapsed_seconds": 5.2,
+ "shots": [
+  "title",
+  "gallery_003_cg__rain",
+  "gallery_007_class__yizhen_smile__c",
+  "dialogue",
+  "choice",
+  "ending"
+ ]
+}

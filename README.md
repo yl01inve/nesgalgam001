@@ -10,6 +10,26 @@
 
 開啟後預設為 **手動操作**：標題畫面用 `◀ ▶` 選女角、按 `X`（A）開始。**按 SELECT（或畫面按鈕）才切換成 CPU 自動遊玩**；自動中按任一鍵即可接手控制。
 
+## Game Boy 版本（`Gameboy` 分支）
+
+`Gameboy` 分支以 GBDK-2020（C + SDCC）移植成 **DMG 相容、160×144、4 色** 的 Game Boy ROM：`nesgalgam001.gb`（4 MB、MBC5、標題 `NESGALG001GB`）。
+
+- **完全不新增美術**：沿用既有 `art/scenes/*.png` 與 `art/font/…bdf`。場景以 4×4 Bayer 網點轉成 4 色，再用 tile clustering 壓到每畫面 ≤256 個 8×8 BG tiles（Game Boy BG map tile index 只有 8-bit）；文字、HUD、圖片回顧頂欄皆由既有字型與劇本預先渲染成 frame。
+- **內容完整移植**：6 位女角路線、全部對話／選項／結局、好感度 HUD、296 張圖片回顧、標題選角、SELECT CPU 自動遊玩皆與 NES 版相同。
+- **操作**：方向鍵移動／選擇；A 或 START 確認／推進對話；B 進入圖片回顧；SELECT 切換自動遊玩。圖片回顧中 LEFT/RIGHT ±1、UP/DOWN ±10、A/START 返回標題。
+- **驗證**：`gameboy/tools/verify_gb.py` 使用 PyBoy 無頭模擬，逐像素比對 886 個畫面（全部 296 張回顧圖、6 條路線＋結局、所有台詞／選項／HUD／自動遊玩序列），全部通過；截圖見 `verify/gb/contact_sheet.png`。
+
+需要 GBDK-2020 4.6.0（預設 `/opt/gbdk`，可用 `GBDK_HOME` 指定）、Python 3（numpy、Pillow），驗證另需 `pyboy`：
+
+```sh
+cd gameboy
+make                    # 產生 gameboy/build/nesgalgam001.gb 與根目錄 nesgalgam001.gb
+make verify             # 無頭模擬逐畫面驗證，並輸出 verify/gb/ 截圖與 summary
+# 或直接執行：
+python3 tools/build_gb.py
+python3 tools/verify_gb.py --shots-dir ../verify/gb
+```
+
 ## 遊戲內容
 
 - **6 位女角**：林宜臻（學生會長）、陳語彤（青梅竹馬）、黃心妍（圖書委員）、張羽晴（籃球社王牌）、吳筱筑（音樂班）、蘇芷涵（園藝社）。
@@ -48,6 +68,7 @@ tools/          建置與驗證工具
 art/            美術素材（scenes/ 場景、nes/ CHR 與色盤、gallery/ 回顧圖）
 docs/           GitHub Pages 網頁 demo（index.html + jsnes + ROM）
 cfg/            ld65 linker config (MMC5)
+gameboy/        Game Boy 版本：src/main.c、tools/build_gb.py、tools/verify_gb.py、Makefile
 verify/         驗證截圖與多模態模型原始回應
 supervisor/     開發歷程與狀態
 ```
