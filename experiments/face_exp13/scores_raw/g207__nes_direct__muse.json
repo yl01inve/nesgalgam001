@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 4.5,
+ "parsed": {
+  "face_score": 9,
+  "eyes": "clear",
+  "mouth": "broken",
+  "skin_even": true,
+  "white_speckle": false,
+  "reason": "雙眼及輪廓線清晰連續，膚色均勻無白雜點，僅嘴部被裁切未入鏡。"
+ },
+ "raw": "{\"face_score\": 9, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼及輪廓線清晰連續，膚色均勻無白雜點，僅嘴部被裁切未入鏡。\"}",
+ "error": null
+}

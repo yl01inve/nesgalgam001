@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 4.6,
+ "parsed": {
+  "face_score": 7,
+  "eyes": "clear",
+  "mouth": "broken",
+  "skin_even": true,
+  "white_speckle": false,
+  "reason": "雙眼與眉毛清晰、輪廓連續且膚色均勻無白雜點，但嘴巴糊掉幾乎不可辨識故扣分。"
+ },
+ "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼與眉毛清晰、輪廓連續且膚色均勻無白雜點，但嘴巴糊掉幾乎不可辨識故扣分。\"}",
+ "error": null
+}

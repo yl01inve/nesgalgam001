@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 5.8,
+ "parsed": {
+  "face_score": 9,
+  "eyes": "clear",
+  "mouth": "partial",
+  "skin_even": true,
+  "white_speckle": false,
+  "reason": "雙眼眉毛輪廓清晰連續、膚色均勻無白點，五官清楚僅嘴巴較小。"
+ },
+ "raw": "{\"face_score\": 9, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼眉毛輪廓清晰連續、膚色均勻無白點，五官清楚僅嘴巴較小。\"}",
+ "error": null
+}

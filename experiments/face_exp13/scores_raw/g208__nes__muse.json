@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 5.7,
+ "parsed": {
+  "face_score": 7,
+  "eyes": "clear",
+  "mouth": "broken",
+  "skin_even": false,
+  "white_speckle": true,
+  "reason": "雙眼清晰可辨但膚色呈點陣抖動不均勻且嘴部未入鏡"
+ },
+ "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": false, \"white_speckle\": true, \"reason\": \"雙眼清晰可辨但膚色呈點陣抖動不均勻且嘴部未入鏡\"}",
+ "error": null
+}

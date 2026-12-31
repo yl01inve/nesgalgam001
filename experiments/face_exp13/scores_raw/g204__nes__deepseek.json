@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 5.9,
+ "parsed": {
+  "face_score": 6,
+  "eyes": "clear",
+  "mouth": "partial",
+  "skin_even": false,
+  "white_speckle": true,
+  "reason": "眼睛清楚且輪廓連續，但膚色佈滿淺色抖動點，嘴巴偏小略糊。"
+ },
+ "raw": "{\"face_score\": 6, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": false, \"white_speckle\": true, \"reason\": \"眼睛清楚且輪廓連續，但膚色佈滿淺色抖動點，嘴巴偏小略糊。\"}",
+ "error": null
+}

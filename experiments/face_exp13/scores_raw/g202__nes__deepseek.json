@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 4.0,
+ "parsed": {
+  "face_score": 5,
+  "eyes": "clear",
+  "mouth": "broken",
+  "skin_even": false,
+  "white_speckle": true,
+  "reason": "眼睛清晰且輪廓連續，但嘴巴因裁切不可見，眉毛被瀏海遮蓋，膚色佈滿白色網點斑駁。"
+ },
+ "raw": "{\"face_score\": 5, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": false, \"white_speckle\": true, \"reason\": \"眼睛清晰且輪廓連續，但嘴巴因裁切不可見，眉毛被瀏海遮蓋，膚色佈滿白色網點斑駁。\"}",
+ "error": null
+}

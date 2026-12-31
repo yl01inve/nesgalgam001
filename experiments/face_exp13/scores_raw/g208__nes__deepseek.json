@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 5.9,
+ "parsed": {
+  "face_score": 4,
+  "eyes": "clear",
+  "mouth": "broken",
+  "skin_even": false,
+  "white_speckle": true,
+  "reason": "眼睛清晰且轮廓可辨，但嘴巴未出现，肤色布满白色网点，整体可辨識度偏低。"
+ },
+ "raw": "{\"face_score\":4,\"eyes\":\"clear\",\"mouth\":\"broken\",\"skin_even\":false,\"white_speckle\":true,\"reason\":\"眼睛清晰且轮廓可辨，但嘴巴未出现，肤色布满白色网点，整体可辨識度偏低。\"}",
+ "error": null
+}

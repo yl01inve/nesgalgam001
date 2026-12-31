@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 6.8,
+ "parsed": {
+  "face_score": 4,
+  "eyes": "clear",
+  "mouth": "broken",
+  "skin_even": false,
+  "white_speckle": true,
+  "reason": "眼睛輪廓清晰，但嘴巴幾乎不可辨，膚色佈滿白色抖動點而不均勻。"
+ },
+ "raw": "{\"face_score\": 4, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": false, \"white_speckle\": true, \"reason\": \"眼睛輪廓清晰，但嘴巴幾乎不可辨，膚色佈滿白色抖動點而不均勻。\"}",
+ "error": null
+}

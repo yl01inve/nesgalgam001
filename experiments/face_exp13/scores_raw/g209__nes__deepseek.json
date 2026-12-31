@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 10.4,
+ "parsed": {
+  "face_score": 7,
+  "eyes": "clear",
+  "mouth": "broken",
+  "skin_even": false,
+  "white_speckle": false,
+  "reason": "眼睛與臉部輪廓清楚，但嘴巴未入鏡或不可見，且膚色呈網點狀分佈而非均勻色塊。"
+ },
+ "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": false, \"white_speckle\": false, \"reason\": \"眼睛與臉部輪廓清楚，但嘴巴未入鏡或不可見，且膚色呈網點狀分佈而非均勻色塊。\"}",
+ "error": null
+}

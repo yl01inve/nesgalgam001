@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 6.1,
+ "parsed": {
+  "face_score": 6,
+  "eyes": "clear",
+  "mouth": "broken",
+  "skin_even": false,
+  "white_speckle": false,
+  "reason": "雙眼瞳孔高光清晰但膚色有明顯橫紋抖色不均且嘴部被裁切未入鏡"
+ },
+ "raw": "{\"face_score\": 6, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": false, \"white_speckle\": false, \"reason\": \"雙眼瞳孔高光清晰但膚色有明顯橫紋抖色不均且嘴部被裁切未入鏡\"}",
+ "error": null
+}

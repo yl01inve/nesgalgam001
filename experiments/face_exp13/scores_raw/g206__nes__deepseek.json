@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 1.9,
+ "parsed": {
+  "face_score": 6,
+  "eyes": "clear",
+  "mouth": "broken",
+  "skin_even": true,
+  "white_speckle": false,
+  "reason": "雙眼輪廓、瞳孔與高光清晰可辨，膚色為規律網點無白雜點，但裁切範圍內嘴巴不可見、眉毛被劉海遮住無法辨識。"
+ },
+ "raw": "{\"face_score\": 6, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼輪廓、瞳孔與高光清晰可辨，膚色為規律網點無白雜點，但裁切範圍內嘴巴不可見、眉毛被劉海遮住無法辨識。\"}",
+ "error": null
+}

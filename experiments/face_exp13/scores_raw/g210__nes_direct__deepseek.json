@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 3.2,
+ "parsed": {
+  "face_score": 7,
+  "eyes": "clear",
+  "mouth": "partial",
+  "skin_even": false,
+  "white_speckle": true,
+  "reason": "眼睛與眉毛清晰銳利、輪廓分明，但嘴巴過細難辨，且眼周與臉頰邊緣有灰白像素雜塊使膚色略顯不均。"
+ },
+ "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": false, \"white_speckle\": true, \"reason\": \"眼睛與眉毛清晰銳利、輪廓分明，但嘴巴過細難辨，且眼周與臉頰邊緣有灰白像素雜塊使膚色略顯不均。\"}",
+ "error": null
+}

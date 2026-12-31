@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 6.9,
+ "parsed": {
+  "face_score": 4,
+  "eyes": "partial",
+  "mouth": "broken",
+  "skin_even": false,
+  "white_speckle": true,
+  "reason": "眼睛可辨識但下緣被裁切，嘴巴未入鏡，膚色有大量白色網點，整體辨識度中等偏低。"
+ },
+ "raw": "{\"face_score\": 4, \"eyes\": \"partial\", \"mouth\": \"broken\", \"skin_even\": false, \"white_speckle\": true, \"reason\": \"眼睛可辨識但下緣被裁切，嘴巴未入鏡，膚色有大量白色網點，整體辨識度中等偏低。\"}",
+ "error": null
+}

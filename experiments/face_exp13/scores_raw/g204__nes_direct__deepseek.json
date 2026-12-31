@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 3.2,
+ "parsed": {
+  "face_score": 7,
+  "eyes": "clear",
+  "mouth": "partial",
+  "skin_even": false,
+  "white_speckle": false,
+  "reason": "眼睛清晰可辨，但嘴巴过于简略且肤色有灰色斑块不均。"
+ },
+ "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": false, \"white_speckle\": false, \"reason\": \"眼睛清晰可辨，但嘴巴过于简略且肤色有灰色斑块不均。\"}",
+ "error": null
+}

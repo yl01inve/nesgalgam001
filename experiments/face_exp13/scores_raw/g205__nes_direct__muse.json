@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 6.1,
+ "parsed": {
+  "face_score": 5,
+  "eyes": "partial",
+  "mouth": "broken",
+  "skin_even": true,
+  "white_speckle": false,
+  "reason": "上半臉裁切導致嘴巴缺失且眼睛底部被截斷，但眉眼清晰可辨、輪廓連續、膚色均勻無白點。"
+ },
+ "raw": "{\"face_score\": 5, \"eyes\": \"partial\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"上半臉裁切導致嘴巴缺失且眼睛底部被截斷，但眉眼清晰可辨、輪廓連續、膚色均勻無白點。\"}",
+ "error": null
+}

@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 6.8,
+ "parsed": {
+  "face_score": 3,
+  "eyes": "partial",
+  "mouth": "broken",
+  "skin_even": false,
+  "white_speckle": true,
+  "reason": "雙眼雖可辨識但下緣被裁切且膚髮區域佈滿點陣白點導致膚色不均勻、嘴部完全缺失。"
+ },
+ "raw": "{\"face_score\": 3, \"eyes\": \"partial\", \"mouth\": \"broken\", \"skin_even\": false, \"white_speckle\": true, \"reason\": \"雙眼雖可辨識但下緣被裁切且膚髮區域佈滿點陣白點導致膚色不均勻、嘴部完全缺失。\"}",
+ "error": null
+}

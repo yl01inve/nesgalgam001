@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 3.8,
+ "parsed": {
+  "face_score": 6,
+  "eyes": "clear",
+  "mouth": "broken",
+  "skin_even": false,
+  "white_speckle": false,
+  "reason": "眼睛與眉毛清晰可辨，但嘴巴幾乎不可見且膚色有亮色斑塊不均。"
+ },
+ "raw": "{\"face_score\": 6, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": false, \"white_speckle\": false, \"reason\": \"眼睛與眉毛清晰可辨，但嘴巴幾乎不可見且膚色有亮色斑塊不均。\"}",
+ "error": null
+}

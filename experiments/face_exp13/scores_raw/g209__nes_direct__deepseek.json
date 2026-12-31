@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 5.2,
+ "parsed": {
+  "face_score": 8,
+  "eyes": "clear",
+  "mouth": "broken",
+  "skin_even": true,
+  "white_speckle": false,
+  "reason": "眼睛清晰、轮廓连续且膚色大致均勻，但嘴巴未入鏡或不可辨識。"
+ },
+ "raw": "{\"face_score\": 8, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛清晰、轮廓连续且膚色大致均勻，但嘴巴未入鏡或不可辨識。\"}",
+ "error": null
+}

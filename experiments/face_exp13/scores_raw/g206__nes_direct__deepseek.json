@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 1.3,
+ "parsed": {
+  "face_score": 6,
+  "eyes": "clear",
+  "mouth": "broken",
+  "skin_even": false,
+  "white_speckle": false,
+  "reason": "眼睛與眉毛輪廓清晰完整，但嘴巴未在裁切範圍內，且膚色被大塊黃色與灰色方塊覆蓋而不均勻。"
+ },
+ "raw": "{\"face_score\": 6, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": false, \"white_speckle\": false, \"reason\": \"眼睛與眉毛輪廓清晰完整，但嘴巴未在裁切範圍內，且膚色被大塊黃色與灰色方塊覆蓋而不均勻。\"}",
+ "error": null
+}

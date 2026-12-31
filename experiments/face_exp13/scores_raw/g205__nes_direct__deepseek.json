@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 7.6,
+ "parsed": {
+  "face_score": 4,
+  "eyes": "partial",
+  "mouth": "broken",
+  "skin_even": true,
+  "white_speckle": false,
+  "reason": "眼睛僅部分可見且嘴巴不在裁切範圍，膚色均勻但五官不完整。"
+ },
+ "raw": "{\"face_score\": 4, \"eyes\": \"partial\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛僅部分可見且嘴巴不在裁切範圍，膚色均勻但五官不完整。\"}",
+ "error": null
+}

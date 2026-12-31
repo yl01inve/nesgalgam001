@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 1.2,
+ "parsed": {
+  "face_score": 4,
+  "eyes": "clear",
+  "mouth": "broken",
+  "skin_even": false,
+  "white_speckle": true,
+  "reason": "眼睛形狀與高光清楚，但嘴巴未入鏡、臉部輪廓因像素化略斷，且膚色佈滿抖動白點顯得不均勻。"
+ },
+ "raw": "{\"face_score\": 4, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": false, \"white_speckle\": true, \"reason\": \"眼睛形狀與高光清楚，但嘴巴未入鏡、臉部輪廓因像素化略斷，且膚色佈滿抖動白點顯得不均勻。\"}",
+ "error": null
+}

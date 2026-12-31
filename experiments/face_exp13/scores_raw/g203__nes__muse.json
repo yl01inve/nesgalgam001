@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 11.8,
+ "parsed": {
+  "face_score": 4,
+  "eyes": "partial",
+  "mouth": "broken",
+  "skin_even": false,
+  "white_speckle": true,
+  "reason": "雙眼部分可辨識但嘴巴被裁切缺失且膚色與髮色有明顯點陣斑駁不均勻"
+ },
+ "raw": "{\"face_score\": 4, \"eyes\": \"partial\", \"mouth\": \"broken\", \"skin_even\": false, \"white_speckle\": true, \"reason\": \"雙眼部分可辨識但嘴巴被裁切缺失且膚色與髮色有明顯點陣斑駁不均勻\"}",
+ "error": null
+}
