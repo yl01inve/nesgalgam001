@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 1.6,
+ "parsed": {
+  "face_score": 7,
+  "eyes": "clear",
+  "mouth": "partial",
+  "skin_even": true,
+  "white_speckle": false,
+  "reason": "雙眼輪廓與瞳孔高光清楚可辨，膚色大致均勻無白雜點，但嘴巴極小僅為一點短線且畫面橫向有塊狀色帶干擾，略微降低可辨識度。"
+ },
+ "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼輪廓與瞳孔高光清楚可辨，膚色大致均勻無白雜點，但嘴巴極小僅為一點短線且畫面橫向有塊狀色帶干擾，略微降低可辨識度。\"}",
+ "error": null
+}

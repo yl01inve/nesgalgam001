@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 1.9,
+ "parsed": {
+  "face_score": 8,
+  "eyes": "clear",
+  "mouth": "clear",
+  "skin_even": true,
+  "white_speckle": false,
+  "reason": "五官輪廓與眼神清晰、膚色為均勻的淺白底加腮紅，僅眉毛較細略顯模糊，整體臉部可辨識度高。"
+ },
+ "raw": "{\"face_score\": 8, \"eyes\": \"clear\", \"mouth\": \"clear\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"五官輪廓與眼神清晰、膚色為均勻的淺白底加腮紅，僅眉毛較細略顯模糊，整體臉部可辨識度高。\"}",
+ "error": null
+}

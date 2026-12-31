@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 6.5,
+ "parsed": {
+  "face_score": 7,
+  "eyes": "clear",
+  "mouth": "clear",
+  "skin_even": true,
+  "white_speckle": false,
+  "reason": "眼睛與嘴巴清晰、膚色均勻且輪廓連續，但眉毛被瀏海遮住無法辨識。"
+ },
+ "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"clear\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛與嘴巴清晰、膚色均勻且輪廓連續，但眉毛被瀏海遮住無法辨識。\"}",
+ "error": null
+}

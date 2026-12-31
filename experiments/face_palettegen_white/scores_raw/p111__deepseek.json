@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 1.1,
+ "parsed": {
+  "face_score": 5,
+  "eyes": "partial",
+  "mouth": "partial",
+  "skin_even": false,
+  "white_speckle": true,
+  "reason": "眼睛與嘴巴僅勉強可辨，臉部左側與眼周有明顯白色亮斑與雜點，輪廓線雖大致連續但膚色不均。"
+ },
+ "raw": "{\"face_score\": 5, \"eyes\": \"partial\", \"mouth\": \"partial\", \"skin_even\": false, \"white_speckle\": true, \"reason\": \"眼睛與嘴巴僅勉強可辨，臉部左側與眼周有明顯白色亮斑與雜點，輪廓線雖大致連續但膚色不均。\"}",
+ "error": null
+}
