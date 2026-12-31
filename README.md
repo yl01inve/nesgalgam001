@@ -17,6 +17,7 @@
 - **事件 CG／圖片回顧**：全數 CG 與立繪，圖片回顧模式預設開啟，可翻頁瀏覽。
 - **CPU 自動遊玩**：開機預設由 ROM 自己送輸入，可連續跑完整條路線至結局（≥30 分鐘實測，見 `logs/`）。
 - 畫面含 **296 張 256×240 場景**（立繪＋對話框）、**1,624 個中文字圖**（2×2 tiles，ExRAM mode1）。
+- **黑白漫畫網點美術**：場景先以 ImageMagick 2×2 網點（`o2x2`）轉成 1-bit 黑白再進 NES 轉檔，帶有漫畫／網點紙質感。
 
 ## 操作
 
@@ -41,6 +42,7 @@ tools/          建置與驗證工具
   build_web.py    產生 docs/ 網頁 demo
   script_zh.py    中文劇本（路線/對話/選項/結局）
   pack_chr.py     立繪/場景 → NES tiles 轉換
+  make_ht.py      場景 → 1-bit 漫畫網點 (ImageMagick -ordered-dither)
   check_render.py 逐 tile 渲染驗證
   jsnes_run.mjs   jsnes 無頭執行/截圖
 art/            美術素材（scenes/ 場景、nes/ CHR 與色盤、gallery/ 回顧圖）
@@ -57,6 +59,19 @@ supervisor/     開發歷程與狀態
 ```sh
 /usr/bin/python3 tools/build.py          # -> build/nesgalgam001.nes
 /usr/bin/python3 tools/build_web.py      # -> docs/ (Pages demo)
+```
+
+本作目前是 **1-bit 漫畫網點** 美術，完整重建流程（需要 ImageMagick 的 `magick`）：
+
+```sh
+/usr/bin/python3 tools/make_ht.py                       # art/scenes -> art/scenes_ht (o2x2)
+/usr/bin/python3 tools/reconvert_all.py \
+    --scenes art/scenes_ht --outdir art/nes \
+    --palette tools/palette_bw.json                     # 場景 -> NES tiles (黑白 2 色盤)
+/usr/bin/python3 tools/pack_chr.py                      # -> art/nes/chr.bin + screens.json
+#   把 src/engine.s 的 palette 16 bytes 改成 tools/palette_bw.json 的內容
+/usr/bin/python3 tools/build.py                         # -> nesgalgam001.nes
+/usr/bin/python3 tools/build_web.py                     # -> docs/
 ```
 
 驗證（jsnes）：
