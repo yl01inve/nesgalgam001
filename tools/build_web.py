@@ -214,8 +214,11 @@ INDEX_HTML = r"""<!DOCTYPE html>
   // ---- 輸入 ----
   var KEYMAP = {38:'BUTTON_UP',40:'BUTTON_DOWN',37:'BUTTON_LEFT',39:'BUTTON_RIGHT',
     88:'BUTTON_A',90:'BUTTON_B',13:'BUTTON_START',16:'BUTTON_SELECT'};
-  function press(b){ if(nes) nes.buttonDown(1,b); }
-  function release(b){ if(nes) nes.buttonUp(1,b); }
+  // jsnes button constants are numeric (BUTTON_A=0..BUTTON_RIGHT=7); map the
+  // string names used by KEYMAP/PADS before handing them to buttonDown/Up.
+  function bcode(b){ return jsnes.Controller[b]; }
+  function press(b){ var v=bcode(b); if(nes && v!==undefined) nes.buttonDown(1, v); }
+  function release(b){ var v=bcode(b); if(nes && v!==undefined) nes.buttonUp(1, v); }
   window.addEventListener('keydown', function(e){
     var b = KEYMAP[e.keyCode]; if(!b) return; e.preventDefault(); press(b);
   }, false);
@@ -236,7 +239,7 @@ INDEX_HTML = r"""<!DOCTYPE html>
   // ---- 按鈕 ----
   document.getElementById('btnReset').addEventListener('click', function(){ loadROM(); });
   document.getElementById('btnAuto').addEventListener('click', function(){
-    if(!nes) return; nes.buttonDown(1,'BUTTON_SELECT'); setTimeout(function(){ nes.buttonUp(1,'BUTTON_SELECT'); },80);
+    if(!nes) return; nes.buttonDown(1, bcode('BUTTON_SELECT')); setTimeout(function(){ nes.buttonUp(1, bcode('BUTTON_SELECT')); },80);
     var on = this.classList.toggle('on');
     this.textContent = 'CPU 自動遊玩：' + (on ? '開' : '關');
   });
