@@ -1,0 +1,1 @@
+rom=build/nesgalgam001.nes frames=18000 palette=ntsc no_clip=false wall_ms=46818 fps=384.5 errors=0

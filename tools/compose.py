@@ -38,6 +38,10 @@ print(f"場景 {len(scene_keys)} CG {cg_keys}")
 DIALOG_BG=(16,16,48)
 BORDER=(200,200,220)
 
+# 不合成人物的 (ch, expr): 例 ch_yuqing_smile 原圖是「白領+白底」,
+# 去背時白領會被一起挖掉造成胸口破洞 -> 直接只留背景。
+SKIP_CHAR={("yuqing","smile")}
+
 BG_COLORS={'class':(210,200,180),'hall':(190,200,210),'library':(180,160,130),'gym':(200,210,180),'roof':(135,180,220),'yard':(120,170,120),'nurse':(240,240,220),'music':(210,180,180),'gate':(200,190,170),'shop':(220,200,160),'sakura':(255,200,210),'club':(190,180,150)}
 def placeholder_bg(key,w=512,h=480):
     col=BG_COLORS.get(key,(180,180,180))
@@ -152,6 +156,8 @@ def composite_one(bg_key,ch_key,expr,pos):
             cands=[c for c in cands if "smoke" not in c]
             ch_path=cands[0] if cands else None
     ch_im = safe_open_rgb(ch_path) if ch_path and os.path.exists(ch_path) else None
+    if (ch_key,expr) in SKIP_CHAR:
+        ch_im = None            # 去除人物: 只留背景
     if ch_im is not None:
         arr0=np.array(ch_im); bgc=arr0[0,0]; bright=int(bgc[0])+int(bgc[1])+int(bgc[2]); thresh=32 if bright>600 else 42
         ch_rgba=remove_bg_to_alpha(ch_im,thresh=thresh)
