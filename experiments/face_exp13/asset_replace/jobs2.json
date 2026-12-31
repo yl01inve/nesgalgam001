@@ -1,0 +1,242 @@
+[
+ {
+  "name": "ch_xiaozhu_smile",
+  "seed": 301,
+  "w": 384,
+  "h": 640,
+  "steps": 4,
+  "prompt": "Taiwanese high-school anime girl character bust portrait (head and shoulders), face large filling half the frame, large expressive eyes, thick bold black outlines, flat cel shading, no gradients, no dithering, pure solid white background, distinct flat color regions that do not bleed, warm medium-tan skin tone (warm skin #FA9E00 base, #9D5400 shadow), NOT pale white skin, short brown hair, music club, humble bright smile, wearing a Taiwanese high-school uniform"
+ },
+ {
+  "name": "ch_xiaozhu_shy",
+  "seed": 302,
+  "w": 384,
+  "h": 640,
+  "steps": 4,
+  "prompt": "Taiwanese high-school anime girl character bust portrait (head and shoulders), face large filling half the frame, large expressive eyes, thick bold black outlines, flat cel shading, no gradients, no dithering, pure solid white background, distinct flat color regions that do not bleed, warm medium-tan skin tone (warm skin #FA9E00 base, #9D5400 shadow), NOT pale white skin, short brown hair, music club, humble bright smile, blushing, shy bashful expression looking slightly away, wearing a Taiwanese high-school uniform"
+ },
+ {
+  "name": "ch_xinyan_smile",
+  "seed": 303,
+  "w": 384,
+  "h": 640,
+  "steps": 4,
+  "prompt": "Taiwanese high-school anime girl character bust portrait (head and shoulders), face large filling half the frame, large expressive eyes, thick bold black outlines, flat cel shading, no gradients, no dithering, pure solid white background, distinct flat color regions that do not bleed, warm medium-tan skin tone (warm skin #FA9E00 base, #9D5400 shadow), NOT pale white skin, long dark teal hair, glasses, library committee, gentle smile, wearing a Taiwanese high-school uniform"
+ },
+ {
+  "name": "ch_xinyan_shy",
+  "seed": 304,
+  "w": 384,
+  "h": 640,
+  "steps": 4,
+  "prompt": "Taiwanese high-school anime girl character bust portrait (head and shoulders), face large filling half the frame, large expressive eyes, thick bold black outlines, flat cel shading, no gradients, no dithering, pure solid white background, distinct flat color regions that do not bleed, warm medium-tan skin tone (warm skin #FA9E00 base, #9D5400 shadow), NOT pale white skin, long dark teal hair, glasses, library committee, gentle smile, blushing, shy bashful expression looking slightly away, wearing a Taiwanese high-school uniform"
+ },
+ {
+  "name": "ch_yizhen_smile",
+  "seed": 305,
+  "w": 384,
+  "h": 640,
+  "steps": 4,
+  "prompt": "Taiwanese high-school anime girl character bust portrait (head and shoulders), face large filling half the frame, large expressive eyes, thick bold black outlines, flat cel shading, no gradients, no dithering, pure solid white background, distinct flat color regions that do not bleed, warm medium-tan skin tone (warm skin #FA9E00 base, #9D5400 shadow), NOT pale white skin, long black hair, student council president, confident smile, wearing a Taiwanese high-school uniform"
+ },
+ {
+  "name": "ch_yizhen_shy",
+  "seed": 306,
+  "w": 384,
+  "h": 640,
+  "steps": 4,
+  "prompt": "Taiwanese high-school anime girl character bust portrait (head and shoulders), face large filling half the frame, large expressive eyes, thick bold black outlines, flat cel shading, no gradients, no dithering, pure solid white background, distinct flat color regions that do not bleed, warm medium-tan skin tone (warm skin #FA9E00 base, #9D5400 shadow), NOT pale white skin, long black hair, student council president, confident smile, blushing, shy bashful expression looking slightly away, wearing a Taiwanese high-school uniform"
+ },
+ {
+  "name": "ch_yuqing_smile",
+  "seed": 307,
+  "w": 384,
+  "h": 640,
+  "steps": 4,
+  "prompt": "Taiwanese high-school anime girl character bust portrait (head and shoulders), face large filling half the frame, large expressive eyes, thick bold black outlines, flat cel shading, no gradients, no dithering, pure solid white background, distinct flat color regions that do not bleed, warm medium-tan skin tone (warm skin #FA9E00 base, #9D5400 shadow), NOT pale white skin, orange ponytail hair, basketball ace, energetic grin, wearing a Taiwanese high-school uniform"
+ },
+ {
+  "name": "ch_yuqing_shy",
+  "seed": 308,
+  "w": 384,
+  "h": 640,
+  "steps": 4,
+  "prompt": "Taiwanese high-school anime girl character bust portrait (head and shoulders), face large filling half the frame, large expressive eyes, thick bold black outlines, flat cel shading, no gradients, no dithering, pure solid white background, distinct flat color regions that do not bleed, warm medium-tan skin tone (warm skin #FA9E00 base, #9D5400 shadow), NOT pale white skin, orange ponytail hair, basketball ace, energetic grin, blushing, shy bashful expression looking slightly away, wearing a Taiwanese high-school uniform"
+ },
+ {
+  "name": "ch_yutong_smile",
+  "seed": 309,
+  "w": 384,
+  "h": 640,
+  "steps": 4,
+  "prompt": "Taiwanese high-school anime girl character bust portrait (head and shoulders), face large filling half the frame, large expressive eyes, thick bold black outlines, flat cel shading, no gradients, no dithering, pure solid white background, distinct flat color regions that do not bleed, warm medium-tan skin tone (warm skin #FA9E00 base, #9D5400 shadow), NOT pale white skin, auburn shoulder-length hair, childhood friend, soft smile, wearing a Taiwanese high-school uniform"
+ },
+ {
+  "name": "ch_yutong_shy",
+  "seed": 310,
+  "w": 384,
+  "h": 640,
+  "steps": 4,
+  "prompt": "Taiwanese high-school anime girl character bust portrait (head and shoulders), face large filling half the frame, large expressive eyes, thick bold black outlines, flat cel shading, no gradients, no dithering, pure solid white background, distinct flat color regions that do not bleed, warm medium-tan skin tone (warm skin #FA9E00 base, #9D5400 shadow), NOT pale white skin, auburn shoulder-length hair, childhood friend, soft smile, blushing, shy bashful expression looking slightly away, wearing a Taiwanese high-school uniform"
+ },
+ {
+  "name": "ch_zhihan_smile",
+  "seed": 311,
+  "w": 384,
+  "h": 640,
+  "steps": 4,
+  "prompt": "Taiwanese high-school anime girl character bust portrait (head and shoulders), face large filling half the frame, large expressive eyes, thick bold black outlines, flat cel shading, no gradients, no dithering, pure solid white background, distinct flat color regions that do not bleed, warm medium-tan skin tone (warm skin #FA9E00 base, #9D5400 shadow), NOT pale white skin, long lavender hair, gardening club, calm smile, wearing a Taiwanese high-school uniform"
+ },
+ {
+  "name": "ch_zhihan_shy",
+  "seed": 312,
+  "w": 384,
+  "h": 640,
+  "steps": 4,
+  "prompt": "Taiwanese high-school anime girl character bust portrait (head and shoulders), face large filling half the frame, large expressive eyes, thick bold black outlines, flat cel shading, no gradients, no dithering, pure solid white background, distinct flat color regions that do not bleed, warm medium-tan skin tone (warm skin #FA9E00 base, #9D5400 shadow), NOT pale white skin, long lavender hair, gardening club, calm smile, blushing, shy bashful expression looking slightly away, wearing a Taiwanese high-school uniform"
+ },
+ {
+  "name": "cg_beach",
+  "seed": 313,
+  "w": 512,
+  "h": 480,
+  "steps": 4,
+  "prompt": "anime visual novel event CG, sunny beach, blue sea and sky, two students in summer uniform, romantic, thick bold black outlines, flat cel shading, large flat color blocks, no text, no watermark"
+ },
+ {
+  "name": "cg_festival",
+  "seed": 314,
+  "w": 512,
+  "h": 480,
+  "steps": 4,
+  "prompt": "anime visual novel event CG, Taiwanese night market summer festival, lanterns, food stalls, warm lights, thick bold black outlines, flat cel shading, large flat color blocks, no text, no watermark"
+ },
+ {
+  "name": "cg_graduation",
+  "seed": 315,
+  "w": 512,
+  "h": 480,
+  "steps": 4,
+  "prompt": "anime visual novel event CG, school graduation ceremony, cherry blossom petals, students in uniform, thick bold black outlines, flat cel shading, large flat color blocks, no text, no watermark"
+ },
+ {
+  "name": "cg_rain",
+  "seed": 316,
+  "w": 512,
+  "h": 480,
+  "steps": 4,
+  "prompt": "anime visual novel event CG, rainy afternoon at school gate with umbrella, wet ground, soft blue tones, thick bold black outlines, flat cel shading, large flat color blocks, no text, no watermark"
+ },
+ {
+  "name": "cg_sports",
+  "seed": 317,
+  "w": 512,
+  "h": 480,
+  "steps": 4,
+  "prompt": "anime visual novel event CG, school sports day, running track, cheering crowd, bright daylight, thick bold black outlines, flat cel shading, large flat color blocks, no text, no watermark"
+ },
+ {
+  "name": "cg_sunset",
+  "seed": 318,
+  "w": 512,
+  "h": 480,
+  "steps": 4,
+  "prompt": "anime visual novel event CG, rooftop at sunset, orange pink sky, city skyline, romantic youth, thick bold black outlines, flat cel shading, large flat color blocks, no text, no watermark"
+ },
+ {
+  "name": "bg_class",
+  "seed": 319,
+  "w": 512,
+  "h": 480,
+  "steps": 4,
+  "prompt": "anime visual novel background, empty classroom, desks and chairs, blackboard, windows with daylight, Taiwan high school, flat cel shading, large flat color blocks, thick outlines, no characters, no text, no watermark"
+ },
+ {
+  "name": "bg_club",
+  "seed": 320,
+  "w": 512,
+  "h": 480,
+  "steps": 4,
+  "prompt": "anime visual novel background, school club room, tables and shelves, notice board, cozy interior, flat cel shading, large flat color blocks, thick outlines, no characters, no text, no watermark"
+ },
+ {
+  "name": "bg_gate",
+  "seed": 321,
+  "w": 512,
+  "h": 480,
+  "steps": 4,
+  "prompt": "anime visual novel background, school front gate and entrance path, walls and trees, daytime, flat cel shading, large flat color blocks, thick outlines, no characters, no text, no watermark"
+ },
+ {
+  "name": "bg_gym",
+  "seed": 322,
+  "w": 512,
+  "h": 480,
+  "steps": 4,
+  "prompt": "anime visual novel background, indoor school gymnasium, wooden floor, basketball hoop, high windows, flat cel shading, large flat color blocks, thick outlines, no characters, no text, no watermark"
+ },
+ {
+  "name": "bg_hall",
+  "seed": 323,
+  "w": 512,
+  "h": 480,
+  "steps": 4,
+  "prompt": "anime visual novel background, school corridor with lockers and doors, long perspective, daylight, flat cel shading, large flat color blocks, thick outlines, no characters, no text, no watermark"
+ },
+ {
+  "name": "bg_library",
+  "seed": 324,
+  "w": 512,
+  "h": 480,
+  "steps": 4,
+  "prompt": "anime visual novel background, school library, tall bookshelves, reading tables, warm light, flat cel shading, large flat color blocks, thick outlines, no characters, no text, no watermark"
+ },
+ {
+  "name": "bg_music",
+  "seed": 325,
+  "w": 512,
+  "h": 480,
+  "steps": 4,
+  "prompt": "anime visual novel background, school music room, piano and music stands, curtains, flat cel shading, large flat color blocks, thick outlines, no characters, no text, no watermark"
+ },
+ {
+  "name": "bg_nurse",
+  "seed": 326,
+  "w": 512,
+  "h": 480,
+  "steps": 4,
+  "prompt": "anime visual novel background, school nurse office, white bed and cabinet, first-aid shelf, bright clean, flat cel shading, large flat color blocks, thick outlines, no characters, no text, no watermark"
+ },
+ {
+  "name": "bg_roof",
+  "seed": 327,
+  "w": 512,
+  "h": 480,
+  "steps": 4,
+  "prompt": "anime visual novel background, school rooftop, railing, blue sky and clouds, water tank, flat cel shading, large flat color blocks, thick outlines, no characters, no text, no watermark"
+ },
+ {
+  "name": "bg_sakura",
+  "seed": 328,
+  "w": 512,
+  "h": 480,
+  "steps": 4,
+  "prompt": "anime visual novel background, schoolyard path lined with blooming cherry blossom trees, pink petals, flat cel shading, large flat color blocks, thick outlines, no characters, no text, no watermark"
+ },
+ {
+  "name": "bg_shop",
+  "seed": 329,
+  "w": 512,
+  "h": 480,
+  "steps": 4,
+  "prompt": "anime visual novel background, small convenience store interior, shelves of goods, Taiwan street shop, flat cel shading, large flat color blocks, thick outlines, no characters, no text, no watermark"
+ },
+ {
+  "name": "bg_yard",
+  "seed": 330,
+  "w": 512,
+  "h": 480,
+  "steps": 4,
+  "prompt": "anime visual novel background, school courtyard with trees, benches and lawn, sunshine, flat cel shading, large flat color blocks, thick outlines, no characters, no text, no watermark"
+ }
+]
