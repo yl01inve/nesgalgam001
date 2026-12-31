@@ -38,9 +38,6 @@ print(f"場景 {len(scene_keys)} CG {cg_keys}")
 DIALOG_BG=(16,16,48)
 BORDER=(200,200,220)
 
-# 不合成人物的 (ch, expr): 例 ch_yuqing_smile 原圖是「白領+白底」,
-# 去背時白領會被一起挖掉造成胸口破洞 -> 直接只留背景。
-SKIP_CHAR={("yuqing","smile")}
 
 BG_COLORS={'class':(210,200,180),'hall':(190,200,210),'library':(180,160,130),'gym':(200,210,180),'roof':(135,180,220),'yard':(120,170,120),'nurse':(240,240,220),'music':(210,180,180),'gate':(200,190,170),'shop':(220,200,160),'sakura':(255,200,210),'club':(190,180,150)}
 def placeholder_bg(key,w=512,h=480):
@@ -106,37 +103,45 @@ def safe_open_rgb(path):
     except Exception as e:
         print(f"  warn open fail {path}: {e}"); return None
 
-def remove_bg_to_alpha(pil_img, thresh=32):
+def remove_bg_to_alpha(pil_img, thresh=32, dilate=2):
+    """以背景色 flood fill 去背。
+
+    dilate>0 時先把「深色描邊」向外膨脹當作牆, 再只對牆以外的
+    近背景色像素做 flood fill。可避免像 ch_yuqing_smile 這種
+    「白水手領+白背景」相連時, 去背把整片白衣領挖穿造成胸口破洞。
+    """
     arr=np.array(pil_img.convert("RGB"))
     h,w,_=arr.shape
-    alpha=np.full((h,w),255,dtype=np.uint8)
     bg_color=arr[0,0].astype(np.int16)
+    diff=arr.astype(np.int16)-bg_color
+    near=(diff*diff).sum(2) < thresh*thresh
+    if dilate>0:
+        lum=arr.mean(2); dark=lum<100; wall=dark.copy()
+        for _ in range(dilate):
+            e=wall.copy()
+            e[1:,:] |= wall[:-1,:]; e[:-1,:] |= wall[1:,:]
+            e[:,1:] |= wall[:,:-1]; e[:,:-1] |= wall[:,1:]
+            wall=e
+        near = near & ~wall
+    alpha=np.full((h,w),255,dtype=np.uint8)
     visited=np.zeros((h,w),dtype=bool)
     q=deque()
-    thresh_sq=thresh*thresh
     for x in range(w):
-        for y in [0,h-1]:
-            if not visited[y,x]:
-                dr=int(arr[y,x,0])-int(bg_color[0]); dg=int(arr[y,x,1])-int(bg_color[1]); db=int(arr[y,x,2])-int(bg_color[2])
-                if dr*dr+dg*dg+db*db < thresh_sq:
-                    q.append((y,x)); visited[y,x]=True
+        for y in (0,h-1):
+            if not visited[y,x] and near[y,x]:
+                visited[y,x]=True; q.append((y,x))
     for y in range(h):
-        for x in [0,w-1]:
-            if not visited[y,x]:
-                dr=int(arr[y,x,0])-int(bg_color[0]); dg=int(arr[y,x,1])-int(bg_color[1]); db=int(arr[y,x,2])-int(bg_color[2])
-                if dr*dr+dg*dg+db*db < thresh_sq:
-                    q.append((y,x)); visited[y,x]=True
+        for x in (0,w-1):
+            if not visited[y,x] and near[y,x]:
+                visited[y,x]=True; q.append((y,x))
     dirs=[(1,0),(-1,0),(0,1),(0,-1)]
     while q:
         y,x=q.popleft()
         alpha[y,x]=0
         for dy,dx in dirs:
             ny,nx=y+dy,x+dx
-            if 0<=ny<h and 0<=nx<w and not visited[ny,nx]:
-                visited[ny,nx]=True
-                dr=int(arr[ny,nx,0])-int(bg_color[0]); dg=int(arr[ny,nx,1])-int(bg_color[1]); db=int(arr[ny,nx,2])-int(bg_color[2])
-                if dr*dr+dg*dg+db*db < thresh_sq:
-                    q.append((ny,nx))
+            if 0<=ny<h and 0<=nx<w and not visited[ny,nx] and near[ny,nx]:
+                visited[ny,nx]=True; q.append((ny,nx))
     rgba=np.dstack([arr,alpha])
     return Image.fromarray(rgba,mode="RGBA")
 
@@ -156,8 +161,6 @@ def composite_one(bg_key,ch_key,expr,pos):
             cands=[c for c in cands if "smoke" not in c]
             ch_path=cands[0] if cands else None
     ch_im = safe_open_rgb(ch_path) if ch_path and os.path.exists(ch_path) else None
-    if (ch_key,expr) in SKIP_CHAR:
-        ch_im = None            # 去除人物: 只留背景
     if ch_im is not None:
         arr0=np.array(ch_im); bgc=arr0[0,0]; bright=int(bgc[0])+int(bgc[1])+int(bgc[2]); thresh=32 if bright>600 else 42
         ch_rgba=remove_bg_to_alpha(ch_im,thresh=thresh)
