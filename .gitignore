@@ -17,3 +17,14 @@ verify/frames_all/
 verify/frames_test/
 
 .DS_Store
+
+# verification dump dirs
+verify/frames_new/
+verify/frames_old/
+verify/mm20new/
+verify/mm20old/
+verify/mm40new/
+verify/mm40old/
+verify/multimodal_new/
+verify/multimodal_old/
+verify/multimodal_opt3/
