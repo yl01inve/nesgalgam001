@@ -311,8 +311,10 @@ void main(void)
             for (;;) {
                 p = engine_poll();
                 if (p & PAD_SELECT) {
-                    auto_mode ^= 1u;               /* SELECT */
+                    auto_mode ^= 1u;               /* SELECT toggles auto */
                     p = 0;
+                } else if (p) {
+                    auto_mode = 0;                 /* any input = take over */
                 }
                 if (p & PAD_B) {                   /* B -> gallery */
                     gallery_idx = 0u;
@@ -425,6 +427,8 @@ void main(void)
                 if (p & PAD_SELECT) {
                     auto_mode ^= 1u;
                     p = 0;
+                } else if (p) {
+                    auto_mode = 0;                 /* player input = take over */
                 }
                 if (p) break;
                 if (auto_mode && ++t > 90u) break;
@@ -439,6 +443,8 @@ void main(void)
                 if (p & PAD_SELECT) {
                     auto_mode ^= 1u;
                     p = 0;
+                } else if (p) {
+                    auto_mode = 0;                 /* player input = take over */
                 }
                 if (p & (PAD_A | PAD_START)) {     /* A / START confirms */
                     aff[ch_whom] += cursor ? ch_dB : ch_dA;
@@ -482,6 +488,8 @@ void main(void)
                 if (p & PAD_SELECT) {
                     auto_mode ^= 1u;
                     p = 0;
+                } else if (p) {
+                    auto_mode = 0;                 /* player input = take over */
                 }
                 if (p) break;
                 if (auto_mode && ++t > 90u) break;

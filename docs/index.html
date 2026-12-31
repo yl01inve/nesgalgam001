@@ -73,7 +73,7 @@
       <kbd>Z</kbd>=B 進入圖片回顧。
       操作：<kbd>方向鍵</kbd> 移動/選擇 &nbsp; <kbd>X</kbd>=A 確認 &nbsp; <kbd>Z</kbd>=B 取消 &nbsp;
       <kbd>Enter</kbd>=START 選單 &nbsp; <kbd>Shift</kbd>=SELECT(切換自動遊玩)。
-      手機可用下方虛擬按鈕。<b>本作預設自動遊玩，CPU 會先繞行 6 位女角再開始。</b>
+      手機可用下方虛擬按鈕。<b>本作預設自動遊玩，CPU 會先繞行 6 位女角再開始；按任一鍵(方向/A/B/START)即可接手，自動立即停止。</b>
     </div>
     <div class="pads" id="pads">
       <button class="sp"></button><button data-k="up">▲</button><button class="sp"></button>
@@ -156,7 +156,7 @@
       running = true;
       fpsT = performance.now(); fpsN = 0;
       statusEl.textContent = '就緒 · 自動遊玩中';
-      logEl.textContent = 'ROM ' + ab.byteLength.toLocaleString() + ' bytes 載入完成。CPU 自動遊玩中；按 SELECT 可切換手動，於標題用 ◀▶ 選女角。';
+      logEl.textContent = 'ROM ' + ab.byteLength.toLocaleString() + ' bytes 載入完成。CPU 自動遊玩中；按任一鍵即可接手控制，SELECT 切換自動/手動，於標題用 ◀▶ 選女角。';
       requestAnimationFrame(loop);
     }).catch(function(e){
       statusEl.textContent = '載入失敗';
