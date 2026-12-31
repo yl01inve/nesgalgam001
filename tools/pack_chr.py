@@ -99,12 +99,25 @@ class Bdf:
 
 
 def glyph_tiles(cell):
-    """16x16 0/1 -> 4 CHR tiles [TL, TR, BL, BR], white + 1px shadow."""
+    """16x16 0/1 -> 4 CHR tiles [TL, TR, BL, BR].
+
+    1px white strokes (index 1) with a 1px black outline (index 2) so the text
+    stays thin and readable on any background.  The old down-right drop shadow
+    became a white-on-white ghost once palette 3 turned all-white, so it is
+    replaced by a neutral (black) outline instead.
+    """
+    body = cell.astype(bool)
+    ring = np.zeros((16, 16), bool)
+    for dy, dx in ((-1, -1), (-1, 0), (-1, 1), (0, -1),
+                   (0, 1), (1, -1), (1, 0), (1, 1)):
+        r = np.zeros((16, 16), bool)
+        ys, xs = slice(max(0, dy), 16 + min(0, dy)), slice(max(0, dx), 16 + min(0, dx))
+        ys2, xs2 = slice(max(0, -dy), 16 + min(0, -dy)), slice(max(0, -dx), 16 + min(0, -dx))
+        r[ys, xs] = body[ys2, xs2]
+        ring |= r
     out = np.zeros((16, 16), np.uint8)
-    out[cell.astype(bool)] = 1
-    sh = np.zeros_like(out)
-    sh[1:, 1:] = cell[:-1, :-1]
-    out[(sh > 0) & (out == 0)] = 2
+    out[ring] = 2
+    out[body] = 1
     tiles = []
     for by in (0, 8):
         for bx in (0, 8):

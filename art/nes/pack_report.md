@@ -1,7 +1,7 @@
 # pack_chr report
 
 chr.bin size = 1048576 bytes (256 banks x 4 KiB)
-global palette = [15, 48, 48, 48, 15, 48, 48, 48, 15, 48, 48, 48, 15, 48, 48, 48]
+global palette = [15, 48, 48, 48, 15, 48, 48, 48, 15, 48, 48, 48, 15, 48, 15, 15]
 windows = 4, cap = 64 banks/window
 
 - window 0: screens=49 glyphs=399 gbanks=7 ibanks=39 total=46
