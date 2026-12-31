@@ -53,6 +53,7 @@ PackBits variant used by engine.s:
 import importlib.util
 import json
 import os
+import re
 import struct
 import subprocess
 import sys
@@ -572,6 +573,16 @@ def main():
         raise SystemExit("chr.bin must be 1 MiB, got %d" % len(chr_data))
     if len(palette) != 16:
         raise SystemExit("palette.json must have 16 entries")
+    # The runtime palette lives in src/engine.s; if it drifts from palette.json
+    # (which the converters embed per tile) every tile shows the wrong colours.
+    eng = open(os.path.join(ROOT, "src", "engine.s")).read()
+    m = re.search(r"^palette:\s*\n\s*\.byte\s+([^\n]+)", eng, re.M)
+    if not m:
+        raise SystemExit("src/engine.s: palette table not found")
+    eng_pal = [int(v.strip().lstrip("$"), 16) for v in re.split(r",", m.group(1).replace("$", "")) if v.strip()]
+    if eng_pal != [int(v) for v in palette]:
+        raise SystemExit("PALETTE DRIFT: src/engine.s %s != art/nes/palette.json %s"
+                         % (eng_pal, [int(v) for v in palette]))
 
     code = assemble()
     story = build_story(screens, glyph_map)
