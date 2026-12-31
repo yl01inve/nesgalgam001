@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 1.7,
+ "parsed": {
+  "face_score": 5,
+  "eyes": "partial",
+  "mouth": "broken",
+  "skin_even": true,
+  "white_speckle": true,
+  "reason": "眼睛輪廓與瞳孔大致可辨但被劉海及灰白雜點干擾，嘴巴僅剩模糊短線難以辨識，臉部膚色雖平坦但頭髮與臉緣佈滿白灰雜點。"
+ },
+ "raw": "{\"face_score\": 5, \"eyes\": \"partial\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": true, \"reason\": \"眼睛輪廓與瞳孔大致可辨但被劉海及灰白雜點干擾，嘴巴僅剩模糊短線難以辨識，臉部膚色雖平坦但頭髮與臉緣佈滿白灰雜點。\"}",
+ "error": null
+}

@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 1.4,
+ "parsed": {
+  "face_score": 8,
+  "eyes": "clear",
+  "mouth": "clear",
+  "skin_even": true,
+  "white_speckle": false,
+  "reason": "眼睛、嘴巴與輪廓清晰可辨，膚色為大面積高光與陰影漸層而非斑駁白雜點，整體臉部可辨識度高。"
+ },
+ "raw": "{\"face_score\": 8, \"eyes\": \"clear\", \"mouth\": \"clear\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛、嘴巴與輪廓清晰可辨，膚色為大面積高光與陰影漸層而非斑駁白雜點，整體臉部可辨識度高。\"}",
+ "error": null
+}

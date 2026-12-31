@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 4.1,
+ "parsed": {
+  "face_score": 5,
+  "eyes": "clear",
+  "mouth": "broken",
+  "skin_even": false,
+  "white_speckle": false,
+  "reason": "眼睛輪廓與虹膜可辨識，但嘴巴缺失，且膚色因粉色頰塊顯得不均。"
+ },
+ "raw": "{\"face_score\": 5, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": false, \"white_speckle\": false, \"reason\": \"眼睛輪廓與虹膜可辨識，但嘴巴缺失，且膚色因粉色頰塊顯得不均。\"}",
+ "error": null
+}

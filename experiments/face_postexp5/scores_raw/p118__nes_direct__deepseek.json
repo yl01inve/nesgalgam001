@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 0.8,
+ "parsed": {
+  "face_score": 6,
+  "eyes": "clear",
+  "mouth": "broken",
+  "skin_even": true,
+  "white_speckle": false,
+  "reason": "眼睛輪廓與高光可辨、膚色大致均勻，但嘴巴被裁切看不到且線條略為鋸齒。"
+ },
+ "raw": "{\"face_score\": 6, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛輪廓與高光可辨、膚色大致均勻，但嘴巴被裁切看不到且線條略為鋸齒。\"}",
+ "error": null
+}

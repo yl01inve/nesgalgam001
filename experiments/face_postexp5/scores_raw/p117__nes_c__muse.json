@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 25.9,
+ "parsed": {
+  "face_score": 4,
+  "eyes": "partial",
+  "mouth": "broken",
+  "skin_even": true,
+  "white_speckle": false,
+  "reason": "雙眼大致可辨但嘴巴不在畫面內且頭頂有大塊灰色雜色破壞輪廓完整性。"
+ },
+ "raw": "{\"face_score\": 4, \"eyes\": \"partial\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼大致可辨但嘴巴不在畫面內且頭頂有大塊灰色雜色破壞輪廓完整性。\"}",
+ "error": null
+}

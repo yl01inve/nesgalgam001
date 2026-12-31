@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 1.2,
+ "parsed": {
+  "face_score": 5,
+  "eyes": "partial",
+  "mouth": "broken",
+  "skin_even": true,
+  "white_speckle": false,
+  "reason": "雙眼有黑色輪廓與高光可辨，但眉毛被瀏海遮住、嘴巴完全落在裁切外，膚色大致為均勻純白僅有少量雜點。"
+ },
+ "raw": "{\"face_score\": 5, \"eyes\": \"partial\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼有黑色輪廓與高光可辨，但眉毛被瀏海遮住、嘴巴完全落在裁切外，膚色大致為均勻純白僅有少量雜點。\"}",
+ "error": null
+}

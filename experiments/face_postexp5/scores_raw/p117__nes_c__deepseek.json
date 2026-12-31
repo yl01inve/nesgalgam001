@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 5.0,
+ "parsed": {
+  "face_score": 5,
+  "eyes": "clear",
+  "mouth": "broken",
+  "skin_even": false,
+  "white_speckle": true,
+  "reason": "眼睛尚可辨識，但嘴巴幾乎糊掉，膚色有灰塊與白雜點，整體中等偏低。"
+ },
+ "raw": "{\"face_score\": 5, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": false, \"white_speckle\": true, \"reason\": \"眼睛尚可辨識，但嘴巴幾乎糊掉，膚色有灰塊與白雜點，整體中等偏低。\"}",
+ "error": null
+}

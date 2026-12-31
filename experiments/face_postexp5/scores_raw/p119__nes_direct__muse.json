@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 9.8,
+ "parsed": {
+  "face_score": 7,
+  "eyes": "clear",
+  "mouth": "partial",
+  "skin_even": false,
+  "white_speckle": false,
+  "reason": "雙眼清晰輪廓大致連續，但臉中部大面積泛白導致膚色不均勻。"
+ },
+ "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": false, \"white_speckle\": false, \"reason\": \"雙眼清晰輪廓大致連續，但臉中部大面積泛白導致膚色不均勻。\"}",
+ "error": null
+}

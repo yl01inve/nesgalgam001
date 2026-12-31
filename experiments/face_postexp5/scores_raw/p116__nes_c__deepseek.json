@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 8.1,
+ "parsed": {
+  "face_score": 7,
+  "eyes": "clear",
+  "mouth": "broken",
+  "skin_even": true,
+  "white_speckle": false,
+  "reason": "眼睛清晰、眉毛可辨，但嘴巴不在裁切範圍內，膚色大致均勻且無明顯白雜點。"
+ },
+ "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛清晰、眉毛可辨，但嘴巴不在裁切範圍內，膚色大致均勻且無明顯白雜點。\"}",
+ "error": null
+}

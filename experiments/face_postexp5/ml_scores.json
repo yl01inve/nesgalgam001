@@ -1,0 +1,602 @@
+{
+ "p111__nes_direct": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 3.4,
+   "parsed": {
+    "face_score": 3,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": false,
+    "white_speckle": true,
+    "reason": "眼睛可辨但眉毛部分斷裂、嘴巴缺失，膚色有大量白色斑塊且輪廓不連續。"
+   },
+   "raw": "{\"face_score\": 3, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": false, \"white_speckle\": true, \"reason\": \"眼睛可辨但眉毛部分斷裂、嘴巴缺失，膚色有大量白色斑塊且輪廓不連續。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 7.3,
+   "parsed": {
+    "face_score": 7,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "雙眼清晰可辨、膚色均勻無白斑，但嘴部因裁切未顯示且輪廓有鋸齒。"
+   },
+   "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼清晰可辨、膚色均勻無白斑，但嘴部因裁切未顯示且輪廓有鋸齒。\"}",
+   "error": null
+  }
+ },
+ "p112__nes_direct": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 3.2,
+   "parsed": {
+    "face_score": 6,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "眼睛輪廓與瞳孔清楚，膚色均勻無白雜點，但嘴巴未入鏡無法辨識。"
+   },
+   "raw": "{\"face_score\": 6, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛輪廓與瞳孔清楚，膚色均勻無白雜點，但嘴巴未入鏡無法辨識。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 5.9,
+   "parsed": {
+    "face_score": 6,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "雙眼輪廓清晰但嘴部被裁切未顯示，膚色均勻無白點斑駁。"
+   },
+   "raw": "{\"face_score\": 6, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼輪廓清晰但嘴部被裁切未顯示，膚色均勻無白點斑駁。\"}",
+   "error": null
+  }
+ },
+ "p113__nes_direct": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 3.9,
+   "parsed": {
+    "face_score": 6,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": false,
+    "white_speckle": true,
+    "reason": "眼睛可清楚辨識，但嘴巴不在裁切中，膚色有明顯白色斑塊且不均勻。"
+   },
+   "raw": "{\"face_score\": 6, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": false, \"white_speckle\": true, \"reason\": \"眼睛可清楚辨識，但嘴巴不在裁切中，膚色有明顯白色斑塊且不均勻。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 7.0,
+   "parsed": {
+    "face_score": 7,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "雙眼清晰可辨且膚色均勻無白雜點，但嘴部未入裁切導致五官不完整"
+   },
+   "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼清晰可辨且膚色均勻無白雜點，但嘴部未入裁切導致五官不完整\"}",
+   "error": null
+  }
+ },
+ "p114__nes_direct": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 1.7,
+   "parsed": {
+    "face_score": 5,
+    "eyes": "partial",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": true,
+    "reason": "眼睛輪廓與瞳孔大致可辨但被劉海及灰白雜點干擾，嘴巴僅剩模糊短線難以辨識，臉部膚色雖平坦但頭髮與臉緣佈滿白灰雜點。"
+   },
+   "raw": "{\"face_score\": 5, \"eyes\": \"partial\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": true, \"reason\": \"眼睛輪廓與瞳孔大致可辨但被劉海及灰白雜點干擾，嘴巴僅剩模糊短線難以辨識，臉部膚色雖平坦但頭髮與臉緣佈滿白灰雜點。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 8.7,
+   "parsed": {
+    "face_score": 5,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "雙眼清晰可辨但嘴巴因下方裁切完全缺失，膚色均勻無白點雜訊。"
+   },
+   "raw": "{\"face_score\": 5, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼清晰可辨但嘴巴因下方裁切完全缺失，膚色均勻無白點雜訊。\"}",
+   "error": null
+  }
+ },
+ "p115__nes_direct": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 4.1,
+   "parsed": {
+    "face_score": 5,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": false,
+    "white_speckle": false,
+    "reason": "眼睛輪廓與虹膜可辨識，但嘴巴缺失，且膚色因粉色頰塊顯得不均。"
+   },
+   "raw": "{\"face_score\": 5, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": false, \"white_speckle\": false, \"reason\": \"眼睛輪廓與虹膜可辨識，但嘴巴缺失，且膚色因粉色頰塊顯得不均。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 5.9,
+   "parsed": {
+    "face_score": 6,
+    "eyes": "partial",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "雙眼尚可辨識但受像素化影響，嘴部因裁切完全缺失，膚色均勻無白雜點。"
+   },
+   "raw": "{\"face_score\": 6, \"eyes\": \"partial\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼尚可辨識但受像素化影響，嘴部因裁切完全缺失，膚色均勻無白雜點。\"}",
+   "error": null
+  }
+ },
+ "p116__nes_direct": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 4.9,
+   "parsed": {
+    "face_score": 7,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "眼睛清晰且膚色均勻，但嘴巴未入鏡、眉毛部分被頭髮遮擋。"
+   },
+   "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛清晰且膚色均勻，但嘴巴未入鏡、眉毛部分被頭髮遮擋。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 9.1,
+   "parsed": {
+    "face_score": 8,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "雙眼眉毛清晰可辨、膚色均勻無白斑，雖嘴部被裁切但整體臉部辨識度高。"
+   },
+   "raw": "{\"face_score\": 8, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼眉毛清晰可辨、膚色均勻無白斑，雖嘴部被裁切但整體臉部辨識度高。\"}",
+   "error": null
+  }
+ },
+ "p117__nes_direct": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 4.1,
+   "parsed": {
+    "face_score": 6,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "眼睛清楚且膚色均勻，但嘴巴不在裁切範圍內、眉毛不可辨，整體可辨識度中等。"
+   },
+   "raw": "{\"face_score\": 6, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛清楚且膚色均勻，但嘴巴不在裁切範圍內、眉毛不可辨，整體可辨識度中等。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 11.4,
+   "parsed": {
+    "face_score": 7,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "雙眼清晰可辨且膚色均勻無白斑，但嘴部超出裁切範圍未顯示導致五官不完整。"
+   },
+   "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼清晰可辨且膚色均勻無白斑，但嘴部超出裁切範圍未顯示導致五官不完整。\"}",
+   "error": null
+  }
+ },
+ "p118__nes_direct": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 0.8,
+   "parsed": {
+    "face_score": 6,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "眼睛輪廓與高光可辨、膚色大致均勻，但嘴巴被裁切看不到且線條略為鋸齒。"
+   },
+   "raw": "{\"face_score\": 6, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛輪廓與高光可辨、膚色大致均勻，但嘴巴被裁切看不到且線條略為鋸齒。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 9.5,
+   "parsed": {
+    "face_score": 7,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "雙眼清晰可辨、輪廓連續，面中膚色均勻無白雜點，僅嘴部因裁切未入鏡。"
+   },
+   "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼清晰可辨、輪廓連續，面中膚色均勻無白雜點，僅嘴部因裁切未入鏡。\"}",
+   "error": null
+  }
+ },
+ "p119__nes_direct": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 0.9,
+   "parsed": {
+    "face_score": 7,
+    "eyes": "clear",
+    "mouth": "partial",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "雙眼與眉毛輪廓清楚、膚色大致均勻無白雜點，但嘴巴極小僅一點、輪廓偏弱。"
+   },
+   "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼與眉毛輪廓清楚、膚色大致均勻無白雜點，但嘴巴極小僅一點、輪廓偏弱。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 9.8,
+   "parsed": {
+    "face_score": 7,
+    "eyes": "clear",
+    "mouth": "partial",
+    "skin_even": false,
+    "white_speckle": false,
+    "reason": "雙眼清晰輪廓大致連續，但臉中部大面積泛白導致膚色不均勻。"
+   },
+   "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": false, \"white_speckle\": false, \"reason\": \"雙眼清晰輪廓大致連續，但臉中部大面積泛白導致膚色不均勻。\"}",
+   "error": null
+  }
+ },
+ "p120__nes_direct": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 5.3,
+   "parsed": {
+    "face_score": 8,
+    "eyes": "clear",
+    "mouth": "partial",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "眼睛清楚、膚色均勻且無白雜點，嘴巴略小但可辨識。"
+   },
+   "raw": "{\"face_score\": 8, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛清楚、膚色均勻且無白雜點，嘴巴略小但可辨識。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 8.1,
+   "parsed": {
+    "face_score": 9,
+    "eyes": "clear",
+    "mouth": "partial",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "眼睛眉毛嘴巴清晰可辨，輪廓線連續，膚色均勻無白點。"
+   },
+   "raw": "{\"face_score\": 9, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛眉毛嘴巴清晰可辨，輪廓線連續，膚色均勻無白點。\"}",
+   "error": null
+  }
+ },
+ "p111__nes_c": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 0.1,
+   "parsed": {
+    "face_score": 5,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": false,
+    "white_speckle": true,
+    "reason": "眼睛清楚可辨，但嘴巴未入镜且肤色白斑/高光不均，眉毛也被刘海遮挡。"
+   },
+   "raw": "{\"face_score\": 5, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": false, \"white_speckle\": true, \"reason\": \"眼睛清楚可辨，但嘴巴未入镜且肤色白斑/高光不均，眉毛也被刘海遮挡。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 6.5,
+   "parsed": {
+    "face_score": 4,
+    "eyes": "partial",
+    "mouth": "broken",
+    "skin_even": false,
+    "white_speckle": true,
+    "reason": "雙眼尚可辨識但嘴巴被大面積白塊遮蔽且膚色不均有白斑。"
+   },
+   "raw": "{\"face_score\": 4, \"eyes\": \"partial\", \"mouth\": \"broken\", \"skin_even\": false, \"white_speckle\": true, \"reason\": \"雙眼尚可辨識但嘴巴被大面積白塊遮蔽且膚色不均有白斑。\"}",
+   "error": null
+  }
+ },
+ "p112__nes_c": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 5.8,
+   "parsed": {
+    "face_score": 7,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "眼睛與眉毛清楚、膚色均勻，但嘴巴未入鏡無法辨識，整體可辨識度中上。"
+   },
+   "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛與眉毛清楚、膚色均勻，但嘴巴未入鏡無法辨識，整體可辨識度中上。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 13.1,
+   "parsed": {
+    "face_score": 8,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "雙眼輪廓清晰可辨、膚色均勻無白斑點，雖嘴部因裁切未顯示但整體五官未糊掉。"
+   },
+   "raw": "{\"face_score\": 8, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼輪廓清晰可辨、膚色均勻無白斑點，雖嘴部因裁切未顯示但整體五官未糊掉。\"}",
+   "error": null
+  }
+ },
+ "p113__nes_c": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 5.9,
+   "parsed": {
+    "face_score": 6,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "眼睛清晰且膚色大致均勻，但眉毛被瀏海遮住、嘴巴未入鏡，整體五官完整度受限。"
+   },
+   "raw": "{\"face_score\": 6, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛清晰且膚色大致均勻，但眉毛被瀏海遮住、嘴巴未入鏡，整體五官完整度受限。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 7.4,
+   "parsed": {
+    "face_score": 7,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "雙眼清晰可辨輪廓連續且膚色均勻，但嘴部被裁切未顯示。"
+   },
+   "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼清晰可辨輪廓連續且膚色均勻，但嘴部被裁切未顯示。\"}",
+   "error": null
+  }
+ },
+ "p114__nes_c": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 1.2,
+   "parsed": {
+    "face_score": 5,
+    "eyes": "partial",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "雙眼有黑色輪廓與高光可辨，但眉毛被瀏海遮住、嘴巴完全落在裁切外，膚色大致為均勻純白僅有少量雜點。"
+   },
+   "raw": "{\"face_score\": 5, \"eyes\": \"partial\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼有黑色輪廓與高光可辨，但眉毛被瀏海遮住、嘴巴完全落在裁切外，膚色大致為均勻純白僅有少量雜點。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 8.7,
+   "parsed": {
+    "face_score": 6,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "雙眼清晰可辨但嘴部因底部裁切完全缺失，輪廓尚連續且膚色無白斑污染。"
+   },
+   "raw": "{\"face_score\": 6, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼清晰可辨但嘴部因底部裁切完全缺失，輪廓尚連續且膚色無白斑污染。\"}",
+   "error": null
+  }
+ },
+ "p115__nes_c": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 16.8,
+   "parsed": {
+    "face_score": 6,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "眼睛清楚且膚色均勻無白點，但眉毛與嘴巴不可辨識。"
+   },
+   "raw": "{\"face_score\": 6, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛清楚且膚色均勻無白點，但眉毛與嘴巴不可辨識。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 12.8,
+   "parsed": {
+    "face_score": 7,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "雙眼清晰可辨但嘴部與眉毛被瀏海與裁切遮擋膚色均勻無白點"
+   },
+   "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼清晰可辨但嘴部與眉毛被瀏海與裁切遮擋膚色均勻無白點\"}",
+   "error": null
+  }
+ },
+ "p116__nes_c": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 8.1,
+   "parsed": {
+    "face_score": 7,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "眼睛清晰、眉毛可辨，但嘴巴不在裁切範圍內，膚色大致均勻且無明顯白雜點。"
+   },
+   "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛清晰、眉毛可辨，但嘴巴不在裁切範圍內，膚色大致均勻且無明顯白雜點。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 6.5,
+   "parsed": {
+    "face_score": 8,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "雙眼清晰、輪廓連續且膚色均勻無白斑，但嘴巴因裁切未顯示而未達滿分。"
+   },
+   "raw": "{\"face_score\": 8, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼清晰、輪廓連續且膚色均勻無白斑，但嘴巴因裁切未顯示而未達滿分。\"}",
+   "error": null
+  }
+ },
+ "p117__nes_c": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 5.0,
+   "parsed": {
+    "face_score": 5,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": false,
+    "white_speckle": true,
+    "reason": "眼睛尚可辨識，但嘴巴幾乎糊掉，膚色有灰塊與白雜點，整體中等偏低。"
+   },
+   "raw": "{\"face_score\": 5, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": false, \"white_speckle\": true, \"reason\": \"眼睛尚可辨識，但嘴巴幾乎糊掉，膚色有灰塊與白雜點，整體中等偏低。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 25.9,
+   "parsed": {
+    "face_score": 4,
+    "eyes": "partial",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "雙眼大致可辨但嘴巴不在畫面內且頭頂有大塊灰色雜色破壞輪廓完整性。"
+   },
+   "raw": "{\"face_score\": 4, \"eyes\": \"partial\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼大致可辨但嘴巴不在畫面內且頭頂有大塊灰色雜色破壞輪廓完整性。\"}",
+   "error": null
+  }
+ },
+ "p118__nes_c": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 7.6,
+   "parsed": {
+    "face_score": 6,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": false,
+    "white_speckle": false,
+    "reason": "眼睛清楚可辨，嘴巴幾乎不可見，膚色因大面積高光而不均，但無明顯白雜點。"
+   },
+   "raw": "{\"face_score\": 6, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": false, \"white_speckle\": false, \"reason\": \"眼睛清楚可辨，嘴巴幾乎不可見，膚色因大面積高光而不均，但無明顯白雜點。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 14.8,
+   "parsed": {
+    "face_score": 7,
+    "eyes": "clear",
+    "mouth": "broken",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "雙眼清晰且輪廓連續、膚色均勻無白點雜訊，唯嘴巴因底部裁切未顯示。"
+   },
+   "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼清晰且輪廓連續、膚色均勻無白點雜訊，唯嘴巴因底部裁切未顯示。\"}",
+   "error": null
+  }
+ },
+ "p119__nes_c": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 1.4,
+   "parsed": {
+    "face_score": 8,
+    "eyes": "clear",
+    "mouth": "clear",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "眼睛、嘴巴與輪廓清晰可辨，膚色為大面積高光與陰影漸層而非斑駁白雜點，整體臉部可辨識度高。"
+   },
+   "raw": "{\"face_score\": 8, \"eyes\": \"clear\", \"mouth\": \"clear\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛、嘴巴與輪廓清晰可辨，膚色為大面積高光與陰影漸層而非斑駁白雜點，整體臉部可辨識度高。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 9.1,
+   "parsed": {
+    "face_score": 6,
+    "eyes": "clear",
+    "mouth": "partial",
+    "skin_even": false,
+    "white_speckle": false,
+    "reason": "雙眼輪廓清晰但臉部大面積過曝泛白導致膚色不均且嘴部幾乎消失"
+   },
+   "raw": "{\"face_score\": 6, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": false, \"white_speckle\": false, \"reason\": \"雙眼輪廓清晰但臉部大面積過曝泛白導致膚色不均且嘴部幾乎消失\"}",
+   "error": null
+  }
+ },
+ "p120__nes_c": {
+  "deepseek": {
+   "ok": true,
+   "elapsed": 1.4,
+   "parsed": {
+    "face_score": 6,
+    "eyes": "partial",
+    "mouth": "partial",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "五官位置可辨且輪廓大致連續，但眼睛內部細節與嘴巴都偏小且僅部分成形，膚色大體均勻無明顯白雜點。"
+   },
+   "raw": "{\"face_score\": 6, \"eyes\": \"partial\", \"mouth\": \"partial\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"五官位置可辨且輪廓大致連續，但眼睛內部細節與嘴巴都偏小且僅部分成形，膚色大體均勻無明顯白雜點。\"}",
+   "error": null
+  },
+  "muse": {
+   "ok": true,
+   "elapsed": 2.7,
+   "parsed": {
+    "face_score": 8,
+    "eyes": "clear",
+    "mouth": "partial",
+    "skin_even": true,
+    "white_speckle": false,
+    "reason": "雙眼清晰可辨且輪廓連續，嘴部因底部裁切僅部分可見但未糊掉，膚色均勻無白點斑駁。"
+   },
+   "raw": "{\"face_score\": 8, \"eyes\": \"clear\", \"mouth\": \"partial\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"雙眼清晰可辨且輪廓連續，嘴部因底部裁切僅部分可見但未糊掉，膚色均勻無白點斑駁。\"}",
+   "error": null
+  }
+ }
+}

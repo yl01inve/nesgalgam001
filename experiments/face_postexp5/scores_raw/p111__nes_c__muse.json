@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 6.5,
+ "parsed": {
+  "face_score": 4,
+  "eyes": "partial",
+  "mouth": "broken",
+  "skin_even": false,
+  "white_speckle": true,
+  "reason": "雙眼尚可辨識但嘴巴被大面積白塊遮蔽且膚色不均有白斑。"
+ },
+ "raw": "{\"face_score\": 4, \"eyes\": \"partial\", \"mouth\": \"broken\", \"skin_even\": false, \"white_speckle\": true, \"reason\": \"雙眼尚可辨識但嘴巴被大面積白塊遮蔽且膚色不均有白斑。\"}",
+ "error": null
+}

@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 5.9,
+ "parsed": {
+  "face_score": 6,
+  "eyes": "clear",
+  "mouth": "broken",
+  "skin_even": true,
+  "white_speckle": false,
+  "reason": "眼睛清晰且膚色大致均勻，但眉毛被瀏海遮住、嘴巴未入鏡，整體五官完整度受限。"
+ },
+ "raw": "{\"face_score\": 6, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛清晰且膚色大致均勻，但眉毛被瀏海遮住、嘴巴未入鏡，整體五官完整度受限。\"}",
+ "error": null
+}

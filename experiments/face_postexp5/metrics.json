@@ -1,0 +1,1102 @@
+{
+ "p111": {
+  "seed": 111,
+  "clothing": [
+   50,
+   0,
+   5
+  ],
+  "clothing_hex": [
+   "#CED1FF",
+   "#626262",
+   "#800024"
+  ],
+  "skin_group": [
+   15,
+   23,
+   54,
+   48
+  ],
+  "skin_group_hex": [
+   "#000000",
+   "#9D5400",
+   "#FFC6C3",
+   "#FFFFFF"
+  ],
+  "gen_skin_median": [
+   246,
+   220,
+   188
+  ],
+  "gen_warm_median": [
+   246,
+   221,
+   189
+  ],
+  "face_box": [
+   32,
+   0,
+   233,
+   151
+  ],
+  "direct": {
+   "de00_mean": 14.971,
+   "de00_p95": 20.276,
+   "face_de00_mean": 14.463,
+   "face_de00_p95": 20.57,
+   "face_flat_noise": 4.279,
+   "line_survival": 0.33,
+   "face_dark_cc": 98,
+   "face_color_blocks": 10,
+   "nw_warm": 0.2583,
+   "n_warm": 29677,
+   "nw_skin": 0.1254,
+   "n_skin": 23167,
+   "nw_skin_face": 0.1176,
+   "tiles": 453,
+   "banks": 2,
+   "face_box": [
+    32,
+    0,
+    233,
+    151
+   ]
+  },
+  "c": {
+   "de00_mean": 14.359,
+   "de00_p95": 30.532,
+   "face_de00_mean": 13.04,
+   "face_de00_p95": 23.008,
+   "face_flat_noise": 1.031,
+   "line_survival": 0.321,
+   "face_dark_cc": 97,
+   "face_color_blocks": 7,
+   "nw_warm": 0.1853,
+   "n_warm": 29677,
+   "nw_skin": 0.0966,
+   "n_skin": 23167,
+   "nw_skin_face": 0.0529,
+   "tiles": 585,
+   "banks": 3,
+   "face_box": [
+    32,
+    0,
+    233,
+    151
+   ]
+  },
+  "d": {
+   "de00_mean": 15.222,
+   "de00_p95": 35.538,
+   "face_de00_mean": 14.646,
+   "face_de00_p95": 33.334,
+   "face_flat_noise": 33.529,
+   "line_survival": 0.327,
+   "face_dark_cc": 112,
+   "face_color_blocks": 7,
+   "nw_warm": 0.4232,
+   "n_warm": 29677,
+   "nw_skin": 0.42,
+   "n_skin": 23167,
+   "nw_skin_face": 0.4816,
+   "tiles": 729,
+   "banks": 3,
+   "face_box": [
+    32,
+    0,
+    233,
+    151
+   ]
+  }
+ },
+ "p112": {
+  "seed": 112,
+  "clothing": [
+   7,
+   16,
+   28
+  ],
+  "clothing_hex": [
+   "#522800",
+   "#ABABAB",
+   "#007DB4"
+  ],
+  "skin_group": [
+   15,
+   23,
+   54,
+   48
+  ],
+  "skin_group_hex": [
+   "#000000",
+   "#9D5400",
+   "#FFC6C3",
+   "#FFFFFF"
+  ],
+  "gen_skin_median": [
+   238,
+   142,
+   65
+  ],
+  "gen_warm_median": [
+   239,
+   143,
+   65
+  ],
+  "face_box": [
+   25,
+   0,
+   229,
+   151
+  ],
+  "direct": {
+   "de00_mean": 11.11,
+   "de00_p95": 21.23,
+   "face_de00_mean": 11.567,
+   "face_de00_p95": 20.816,
+   "face_flat_noise": 2.411,
+   "line_survival": 0.526,
+   "face_dark_cc": 34,
+   "face_color_blocks": 13,
+   "nw_warm": 0.037,
+   "n_warm": 30806,
+   "nw_skin": 0.0208,
+   "n_skin": 28866,
+   "nw_skin_face": 0.0295,
+   "tiles": 393,
+   "banks": 2,
+   "face_box": [
+    25,
+    0,
+    229,
+    151
+   ]
+  },
+  "c": {
+   "de00_mean": 17.204,
+   "de00_p95": 34.808,
+   "face_de00_mean": 17.088,
+   "face_de00_p95": 26.878,
+   "face_flat_noise": 3.481,
+   "line_survival": 0.446,
+   "face_dark_cc": 45,
+   "face_color_blocks": 7,
+   "nw_warm": 0.0359,
+   "n_warm": 30806,
+   "nw_skin": 0.0208,
+   "n_skin": 28866,
+   "nw_skin_face": 0.0248,
+   "tiles": 699,
+   "banks": 3,
+   "face_box": [
+    25,
+    0,
+    229,
+    151
+   ]
+  },
+  "d": {
+   "de00_mean": 18.958,
+   "de00_p95": 35.796,
+   "face_de00_mean": 19.296,
+   "face_de00_p95": 32.358,
+   "face_flat_noise": 17.161,
+   "line_survival": 0.388,
+   "face_dark_cc": 62,
+   "face_color_blocks": 7,
+   "nw_warm": 0.0417,
+   "n_warm": 30806,
+   "nw_skin": 0.0254,
+   "n_skin": 28866,
+   "nw_skin_face": 0.0291,
+   "tiles": 772,
+   "banks": 4,
+   "face_box": [
+    25,
+    0,
+    229,
+    151
+   ]
+  }
+ },
+ "p113": {
+  "seed": 113,
+  "clothing": [
+   50,
+   0,
+   7
+  ],
+  "clothing_hex": [
+   "#CED1FF",
+   "#626262",
+   "#522800"
+  ],
+  "skin_group": [
+   15,
+   23,
+   54,
+   48
+  ],
+  "skin_group_hex": [
+   "#000000",
+   "#9D5400",
+   "#FFC6C3",
+   "#FFFFFF"
+  ],
+  "gen_skin_median": [
+   254,
+   217,
+   192
+  ],
+  "gen_warm_median": [
+   254,
+   216,
+   191
+  ],
+  "face_box": [
+   34,
+   0,
+   229,
+   153
+  ],
+  "direct": {
+   "de00_mean": 14.896,
+   "de00_p95": 23.758,
+   "face_de00_mean": 13.166,
+   "face_de00_p95": 23.043,
+   "face_flat_noise": 3.212,
+   "line_survival": 0.346,
+   "face_dark_cc": 65,
+   "face_color_blocks": 10,
+   "nw_warm": 0.1605,
+   "n_warm": 19546,
+   "nw_skin": 0.1672,
+   "n_skin": 18285,
+   "nw_skin_face": 0.1734,
+   "tiles": 437,
+   "banks": 2,
+   "face_box": [
+    34,
+    0,
+    229,
+    153
+   ]
+  },
+  "c": {
+   "de00_mean": 12.922,
+   "de00_p95": 35.521,
+   "face_de00_mean": 11.523,
+   "face_de00_p95": 28.325,
+   "face_flat_noise": 1.791,
+   "line_survival": 0.362,
+   "face_dark_cc": 56,
+   "face_color_blocks": 7,
+   "nw_warm": 0.0769,
+   "n_warm": 19546,
+   "nw_skin": 0.0809,
+   "n_skin": 18285,
+   "nw_skin_face": 0.0639,
+   "tiles": 794,
+   "banks": 4,
+   "face_box": [
+    34,
+    0,
+    229,
+    153
+   ]
+  },
+  "d": {
+   "de00_mean": 13.912,
+   "de00_p95": 35.761,
+   "face_de00_mean": 13.53,
+   "face_de00_p95": 35.556,
+   "face_flat_noise": 27.998,
+   "line_survival": 0.348,
+   "face_dark_cc": 95,
+   "face_color_blocks": 7,
+   "nw_warm": 0.2444,
+   "n_warm": 19546,
+   "nw_skin": 0.257,
+   "n_skin": 18285,
+   "nw_skin_face": 0.2947,
+   "tiles": 957,
+   "banks": 4,
+   "face_box": [
+    34,
+    0,
+    229,
+    153
+   ]
+  }
+ },
+ "p114": {
+  "seed": 114,
+  "clothing": [
+   34,
+   7,
+   0
+  ],
+  "clothing_hex": [
+   "#9085FF",
+   "#522800",
+   "#626262"
+  ],
+  "skin_group": [
+   15,
+   23,
+   54,
+   48
+  ],
+  "skin_group_hex": [
+   "#000000",
+   "#9D5400",
+   "#FFC6C3",
+   "#FFFFFF"
+  ],
+  "gen_skin_median": [
+   212,
+   152,
+   95
+  ],
+  "gen_warm_median": [
+   213,
+   152,
+   95
+  ],
+  "face_box": [
+   35,
+   4,
+   206,
+   158
+  ],
+  "direct": {
+   "de00_mean": 17.888,
+   "de00_p95": 24.798,
+   "face_de00_mean": 15.489,
+   "face_de00_p95": 24.778,
+   "face_flat_noise": 1.928,
+   "line_survival": 0.461,
+   "face_dark_cc": 53,
+   "face_color_blocks": 10,
+   "nw_warm": 0.2854,
+   "n_warm": 22579,
+   "nw_skin": 0.2655,
+   "n_skin": 21580,
+   "nw_skin_face": 0.2082,
+   "tiles": 423,
+   "banks": 2,
+   "face_box": [
+    35,
+    4,
+    206,
+    158
+   ]
+  },
+  "c": {
+   "de00_mean": 14.314,
+   "de00_p95": 32.81,
+   "face_de00_mean": 13.984,
+   "face_de00_p95": 24.411,
+   "face_flat_noise": 7.527,
+   "line_survival": 0.355,
+   "face_dark_cc": 55,
+   "face_color_blocks": 7,
+   "nw_warm": 0.2132,
+   "n_warm": 22579,
+   "nw_skin": 0.1937,
+   "n_skin": 21580,
+   "nw_skin_face": 0.2115,
+   "tiles": 487,
+   "banks": 2,
+   "face_box": [
+    35,
+    4,
+    206,
+    158
+   ]
+  },
+  "d": {
+   "de00_mean": 15.408,
+   "de00_p95": 39.465,
+   "face_de00_mean": 16.413,
+   "face_de00_p95": 32.029,
+   "face_flat_noise": 40.596,
+   "line_survival": 0.313,
+   "face_dark_cc": 102,
+   "face_color_blocks": 7,
+   "nw_warm": 0.2209,
+   "n_warm": 22579,
+   "nw_skin": 0.2055,
+   "n_skin": 21580,
+   "nw_skin_face": 0.217,
+   "tiles": 553,
+   "banks": 3,
+   "face_box": [
+    35,
+    4,
+    206,
+    158
+   ]
+  }
+ },
+ "p115": {
+  "seed": 115,
+  "clothing": [
+   7,
+   0,
+   16
+  ],
+  "clothing_hex": [
+   "#522800",
+   "#626262",
+   "#ABABAB"
+  ],
+  "skin_group": [
+   15,
+   23,
+   54,
+   48
+  ],
+  "skin_group_hex": [
+   "#000000",
+   "#9D5400",
+   "#FFC6C3",
+   "#FFFFFF"
+  ],
+  "gen_skin_median": [
+   143,
+   82,
+   63
+  ],
+  "gen_warm_median": [
+   144,
+   82,
+   63
+  ],
+  "face_box": [
+   23,
+   0,
+   229,
+   151
+  ],
+  "direct": {
+   "de00_mean": 14.996,
+   "de00_p95": 21.551,
+   "face_de00_mean": 15.919,
+   "face_de00_p95": 21.874,
+   "face_flat_noise": 2.36,
+   "line_survival": 0.463,
+   "face_dark_cc": 50,
+   "face_color_blocks": 10,
+   "nw_warm": 0.2273,
+   "n_warm": 33361,
+   "nw_skin": 0.2301,
+   "n_skin": 32104,
+   "nw_skin_face": 0.1472,
+   "tiles": 416,
+   "banks": 2,
+   "face_box": [
+    23,
+    0,
+    229,
+    151
+   ]
+  },
+  "c": {
+   "de00_mean": 15.445,
+   "de00_p95": 34.177,
+   "face_de00_mean": 13.454,
+   "face_de00_p95": 21.839,
+   "face_flat_noise": 1.825,
+   "line_survival": 0.503,
+   "face_dark_cc": 39,
+   "face_color_blocks": 7,
+   "nw_warm": 0.1873,
+   "n_warm": 33361,
+   "nw_skin": 0.1911,
+   "n_skin": 32104,
+   "nw_skin_face": 0.1404,
+   "tiles": 706,
+   "banks": 3,
+   "face_box": [
+    23,
+    0,
+    229,
+    151
+   ]
+  },
+  "d": {
+   "de00_mean": 18.635,
+   "de00_p95": 39.127,
+   "face_de00_mean": 19.267,
+   "face_de00_p95": 38.921,
+   "face_flat_noise": 65.229,
+   "line_survival": 0.519,
+   "face_dark_cc": 548,
+   "face_color_blocks": 7,
+   "nw_warm": 0.1607,
+   "n_warm": 33361,
+   "nw_skin": 0.1614,
+   "n_skin": 32104,
+   "nw_skin_face": 0.095,
+   "tiles": 940,
+   "banks": 4,
+   "face_box": [
+    23,
+    0,
+    229,
+    151
+   ]
+  }
+ },
+ "p116": {
+  "seed": 116,
+  "clothing": [
+   7,
+   50,
+   0
+  ],
+  "clothing_hex": [
+   "#522800",
+   "#CED1FF",
+   "#626262"
+  ],
+  "skin_group": [
+   15,
+   23,
+   54,
+   48
+  ],
+  "skin_group_hex": [
+   "#000000",
+   "#9D5400",
+   "#FFC6C3",
+   "#FFFFFF"
+  ],
+  "gen_skin_median": [
+   221,
+   153,
+   109
+  ],
+  "gen_warm_median": [
+   221,
+   153,
+   109
+  ],
+  "face_box": [
+   13,
+   0,
+   241,
+   151
+  ],
+  "direct": {
+   "de00_mean": 15.158,
+   "de00_p95": 23.945,
+   "face_de00_mean": 13.622,
+   "face_de00_p95": 23.702,
+   "face_flat_noise": 1.65,
+   "line_survival": 0.483,
+   "face_dark_cc": 55,
+   "face_color_blocks": 10,
+   "nw_warm": 0.2059,
+   "n_warm": 30031,
+   "nw_skin": 0.2108,
+   "n_skin": 29295,
+   "nw_skin_face": 0.1509,
+   "tiles": 457,
+   "banks": 2,
+   "face_box": [
+    13,
+    0,
+    241,
+    151
+   ]
+  },
+  "c": {
+   "de00_mean": 15.839,
+   "de00_p95": 30.499,
+   "face_de00_mean": 15.443,
+   "face_de00_p95": 23.764,
+   "face_flat_noise": 1.429,
+   "line_survival": 0.449,
+   "face_dark_cc": 70,
+   "face_color_blocks": 7,
+   "nw_warm": 0.1963,
+   "n_warm": 30031,
+   "nw_skin": 0.2008,
+   "n_skin": 29295,
+   "nw_skin_face": 0.1509,
+   "tiles": 715,
+   "banks": 3,
+   "face_box": [
+    13,
+    0,
+    241,
+    151
+   ]
+  },
+  "d": {
+   "de00_mean": 16.942,
+   "de00_p95": 34.984,
+   "face_de00_mean": 17.335,
+   "face_de00_p95": 27.706,
+   "face_flat_noise": 48.293,
+   "line_survival": 0.448,
+   "face_dark_cc": 106,
+   "face_color_blocks": 7,
+   "nw_warm": 0.1785,
+   "n_warm": 30031,
+   "nw_skin": 0.1822,
+   "n_skin": 29295,
+   "nw_skin_face": 0.1253,
+   "tiles": 952,
+   "banks": 4,
+   "face_box": [
+    13,
+    0,
+    241,
+    151
+   ]
+  }
+ },
+ "p117": {
+  "seed": 117,
+  "clothing": [
+   12,
+   16,
+   7
+  ],
+  "clothing_hex": [
+   "#003C76",
+   "#ABABAB",
+   "#522800"
+  ],
+  "skin_group": [
+   15,
+   23,
+   54,
+   48
+  ],
+  "skin_group_hex": [
+   "#000000",
+   "#9D5400",
+   "#FFC6C3",
+   "#FFFFFF"
+  ],
+  "gen_skin_median": [
+   238,
+   152,
+   102
+  ],
+  "gen_warm_median": [
+   238,
+   153,
+   104
+  ],
+  "face_box": [
+   31,
+   0,
+   221,
+   152
+  ],
+  "direct": {
+   "de00_mean": 9.99,
+   "de00_p95": 21.65,
+   "face_de00_mean": 10.508,
+   "face_de00_p95": 22.715,
+   "face_flat_noise": 4.202,
+   "line_survival": 0.439,
+   "face_dark_cc": 74,
+   "face_color_blocks": 10,
+   "nw_warm": 0.0331,
+   "n_warm": 21591,
+   "nw_skin": 0.0134,
+   "n_skin": 19123,
+   "nw_skin_face": 0.008,
+   "tiles": 415,
+   "banks": 2,
+   "face_box": [
+    31,
+    0,
+    221,
+    152
+   ]
+  },
+  "c": {
+   "de00_mean": 41.345,
+   "de00_p95": 86.346,
+   "face_de00_mean": 23.725,
+   "face_de00_p95": 85.736,
+   "face_flat_noise": 5.086,
+   "line_survival": 0.44,
+   "face_dark_cc": 50,
+   "face_color_blocks": 7,
+   "nw_warm": 0.0183,
+   "n_warm": 21591,
+   "nw_skin": 0.0063,
+   "n_skin": 19123,
+   "nw_skin_face": 0.0047,
+   "tiles": 536,
+   "banks": 3,
+   "face_box": [
+    31,
+    0,
+    221,
+    152
+   ]
+  },
+  "d": {
+   "de00_mean": 42.092,
+   "de00_p95": 86.346,
+   "face_de00_mean": 25.236,
+   "face_de00_p95": 85.736,
+   "face_flat_noise": 21.353,
+   "line_survival": 0.428,
+   "face_dark_cc": 139,
+   "face_color_blocks": 7,
+   "nw_warm": 0.022,
+   "n_warm": 21591,
+   "nw_skin": 0.0091,
+   "n_skin": 19123,
+   "nw_skin_face": 0.0075,
+   "tiles": 611,
+   "banks": 3,
+   "face_box": [
+    31,
+    0,
+    221,
+    152
+   ]
+  }
+ },
+ "p118": {
+  "seed": 118,
+  "clothing": [
+   0,
+   60,
+   7
+  ],
+  "clothing_hex": [
+   "#626262",
+   "#A9F0F4",
+   "#522800"
+  ],
+  "skin_group": [
+   15,
+   23,
+   54,
+   48
+  ],
+  "skin_group_hex": [
+   "#000000",
+   "#9D5400",
+   "#FFC6C3",
+   "#FFFFFF"
+  ],
+  "gen_skin_median": [
+   200,
+   165,
+   139
+  ],
+  "gen_warm_median": [
+   200,
+   166,
+   140
+  ],
+  "face_box": [
+   22,
+   0,
+   229,
+   151
+  ],
+  "direct": {
+   "de00_mean": 13.519,
+   "de00_p95": 20.635,
+   "face_de00_mean": 13.606,
+   "face_de00_p95": 21.136,
+   "face_flat_noise": 1.115,
+   "line_survival": 0.351,
+   "face_dark_cc": 75,
+   "face_color_blocks": 10,
+   "nw_warm": 0.0807,
+   "n_warm": 24584,
+   "nw_skin": 0.0482,
+   "n_skin": 21743,
+   "nw_skin_face": 0.053,
+   "tiles": 455,
+   "banks": 2,
+   "face_box": [
+    22,
+    0,
+    229,
+    151
+   ]
+  },
+  "c": {
+   "de00_mean": 15.634,
+   "de00_p95": 34.517,
+   "face_de00_mean": 15.052,
+   "face_de00_p95": 27.176,
+   "face_flat_noise": 3.268,
+   "line_survival": 0.341,
+   "face_dark_cc": 70,
+   "face_color_blocks": 7,
+   "nw_warm": 0.0599,
+   "n_warm": 24584,
+   "nw_skin": 0.0303,
+   "n_skin": 21743,
+   "nw_skin_face": 0.0323,
+   "tiles": 785,
+   "banks": 4,
+   "face_box": [
+    22,
+    0,
+    229,
+    151
+   ]
+  },
+  "d": {
+   "de00_mean": 17.727,
+   "de00_p95": 34.714,
+   "face_de00_mean": 19.077,
+   "face_de00_p95": 37.794,
+   "face_flat_noise": 55.778,
+   "line_survival": 0.363,
+   "face_dark_cc": 373,
+   "face_color_blocks": 7,
+   "nw_warm": 0.13,
+   "n_warm": 24584,
+   "nw_skin": 0.118,
+   "n_skin": 21743,
+   "nw_skin_face": 0.1394,
+   "tiles": 956,
+   "banks": 4,
+   "face_box": [
+    22,
+    0,
+    229,
+    151
+   ]
+  }
+ },
+ "p119": {
+  "seed": 119,
+  "clothing": [
+   0,
+   50,
+   16
+  ],
+  "clothing_hex": [
+   "#626262",
+   "#CED1FF",
+   "#ABABAB"
+  ],
+  "skin_group": [
+   15,
+   23,
+   54,
+   48
+  ],
+  "skin_group_hex": [
+   "#000000",
+   "#9D5400",
+   "#FFC6C3",
+   "#FFFFFF"
+  ],
+  "gen_skin_median": [
+   254,
+   217,
+   192
+  ],
+  "gen_warm_median": [
+   254,
+   236,
+   222
+  ],
+  "face_box": [
+   31,
+   69,
+   213,
+   223
+  ],
+  "direct": {
+   "de00_mean": 14.485,
+   "de00_p95": 23.343,
+   "face_de00_mean": 13.253,
+   "face_de00_p95": 24.502,
+   "face_flat_noise": 4.594,
+   "line_survival": 0.472,
+   "face_dark_cc": 39,
+   "face_color_blocks": 10,
+   "nw_warm": 0.525,
+   "n_warm": 11009,
+   "nw_skin": 0.4144,
+   "n_skin": 8227,
+   "nw_skin_face": 0.4349,
+   "tiles": 430,
+   "banks": 2,
+   "face_box": [
+    31,
+    69,
+    213,
+    223
+   ]
+  },
+  "c": {
+   "de00_mean": 13.996,
+   "de00_p95": 25.003,
+   "face_de00_mean": 13.506,
+   "face_de00_p95": 23.845,
+   "face_flat_noise": 1.324,
+   "line_survival": 0.368,
+   "face_dark_cc": 80,
+   "face_color_blocks": 7,
+   "nw_warm": 0.5476,
+   "n_warm": 11009,
+   "nw_skin": 0.4298,
+   "n_skin": 8227,
+   "nw_skin_face": 0.4532,
+   "tiles": 656,
+   "banks": 3,
+   "face_box": [
+    31,
+    69,
+    213,
+    223
+   ]
+  },
+  "d": {
+   "de00_mean": 15.489,
+   "de00_p95": 37.94,
+   "face_de00_mean": 16.435,
+   "face_de00_p95": 40.237,
+   "face_flat_noise": 34.36,
+   "line_survival": 0.394,
+   "face_dark_cc": 691,
+   "face_color_blocks": 7,
+   "nw_warm": 0.3939,
+   "n_warm": 11009,
+   "nw_skin": 0.3245,
+   "n_skin": 8227,
+   "nw_skin_face": 0.3415,
+   "tiles": 767,
+   "banks": 3,
+   "face_box": [
+    31,
+    69,
+    213,
+    223
+   ]
+  }
+ },
+ "p120": {
+  "seed": 120,
+  "clothing": [
+   34,
+   7,
+   0
+  ],
+  "clothing_hex": [
+   "#9085FF",
+   "#522800",
+   "#626262"
+  ],
+  "skin_group": [
+   15,
+   23,
+   54,
+   48
+  ],
+  "skin_group_hex": [
+   "#000000",
+   "#9D5400",
+   "#FFC6C3",
+   "#FFFFFF"
+  ],
+  "gen_skin_median": [
+   238,
+   172,
+   104
+  ],
+  "gen_warm_median": [
+   240,
+   174,
+   106
+  ],
+  "face_box": [
+   31,
+   0,
+   224,
+   151
+  ],
+  "direct": {
+   "de00_mean": 16.652,
+   "de00_p95": 28.955,
+   "face_de00_mean": 13.143,
+   "face_de00_p95": 28.649,
+   "face_flat_noise": 6.156,
+   "line_survival": 0.444,
+   "face_dark_cc": 48,
+   "face_color_blocks": 10,
+   "nw_warm": 0.2393,
+   "n_warm": 28422,
+   "nw_skin": 0.0533,
+   "n_skin": 21655,
+   "nw_skin_face": 0.0359,
+   "tiles": 474,
+   "banks": 2,
+   "face_box": [
+    31,
+    0,
+    224,
+    151
+   ]
+  },
+  "c": {
+   "de00_mean": 19.534,
+   "de00_p95": 43.786,
+   "face_de00_mean": 16.117,
+   "face_de00_p95": 23.173,
+   "face_flat_noise": 1.522,
+   "line_survival": 0.394,
+   "face_dark_cc": 65,
+   "face_color_blocks": 7,
+   "nw_warm": 0.1778,
+   "n_warm": 28422,
+   "nw_skin": 0.0388,
+   "n_skin": 21655,
+   "nw_skin_face": 0.0345,
+   "tiles": 737,
+   "banks": 3,
+   "face_box": [
+    31,
+    0,
+    224,
+    151
+   ]
+  },
+  "d": {
+   "de00_mean": 20.436,
+   "de00_p95": 43.801,
+   "face_de00_mean": 18.021,
+   "face_de00_p95": 28.941,
+   "face_flat_noise": 39.982,
+   "line_survival": 0.4,
+   "face_dark_cc": 155,
+   "face_color_blocks": 7,
+   "nw_warm": 0.1608,
+   "n_warm": 28422,
+   "nw_skin": 0.0501,
+   "n_skin": 21655,
+   "nw_skin_face": 0.0452,
+   "tiles": 941,
+   "banks": 4,
+   "face_box": [
+    31,
+    0,
+    224,
+    151
+   ]
+  }
+ }
+}

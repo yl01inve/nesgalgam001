@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 3.4,
+ "parsed": {
+  "face_score": 3,
+  "eyes": "clear",
+  "mouth": "broken",
+  "skin_even": false,
+  "white_speckle": true,
+  "reason": "眼睛可辨但眉毛部分斷裂、嘴巴缺失，膚色有大量白色斑塊且輪廓不連續。"
+ },
+ "raw": "{\"face_score\": 3, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": false, \"white_speckle\": true, \"reason\": \"眼睛可辨但眉毛部分斷裂、嘴巴缺失，膚色有大量白色斑塊且輪廓不連續。\"}",
+ "error": null
+}

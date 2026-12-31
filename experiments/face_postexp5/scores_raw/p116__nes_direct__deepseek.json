@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 4.9,
+ "parsed": {
+  "face_score": 7,
+  "eyes": "clear",
+  "mouth": "broken",
+  "skin_even": true,
+  "white_speckle": false,
+  "reason": "眼睛清晰且膚色均勻，但嘴巴未入鏡、眉毛部分被頭髮遮擋。"
+ },
+ "raw": "{\"face_score\": 7, \"eyes\": \"clear\", \"mouth\": \"broken\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"眼睛清晰且膚色均勻，但嘴巴未入鏡、眉毛部分被頭髮遮擋。\"}",
+ "error": null
+}

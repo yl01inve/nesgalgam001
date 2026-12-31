@@ -1,0 +1,14 @@
+{
+ "ok": true,
+ "elapsed": 1.4,
+ "parsed": {
+  "face_score": 6,
+  "eyes": "partial",
+  "mouth": "partial",
+  "skin_even": true,
+  "white_speckle": false,
+  "reason": "五官位置可辨且輪廓大致連續，但眼睛內部細節與嘴巴都偏小且僅部分成形，膚色大體均勻無明顯白雜點。"
+ },
+ "raw": "{\"face_score\": 6, \"eyes\": \"partial\", \"mouth\": \"partial\", \"skin_even\": true, \"white_speckle\": false, \"reason\": \"五官位置可辨且輪廓大致連續，但眼睛內部細節與嘴巴都偏小且僅部分成形，膚色大體均勻無明顯白雜點。\"}",
+ "error": null
+}
