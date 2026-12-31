@@ -300,7 +300,7 @@ void main(void)
     for (i = 0; i < 6u; i++) {
         aff[i] = 0;
     }
-    auto_mode = 1;
+    auto_mode = 0;
     route = 0;
     game_state = ST_TITLE;
 
